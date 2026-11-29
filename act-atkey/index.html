@@ -632,6 +632,10 @@ p,li,dd{text-wrap:pretty}
 .ft-howto span{font-weight:700}
 .ft-howto a{display:inline-flex;align-items:center;gap:4px;color:var(--mut)!important}
 .ft-howto a:hover{color:var(--red-t)!important}
+/* reCAPTCHA：右下のマーク（「上へ戻る」と重なる）を隠し、フォームの中に一文を出す（Google の決まりどおり） */
+.grecaptcha-badge{visibility:hidden!important}
+.atk-f-recap{margin:14px 0 0!important;text-align:center;font-size:12px!important;line-height:1.7!important;color:var(--mut)}
+.atk-f-recap a{color:var(--mut)!important;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -870,6 +874,7 @@ p,li,dd{text-wrap:pretty}
 <div class="atk-f-row"><label class="atk-f-l" for="f-your-qty">ご検討の台数<span class="atk-opt">任意</span></label><div class="atk-f-c"><span class="wpcf7-form-control-wrap" data-name="your-qty"><select name="your-qty" id="f-your-qty" class="wpcf7-form-control wpcf7-select"><option value="">選択してください</option><option value="1台">1台</option><option value="2〜10台">2〜10台</option><option value="11〜50台">11〜50台</option><option value="51〜300台">51〜300台</option><option value="301台以上">301台以上</option><option value="未定">未定</option></select></span></div></div>
 <div class="atk-f-row"><label class="atk-f-l" for="f-your-message">ご質問・ご要望<span class="atk-opt">任意</span></label><div class="atk-f-c"><span class="wpcf7-form-control-wrap" data-name="your-message"><textarea name="your-message" id="f-your-message" class="wpcf7-form-control wpcf7-textarea" rows="6" placeholder="ご質問・ご要望、ご利用中のシステム（Microsoft 365 など）があればご記入ください"></textarea></span></div></div>
 <div class="atk-f-agree"><span class="wpcf7-form-control-wrap" data-name="your-consent"><span class="wpcf7-form-control wpcf7-acceptance"><span class="wpcf7-list-item"><label><input type="checkbox" name="your-consent" value="1" aria-invalid="false"><span class="wpcf7-list-item-label"><a href="https://a-c-t.co.jp/privacy.html">プライバシーポリシー</a>に同意する</span></label></span></span></span></div>
+<p class="atk-f-recap">このサイトは reCAPTCHA によって保護されており、Google の<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">プライバシーポリシー</a>と<a href="https://policies.google.com/terms" target="_blank" rel="noopener">利用規約</a>が適用されます。</p>
 <div class="atk-f-submit"><input class="wpcf7-form-control wpcf7-submit" type="submit" value="送信する" disabled></div>
 <div class="wpcf7-response-output" aria-hidden="true"></div>
 </form></div>
