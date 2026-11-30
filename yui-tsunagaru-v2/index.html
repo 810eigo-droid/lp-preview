@@ -198,7 +198,7 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   font-display: swap;
   unicode-range: U+305D,U+3063,U+3068;
 }
-.hero-lavender { background: #fff8ed; color: #493329; }
+.hero-lavender { background: #f4e5e3; color: #493329; }
 .hero-lavender .hero-in {
   position: static;
   display: grid;
@@ -281,11 +281,11 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   color: #623b2a;
 }
 .hero-lavender .btn-line {
-  background: linear-gradient(145deg, #934c5c, #763547);
+  background: linear-gradient(145deg, #536f58, #365340);
   color: #fffaf7;
 }
 .hero-lavender .btn-tel:hover, #contact a.btn-tel:hover { background: #f2d2b8; }
-.hero-lavender .btn-line:hover { background: linear-gradient(145deg, #9c5260, #803c4e); }
+.hero-lavender .btn-line:hover { background: linear-gradient(145deg, #5d7961, #41604b); }
 /* Keep a fine champagne sparkle around the LINE label. */
 .hero-lavender .btn-line { position: relative; }
 .line-glitter {
@@ -350,7 +350,7 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   position: absolute;
   inset: 0;
   content: "";
-  background: linear-gradient(90deg, #fff8ed 0%, #fff8edfa 25%, #fff8ede6 39%, #fff8ed75 53%, transparent 74%);
+  background: linear-gradient(90deg, #f4e5e3 0%, #f4e5e3fa 25%, #f4e5e3e6 39%, #f4e5e375 53%, transparent 74%);
 }
 @media (min-width: 761px) {
   .hero-lavender::before {
@@ -361,16 +361,16 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
     pointer-events: none;
     background:
       linear-gradient(90deg,
-        #fff8ed18,
-        #fff8edad max(16px, calc((100vw - 1240px) / 2)),
-        #fff8edeb max(36px, calc((100vw - 1100px) / 2)),
-        #fff8ed),
+        #f4e5e318,
+        #f4e5e3ad max(16px, calc((100vw - 1240px) / 2)),
+        #f4e5e3eb max(36px, calc((100vw - 1100px) / 2)),
+        #f4e5e3),
       url("img/cafe-street-left.webp") left center / cover no-repeat;
   }
   .hero-lavender .hero-visual { left: 34%; }
   .hero-lavender .hero-visual img { object-position: center 43%; }
   .hero-lavender .hero-visual::after {
-    background: linear-gradient(90deg, #fff8ed 0%, #fff8edcf 12%, #fff8ed38 27%, transparent 43%);
+    background: linear-gradient(90deg, #f4e5e3 0%, #f4e5e3cf 12%, #f4e5e338 27%, transparent 43%);
   }
 }
 @media (max-width: 760px) {
@@ -388,12 +388,12 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   .hero-lavender .hero-visual { position: relative; height: clamp(225px, 64vw, 410px); margin-top: -14px; }
   .hero-lavender .hero-visual img { object-position: center 66%; }
   .hero-lavender .hero-visual::after {
-    background: linear-gradient(180deg, #fff8ed 0%, #fff8ed95 10%, transparent 33%);
+    background: linear-gradient(180deg, #f4e5e3 0%, #f4e5e395 10%, transparent 33%);
   }
   .hero-lavender .hero-actions {
     margin-top: -14px;
     padding: 18px 24px 15px;
-    background: linear-gradient(165deg, #fffdf8, #faf7f3);
+    background: linear-gradient(165deg, #fcf5f3, #f2e5e3);
     border-radius: 50% 50% 0 0 / 14px 14px 0 0;
     text-align: center;
   }
@@ -401,10 +401,10 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   .hero-lavender .hero-area { margin-top: 10px; }
 }
 .omoi {
-  --wish-background: #faf6ef;
+  --wish-background: #f4ebe7;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--bg), var(--wish-background) 45%, #f3ebe1);
+  background: linear-gradient(180deg, #f2e5e3, var(--wish-background) 45%, #f1eeea);
 }
 .wish-grid {
   display: grid;
@@ -726,7 +726,7 @@ body {
   position: relative;
   isolation: isolate;
   padding-bottom: clamp(145px, 16vw, 225px);
-  background: linear-gradient(180deg, var(--divider-from), #f5e9e7 34%, #ecdcd8);
+  background: linear-gradient(180deg, var(--divider-from), #faf4e9 34%, #fff8ed);
 }
 .contact::before {
   content: "";
@@ -857,35 +857,55 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
   clip-path: polygon(0 0, 100% 0, 100% 28%, 54% 28%, 50% 100%, 46% 28%, 0 28%);
 }
 #service {
-  --divider-from: #f3ebe1;
-  --divider-tint: #e9ddcd;
-  background: linear-gradient(180deg, var(--divider-from), #faf5eb 30%, #eee9de);
+  --divider-from: #f1eeea;
+  --divider-tint: #e5e5db;
+  background: linear-gradient(180deg, var(--divider-from), #f3f4ed 30%, #e8efea);
 }
 #price {
-  --divider-from: #eee9de;
+  --divider-from: #e8efea;
   --divider-tint: #dce7dc;
+  isolation: isolate;
   background: linear-gradient(180deg, var(--divider-from), #edf0e6 32%, #e4ebe0);
+}
+#price::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("img/price-leaf-wallpaper.webp") center / cover no-repeat;
+  mask-image: linear-gradient(180deg, transparent, #000 10%, #000 85%, transparent);
+  opacity: .78;
+}
+@media (max-width: 760px) {
+  #price::before {
+    inset: 0 0 auto;
+    height: clamp(185px, 56vw, 330px);
+    background-position: center top;
+    mask-image: linear-gradient(180deg, transparent, #000 18%, transparent 94%);
+  }
 }
 #flow {
   --divider-from: #e4ebe0;
   --divider-tint: #d4e3dc;
-  background: linear-gradient(180deg, var(--divider-from), #f0f4ef 36%, #e8efea);
+  background: linear-gradient(180deg, var(--divider-from), #f0f2e9 36%, #eee9de);
 }
 .profile {
-  --divider-from: #e8efea;
-  --divider-tint: #d9e7e2;
-  background: linear-gradient(180deg, var(--divider-from), #f2f5f0 38%, #f1eeea);
+  --divider-from: #eee9de;
+  --divider-tint: #e8dfd0;
+  background: linear-gradient(180deg, var(--divider-from), #f7f1e7 38%, #f3ebe1);
 }
 #faq {
-  --divider-from: #f1eeea;
-  --divider-tint: #e5dcd9;
-  background: linear-gradient(180deg, var(--divider-from), #faf3f0 38%, #f2e5e3);
+  --divider-from: #f3ebe1;
+  --divider-tint: #eadfce;
+  background: linear-gradient(180deg, var(--divider-from), #fbf5ec 38%, #faf6ef);
 }
 #contact {
-  --divider-from: #f2e5e3;
-  --divider-tint: #e8d3d2;
+  --divider-from: #faf6ef;
+  --divider-tint: #ece1cf;
 }
 /* Give each service shortcut a distinct button surface. */
+.service-shortcuts { background: #f2e5e3; }
 .service-jump {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1451,7 +1471,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 </div>
 </section>
 
-<div class="wrap"><div class="service-jump" role="navigation" aria-label="サービスを選ぶ"><a href="#henshin"><span>変身サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#doko"><span>同行サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#sentei"><span>ネット商品選定</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#keicho"><span>電話・対面の傾聴</span><span class="jump-arrow" aria-hidden="true">↓</span></a></div></div>
+<div class="service-shortcuts"><div class="wrap"><div class="service-jump" role="navigation" aria-label="サービスを選ぶ"><a href="#henshin"><span>変身サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#doko"><span>同行サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#sentei"><span>ネット商品選定</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#keicho"><span>電話・対面の傾聴</span><span class="jump-arrow" aria-hidden="true">↓</span></a></div></div></div>
 
 <!-- ② 想い -->
 <section class="omoi">
