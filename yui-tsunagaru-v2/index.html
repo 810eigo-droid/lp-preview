@@ -280,21 +280,16 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   background: var(--phone-button-surface);
   color: #623b2a;
 }
-#contact .btn-line {
+.hero-lavender .btn-line, #contact .btn-line {
   background: var(--line-button-surface);
-  color: #fffaf7;
-}
-.hero-lavender .btn-tel:hover, #contact a.btn-tel:hover { background: #f2d2b8; }
-#contact .btn-line:hover, .mobile-booking a + a:hover { background: linear-gradient(145deg, #5d7961, #41604b); }
-/* Keep a fine champagne sparkle around the LINE label. */
-.hero-lavender .btn-line {
-  position: relative;
-  background: linear-gradient(145deg, #f4f2e8, #dce9e1);
   color: #304c42;
 }
-.hero-lavender .btn-line:hover {
+.hero-lavender .btn-tel:hover, #contact a.btn-tel:hover { background: #f2d2b8; }
+.hero-lavender .btn-line:hover, #contact .btn-line:hover, .booking-bar a + a:hover {
   background: linear-gradient(145deg, #faf6eb, #cddfd4);
 }
+/* Keep a fine champagne sparkle around the LINE label. */
+.hero-lavender .btn-line { position: relative; }
 .line-glitter {
   position: absolute;
   inset: 5px;
@@ -511,31 +506,38 @@ main h3 {
     radial-gradient(ellipse, #bcb184 0 56%, transparent 73%) left center / 9px 6px;
   background-repeat: no-repeat;
 }
-/* Keep the mobile booking bar to one row, just above the preview notice. */
-.mobile-booking { display: none; }
-@media (max-width: 760px) {
-  .mobile-booking.is-visible {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    position: fixed;
-    inset: auto 0 var(--band-height) 0;
-    z-index: 35;
+/* Keep the booking bar to one row, just above the preview notice. */
+.booking-bar { display: none; }
+.booking-bar.is-visible {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: fixed;
+  inset: auto 0 var(--band-height) 0;
+  z-index: 35;
+}
+.booking-bar a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 0 6px;
+  background: var(--phone-button-surface);
+  box-shadow: inset 0 1px var(--champagne);
+  color: #623b2a;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.booking-bar a + a { background: var(--line-button-surface); color: #304c42; }
+.booking-bar a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+footer { padding-bottom: calc(84px + var(--band-height) + env(safe-area-inset-bottom)); }
+@media (min-width: 761px) {
+  .booking-bar.is-visible {
+    width: 360px;
+    margin-inline: auto;
+    border-radius: 8px 8px 0 0;
+    overflow: hidden;
+    box-shadow: 0 -3px 16px #49393116;
   }
-  .mobile-booking a {
-    display: grid;
-    place-items: center;
-    min-height: 44px;
-    padding: 0 6px;
-    background: var(--phone-button-surface);
-    box-shadow: inset 0 1px var(--champagne);
-    color: #623b2a;
-    font-size: 13px;
-    font-weight: 700;
-    text-decoration: none;
-  }
-  .mobile-booking a + a { background: var(--line-button-surface); color: #fffaf7; }
-  .mobile-booking a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
-  footer { padding-bottom: calc(84px + var(--band-height) + env(safe-area-inset-bottom)); }
 }
 /* Each wrapped line gets its own soft rose marker. */
 .text-marker {
@@ -597,7 +599,7 @@ body {
   --sage-surface: linear-gradient(145deg, #4c664d, #3b553f);
   --rose-surface: linear-gradient(145deg, #a05a3d, #88472e);
   --phone-button-surface: linear-gradient(145deg, #f8eee5, #e9d7c8);
-  --line-button-surface: linear-gradient(145deg, #536f58, #365340);
+  --line-button-surface: linear-gradient(145deg, #f4f2e8, #dce9e1);
   --cafe-green-surface: linear-gradient(145deg, #566e53, #41583e);
 }
 #service .svc h3 em, #price .pt h3 em { font-weight: 700; }
@@ -1696,7 +1698,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 
 <button class="back-to-top" type="button" aria-label="ページの先頭へ戻る"><span aria-hidden="true">↑</span></button>
 
-<div class="mobile-booking" role="group" aria-label="ご予約・ご相談">
+<div class="booking-bar" role="group" aria-label="ご予約・ご相談">
   <a href="tel:07084632598">電話で予約</a>
   <a href="https://lin.ee/ugvbkKX">公式LINE</a>
 </div>
@@ -1705,7 +1707,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 
 <div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div><script>
 const hero = document.querySelector('.hero');
-const bookingBar = document.querySelector('.mobile-booking');
+const bookingBar = document.querySelector('.booking-bar');
 const backToTop = document.querySelector('.back-to-top');
 if ('IntersectionObserver' in window) {
   new IntersectionObserver(([entry]) => {
