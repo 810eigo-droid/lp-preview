@@ -198,7 +198,7 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   font-display: swap;
   unicode-range: U+305D,U+3063,U+3068;
 }
-.hero-lavender { background: #f3e8df; color: #493329; }
+.hero-lavender { background: #fff8ed; color: #493329; }
 .hero-lavender .hero-in {
   position: static;
   display: grid;
@@ -350,7 +350,7 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   position: absolute;
   inset: 0;
   content: "";
-  background: linear-gradient(90deg, #f3e8df 0%, #f3e8dffa 25%, #f3e8dfe6 39%, #f3e8df75 53%, transparent 74%);
+  background: linear-gradient(90deg, #fff8ed 0%, #fff8edfa 25%, #fff8ede6 39%, #fff8ed75 53%, transparent 74%);
 }
 @media (min-width: 761px) {
   .hero-lavender::before {
@@ -361,16 +361,16 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
     pointer-events: none;
     background:
       linear-gradient(90deg,
-        #f3e8df18,
-        #f3e8dfad max(16px, calc((100vw - 1240px) / 2)),
-        #f3e8dfeb max(36px, calc((100vw - 1100px) / 2)),
-        #f3e8df),
+        #fff8ed18,
+        #fff8edad max(16px, calc((100vw - 1240px) / 2)),
+        #fff8edeb max(36px, calc((100vw - 1100px) / 2)),
+        #fff8ed),
       url("img/cafe-street-left.webp") left center / cover no-repeat;
   }
   .hero-lavender .hero-visual { left: 34%; }
   .hero-lavender .hero-visual img { object-position: center 43%; }
   .hero-lavender .hero-visual::after {
-    background: linear-gradient(90deg, #f3e8df 0%, #f3e8dfcf 12%, #f3e8df38 27%, transparent 43%);
+    background: linear-gradient(90deg, #fff8ed 0%, #fff8edcf 12%, #fff8ed38 27%, transparent 43%);
   }
 }
 @media (max-width: 760px) {
@@ -388,12 +388,12 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   .hero-lavender .hero-visual { position: relative; height: clamp(225px, 64vw, 410px); margin-top: -14px; }
   .hero-lavender .hero-visual img { object-position: center 66%; }
   .hero-lavender .hero-visual::after {
-    background: linear-gradient(180deg, #f3e8df 0%, #f3e8df95 10%, transparent 33%);
+    background: linear-gradient(180deg, #fff8ed 0%, #fff8ed95 10%, transparent 33%);
   }
   .hero-lavender .hero-actions {
     margin-top: -14px;
     padding: 18px 24px 15px;
-    background: linear-gradient(165deg, #fffaf3, #faeddb);
+    background: linear-gradient(165deg, #fffdf8, #faf7f3);
     border-radius: 50% 50% 0 0 / 14px 14px 0 0;
     text-align: center;
   }
@@ -401,10 +401,10 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   .hero-lavender .hero-area { margin-top: 10px; }
 }
 .omoi {
-  --wish-background: #fbf6f1;
+  --wish-background: #faf6ef;
   position: relative;
   overflow: hidden;
-  background: var(--wish-background);
+  background: linear-gradient(180deg, var(--bg), var(--wish-background) 45%, #f3ebe1);
 }
 .wish-grid {
   display: grid;
@@ -726,7 +726,7 @@ body {
   position: relative;
   isolation: isolate;
   padding-bottom: clamp(145px, 16vw, 225px);
-  background: linear-gradient(145deg, #fcf7f4, #f4e9e5 72%, #ecdcd8);
+  background: linear-gradient(180deg, var(--divider-from), #f5e9e7 34%, #ecdcd8);
 }
 .contact::before {
   content: "";
@@ -856,12 +856,35 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 .section-divider--point {
   clip-path: polygon(0 0, 100% 0, 100% 28%, 54% 28%, 50% 100%, 46% 28%, 0 28%);
 }
-#service { --divider-from: #fbf6f1; }
-#price { --divider-tint: #dce8df; }
-#flow { --divider-from: var(--bg2); --divider-tint: #e8d6d4; }
-.profile { --divider-tint: #efd9c4; }
-#faq { --divider-from: var(--card); --divider-tint: #dce7df; }
-#contact { --divider-tint: #e7d6d4; }
+#service {
+  --divider-from: #f3ebe1;
+  --divider-tint: #e9ddcd;
+  background: linear-gradient(180deg, var(--divider-from), #faf5eb 30%, #eee9de);
+}
+#price {
+  --divider-from: #eee9de;
+  --divider-tint: #dce7dc;
+  background: linear-gradient(180deg, var(--divider-from), #edf0e6 32%, #e4ebe0);
+}
+#flow {
+  --divider-from: #e4ebe0;
+  --divider-tint: #d4e3dc;
+  background: linear-gradient(180deg, var(--divider-from), #f0f4ef 36%, #e8efea);
+}
+.profile {
+  --divider-from: #e8efea;
+  --divider-tint: #d9e7e2;
+  background: linear-gradient(180deg, var(--divider-from), #f2f5f0 38%, #f1eeea);
+}
+#faq {
+  --divider-from: #f1eeea;
+  --divider-tint: #e5dcd9;
+  background: linear-gradient(180deg, var(--divider-from), #faf3f0 38%, #f2e5e3);
+}
+#contact {
+  --divider-from: #f2e5e3;
+  --divider-tint: #e8d3d2;
+}
 /* Give each service shortcut a distinct button surface. */
 .service-jump {
   display: grid;
