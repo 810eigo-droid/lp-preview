@@ -280,14 +280,21 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   background: var(--phone-button-surface);
   color: #623b2a;
 }
-.hero-lavender .btn-line, #contact .btn-line {
+#contact .btn-line {
   background: var(--line-button-surface);
   color: #fffaf7;
 }
 .hero-lavender .btn-tel:hover, #contact a.btn-tel:hover { background: #f2d2b8; }
-.hero-lavender .btn-line:hover, #contact .btn-line:hover, .mobile-booking a + a:hover { background: linear-gradient(145deg, #5d7961, #41604b); }
+#contact .btn-line:hover, .mobile-booking a + a:hover { background: linear-gradient(145deg, #5d7961, #41604b); }
 /* Keep a fine champagne sparkle around the LINE label. */
-.hero-lavender .btn-line { position: relative; }
+.hero-lavender .btn-line {
+  position: relative;
+  background: linear-gradient(145deg, #f4f2e8, #dce9e1);
+  color: #304c42;
+}
+.hero-lavender .btn-line:hover {
+  background: linear-gradient(145deg, #faf6eb, #cddfd4);
+}
 .line-glitter {
   position: absolute;
   inset: 5px;
@@ -1620,7 +1627,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
   <h2><span class="text-marker">ごあいさつ</span></h2>
   <div class="prof fade">
     <div class="prof-head">
-      <div class="prof-img"><img src="img/profile.webp" alt="結-yui-繋がる代表 空 -sora-（お顔をぼかした写真）" width="600" height="600" loading="lazy"></div>
+      <div class="prof-img"><img src="img/profile-soft.webp" alt="結-yui-繋がる代表 空 -sora-（お顔をぼかした写真）" width="600" height="600" loading="lazy"></div>
       <p class="nm"><small>代表</small>空 -sora-</p>
     </div>
       <p>はじめまして。結-yui-繋がるの空です。<br>
