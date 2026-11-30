@@ -280,12 +280,12 @@ header{position:sticky;top:0;background:rgba(250,247,243,.97);z-index:40;border-
   background: var(--phone-button-surface);
   color: #623b2a;
 }
-.hero-lavender .btn-line {
-  background: linear-gradient(145deg, #536f58, #365340);
+.hero-lavender .btn-line, #contact .btn-line {
+  background: var(--line-button-surface);
   color: #fffaf7;
 }
 .hero-lavender .btn-tel:hover, #contact a.btn-tel:hover { background: #f2d2b8; }
-.hero-lavender .btn-line:hover { background: linear-gradient(145deg, #5d7961, #41604b); }
+.hero-lavender .btn-line:hover, #contact .btn-line:hover, .mobile-booking a + a:hover { background: linear-gradient(145deg, #5d7961, #41604b); }
 /* Keep a fine champagne sparkle around the LINE label. */
 .hero-lavender .btn-line { position: relative; }
 .line-glitter {
@@ -526,7 +526,7 @@ main h3 {
     font-weight: 700;
     text-decoration: none;
   }
-  .mobile-booking a + a { background: var(--line-button-surface); color: #354c34; }
+  .mobile-booking a + a { background: var(--line-button-surface); color: #fffaf7; }
   .mobile-booking a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
   footer { padding-bottom: calc(84px + var(--band-height) + env(safe-area-inset-bottom)); }
 }
@@ -590,7 +590,7 @@ body {
   --sage-surface: linear-gradient(145deg, #4c664d, #3b553f);
   --rose-surface: linear-gradient(145deg, #a05a3d, #88472e);
   --phone-button-surface: linear-gradient(145deg, #f8eee5, #e9d7c8);
-  --line-button-surface: linear-gradient(145deg, #eaf1eb, #d3e3dd);
+  --line-button-surface: linear-gradient(145deg, #536f58, #365340);
   --cafe-green-surface: linear-gradient(145deg, #566e53, #41583e);
 }
 #service .svc h3 em, #price .pt h3 em { font-weight: 700; }
