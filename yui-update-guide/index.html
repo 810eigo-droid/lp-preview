@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>結-yui-繋がる｜文章・写真の更新手順</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f1;color:#293931;font:16px/1.75 "Noto Sans CJK JP","Hiragino Sans",Meiryo,sans-serif}
+main{max-width:800px;margin:auto;padding:24px}
+article{margin-bottom:18px;padding:clamp(20px,5vw,42px);background:white;border:1px solid #dce6dd;border-radius:12px}
+h1,h2,h3{line-height:1.4;margin:0 0 12px}
+h1{font-size:clamp(24px,5vw,34px)} h2{font-size:23px} h3{font-size:17px;margin-top:20px;color:#365844}
+p,ol,ul{margin:0 0 12px}
+li+li{margin-top:5px}
+a{color:#245840;overflow-wrap:anywhere}
+code{background:#edf3ee;padding:1px 4px;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:15px}
+button,nav a{background:#375a47;color:white;padding:8px 14px;border-radius:5px;border:0;font:inherit;text-decoration:none;cursor:pointer}
+.note{padding:10px 14px;background:#edf3ee;border-left:3px solid #82a18d}
+@page{size:A4;margin:17mm}
+@media print{
+body{background:white;font-size:10.5pt}
+main{max-width:none;padding:0}
+nav{display:none}
+article{padding:0;border:0;border-radius:0;margin:0;break-after:page}
+article:last-child{break-after:auto}
+h1{font-size:22pt} h2{font-size:17pt} h3{font-size:12pt}
+h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body><main>
+<nav aria-label="手順書の保存">
+  <button type="button" onclick="window.print()">印刷・PDF保存</button>
+  <a href="yui-update-guide.pdf">PDFを開く</a>
+</nav>
+<article>
+  <h1>結-yui-繋がる<br>文章・写真の更新手順</h1>
+  <p>WordPress・Elementor ｜ TAF Design</p>
+  <p class="note">今回のページは、Elementorの「HTML」ウィジェット1個で作られています。文章や写真を変えるときは、左側の「HTMLコード」欄で該当部分を編集します。</p>
+  <h2>1. 編集画面を開く</h2>
+  <ol>
+    <li>WordPressにログインし、左メニューの「固定ページ」を開きます。</li>
+    <li>「結-yui-繋がる」の「Elementorで編集」を選びます。</li>
+    <li>プレビュー内のLPをクリックし、左側に「HTMLを編集」と「HTMLコード」が表示されることを確認します。選びにくい場合は、上部のレイヤーアイコンから構造を開き、「HTML」を選びます。</li>
+    <li>編集前に、コード欄の中をクリックし、<kbd>Ctrl+A</kbd> → <kbd>Ctrl+C</kbd>（Macは <kbd>⌘A</kbd> → <kbd>⌘C</kbd>）で全文をコピーします。日付を付けてテキストファイルに保存しておくと、元に戻せます。</li>
+  </ol>
+  <h2>2. 文章を修正する</h2>
+  <ol>
+    <li>コード欄で <kbd>Ctrl+F</kbd>（Macは <kbd>⌘F</kbd>）を押し、今ページに載っている文言の一部を検索します。ブラウザの検索が開く場合は、コピーしたコードをテキストエディターで開き、そこで検索・編集してから全文を戻します。</li>
+    <li>前後の見出しを確認し、該当する文章だけを書き換えます。<code>&lt;p&gt;</code> や <code>&lt;strong&gt;</code> などのタグ、<code>&lt;br&gt;</code> の改行はそのまま残します。</li>
+    <li>同じ文言が複数ある場合は、表示箇所を確認しながら一つずつ変えます。</li>
+  </ol>
+</article>
+<article>
+  <h2>3. 写真を差し替える</h2>
+  <ol>
+    <li>WordPressの別タブで「メディア」→「メディアファイルを追加」を開き、新しい写真をアップロードします。元の写真と近い縦横比を選ぶと、構図が崩れにくくなります。</li>
+    <li>「メディアライブラリ」で新しい写真を開き、「ファイルのURL」をコピーします。ファイル名に番号が付くこともあるため、表示されたURLをそのまま使います。</li>
+    <li>Elementorの「HTMLコード」で元の画像のファイル名を探します。たとえば「変身サポート」の写真は <code>cafe-style-short-hair.webp</code> です。</li>
+    <li><code>src=&quot;…&quot;</code> の引用符の内側にあるURLだけを、新しいURLに置き換えます。写真の説明が変わる場合は、同じ行の <code>alt=&quot;…&quot;</code> の文章も更新します。</li>
+  </ol>
+  <p class="note">背景画像は <code>background</code> や <code>background-image</code> の <code>url(…)</code> に入っています。背景を変えるときも、対象の画像URLだけを差し替えます。</p>
+  <h2>4. 保存と確認</h2>
+  <ol>
+    <li>上部の画面切り替えアイコンでPC・スマホの表示を確認します。写真が欠けていないか、文章が読みやすいかを見ます。</li>
+    <li>問題がなければ、右上の「更新」を押します。保存後はログアウト状態やシークレットウィンドウでも公開ページを開き、変更箇所を確認します。</li>
+    <li>表示が崩れた場合は、保存しておいた元のコードを「HTMLコード」欄に貼り戻し、更新します。</li>
+  </ol>
+  <p>更新や修正を任せたい場合は、TAF Designのサービスでご相談いただけます。<br><a href="https://coconala.com/services/4103825">https://coconala.com/services/4103825</a></p>
+</article>
+</main></body></html>
