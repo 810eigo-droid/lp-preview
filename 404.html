@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>ページが見つかりません</title>
+<script>
+  const base = '/lp-preview/';
+  const yui = 'yui-tsunagaru/';
+  const current = location.pathname.slice(base.length).replace(/\/$/, '');
+  const movedPages = new Map([
+    ['yui-tsunagaru-v2', yui + '01-preview-v2/'],
+    ['yui-tsunagaru-v2/index.html', yui + '01-preview-v2/'],
+    ['yui-update-guide', yui + '02-update-guide/'],
+    ['yui-update-guide/index.html', yui + '02-update-guide/'],
+    ['yui-update-guide/yui-update-guide.pdf', yui + '02-update-guide/yui-update-guide.pdf'],
+  ]);
+  const destination = location.pathname.startsWith(base) && movedPages.get(current);
+  if (destination) location.replace(base + destination + location.search + location.hash);
+</script>
+</head>
+<body>
+<h1>ページが見つかりません</h1>
+<p><a href="/lp-preview/">確認ページの入口へ戻る</a></p>
+<noscript>
+  <p><a href="/lp-preview/yui-tsunagaru/01-preview-v2/">結-yui-繋がる V2の確認ページ</a></p>
+  <p><a href="/lp-preview/yui-tsunagaru/02-update-guide/">結-yui-繋がるの更新手順書</a></p>
+</noscript>
+</body>
+</html>
