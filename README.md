@@ -11,7 +11,7 @@
 | 同 黒バック版の控え（2026-11-15 に白バックへ変更する前の版） | https://810eigo-droid.github.io/lp-preview/act-atkey/zz-boto/dark/ ／ https://810eigo-droid.github.io/lp-preview/act-atkey/zz-boto/fv-dark/ |
 | 同 ファーストビューだけ（アニメーション確認用・「もう一度再生」ボタン付き） | https://810eigo-droid.github.io/lp-preview/act-atkey/fv.html |
 | 同 お問い合わせフォーム（3ステップ案・送信なし） | https://810eigo-droid.github.io/lp-preview/act-atkey/form.html |
-| **ビジたね（ビジネスの種）LP【決定 E案2】**（ボツ・過去の案は business-no-tane/zz-boto/ の中。一覧は business-no-tane/README.md） | https://810eigo-droid.github.io/lp-preview/business-no-tane/ |
+| **ビジたね（ビジネスの種）LP【決定 E案2】**（ボツ・過去の案は business-no-tane-e2/zz-boto/ の中。一覧は business-no-tane-e2/README.md） | https://810eigo-droid.github.io/lp-preview/business-no-tane-e2/ |
 | Good Pluck メンズアニソンD&Vプロジェクト オーディションLP（AIラフ忠実再現・画像はプレースホルダー。別案 alt・space は goodpluck/zz-boto/ の中） | https://810eigo-droid.github.io/lp-preview/goodpluck/ |
 | 包丁人よしのり 宴会LP【v2・実データ版】(透かしなし) | https://810eigo-droid.github.io/lp-preview/yoshinori/ |
 | 旧バージョン(v1・仮データ) | https://810eigo-droid.github.io/lp-preview/yoshinori/zz-boto/v1/ |
