@@ -35,7 +35,7 @@
 - **1つの案件は、1つのフォルダ（識別名/）にまとめる。** 案ごとに `識別名-b/`・`識別名-c/` のような別フォルダを増やさない（一覧がのびて見づらい）
 - フォルダの中は **いま使う版（決定版・最新の案）をいちばん上（フォルダ直下の index.html）**、ボツ・過去の案は **`zz-boto/` の中**（a・b・c…）。`zz-` で一覧のいちばん下に来る
 - フォルダ直下に `README.md` を置き、決定版のURL・各ページ・過去の案の一覧を書く
-- 例：`business-no-tane/`（決定 E案2）・`business-no-tane-e2/zz-boto/a〜e/`
+- 例：`business-no-tane-e2/`（決定 E案2）・`business-no-tane-e2/zz-boto/a〜e/`
 - **ほかの人（ほかのAI）が作業中の案件のフォルダは、さわらない・まとめ直さない。** 自分が担当している案件だけ直す。まとめ直すとURLが変わり、お客様に送ったURLが開かなくなるので、その案件の担当者（大村さん）に先に知らせる
 - いま zz-boto/ でまとめていない案件：tanomate（fv-a / fv-b がまだ選ぶ前）・yui-tsunagaru（90-archive/ で整理ずみ）
 - **ルールを変えたら、CLAUDE.md と AGENTS.md の両方を直す**（Claude は CLAUDE.md、ChatGPT/Codex は AGENTS.md を読む）
