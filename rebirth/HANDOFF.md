@@ -42,10 +42,10 @@
 | ページ | URL | ファイル | 状態 |
 |---|---|---|---|
 | A案 | https://810eigo-droid.github.io/lp-preview/rebirth/ | `rebirth/index.html` | 変更なし（触らない） |
-| B案（ピンク基調） | https://810eigo-droid.github.io/lp-preview/rebirth/b/ | `rebirth/b/index.html` | 11/12の修正依頼書（PDF）の文章・構成を反映済み |
-| 色合い見本 | https://810eigo-droid.github.io/lp-preview/rebirth/gold/ | `rebirth/gold/index.html` | 赤・黒・ゴールドの冒頭のみ |
-| C案（文章確認用） | https://810eigo-droid.github.io/lp-preview/rebirth/c/ | `rebirth/c/index.html` | 11/15の制作指示書の文章を組んだもの。現在の本線 |
-| 動画表紙の候補 | https://810eigo-droid.github.io/lp-preview/rebirth/c/thumb-candidates.jpg | 同左 | ①〜④新動画、⑤⑥旧フェイシャル動画 |
+| B案（ピンク基調） | https://810eigo-droid.github.io/lp-preview/rebirth/zz-boto/b/ | `rebirth/b/index.html` | 11/12の修正依頼書（PDF）の文章・構成を反映済み |
+| 色合い見本 | https://810eigo-droid.github.io/lp-preview/rebirth/zz-boto/gold/ | `rebirth/gold/index.html` | 赤・黒・ゴールドの冒頭のみ |
+| C案（文章確認用） | https://810eigo-droid.github.io/lp-preview/rebirth/zz-boto/c/ | `rebirth/c/index.html` | 11/15の制作指示書の文章を組んだもの。現在の本線 |
+| 動画表紙の候補 | https://810eigo-droid.github.io/lp-preview/rebirth/zz-boto/c/thumb-candidates.jpg | 同左 | ①〜④新動画、⑤⑥旧フェイシャル動画 |
 
 ## 現在の進め方
 

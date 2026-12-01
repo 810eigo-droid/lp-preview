@@ -37,8 +37,9 @@
 - フォルダ直下に `README.md` を置き、決定版のURL・各ページ・過去の案の一覧を書く
 - 例：`business-no-tane/`（決定 E案2）・`business-no-tane/zz-boto/a〜e/`
 - **ほかの人（ほかのAI）が作業中の案件のフォルダは、さわらない・まとめ直さない。** 自分が担当している案件だけ直す。まとめ直すとURLが変わり、お客様に送ったURLが開かなくなるので、その案件の担当者（大村さん）に先に知らせる
-- いま zz-boto/ でまとめていない案件：rebirth（正本は rebirth/c2/。ChatGPT の引き継ぎ HANDOFF-CHATGPT.md がURLを使っているので、まとめ直すときは大村さんに確認）・tanomate（fv-a / fv-b がまだ選ぶ前）・yui-tsunagaru（90-archive/ で整理ずみ）
+- いま zz-boto/ でまとめていない案件：tanomate（fv-a / fv-b がまだ選ぶ前）・yui-tsunagaru（90-archive/ で整理ずみ）
 - **ルールを変えたら、CLAUDE.md と AGENTS.md の両方を直す**（Claude は CLAUDE.md、ChatGPT/Codex は AGENTS.md を読む）
+- **まとめ直すときも、決定版・最後に残ったURL（ポートフォリオや引き継ぎで使うURL）は変えない。** 動かすのは過去の案・ボツだけ（2026-12-01 大村さん）
 - まとめ直してURLが変わったら、その案件の taf-client の README に新しいURLを書き、お客様には次のメッセージで新しいURLを伝える
 
 ## 確認用URLの出し方（「URLを出して」「Gitで公開して」と言われたら、この順でする。2026-11-24 大村さん）
