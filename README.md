@@ -1,27 +1,29 @@
 # lp-preview
 
+> **作業の前に [CLAUDE.md](CLAUDE.md)（全AI共通のルール）を読むこと。** 1案件＝1フォルダ。決定版はフォルダ直下、ボツ・過去の案は `zz-boto/`。ほかのAIが作業中の案件はさわらない。
+
 クライアント確認用のLPプレビュー置き場。push すると GitHub Actions が自動で GitHub Pages に公開する。
 
 | プレビュー | URL |
 |---|---|
 | 結-yui-繋がる様 HP（V2確認用・更新手順書・過去のV1） | [YUIの資料一覧](yui-tsunagaru/) · [V2の確認ページ](https://810eigo-droid.github.io/lp-preview/yui-tsunagaru/01-preview-v2/) |
 | ACT株式会社 ATKey.Pro LP（BtoB・不正アクセス対策）【v3・白バック・11月12日ドラフト原稿版・透かし入り】 | https://810eigo-droid.github.io/lp-preview/act-atkey/ |
-| 同 黒バック版の控え（2026-11-15 に白バックへ変更する前の版） | https://810eigo-droid.github.io/lp-preview/act-atkey/index-dark.html ／ https://810eigo-droid.github.io/lp-preview/act-atkey/fv-dark.html |
+| 同 黒バック版の控え（2026-11-15 に白バックへ変更する前の版） | https://810eigo-droid.github.io/lp-preview/act-atkey/zz-boto/dark/ ／ https://810eigo-droid.github.io/lp-preview/act-atkey/zz-boto/fv-dark/ |
 | 同 ファーストビューだけ（アニメーション確認用・「もう一度再生」ボタン付き） | https://810eigo-droid.github.io/lp-preview/act-atkey/fv.html |
 | 同 お問い合わせフォーム（3ステップ案・送信なし） | https://810eigo-droid.github.io/lp-preview/act-atkey/form.html |
 | **ビジたね（ビジネスの種）LP【決定 E案2】**（ボツ・過去の案は business-no-tane/zz-boto/ の中。一覧は business-no-tane/README.md） | https://810eigo-droid.github.io/lp-preview/business-no-tane/ |
-| Good Pluck メンズアニソンD&Vプロジェクト オーディションLP（AIラフ忠実再現・画像はプレースホルダー） | https://810eigo-droid.github.io/lp-preview/goodpluck/ |
+| Good Pluck メンズアニソンD&Vプロジェクト オーディションLP（AIラフ忠実再現・画像はプレースホルダー。別案 alt・space は goodpluck/zz-boto/ の中） | https://810eigo-droid.github.io/lp-preview/goodpluck/ |
 | 包丁人よしのり 宴会LP【v2・実データ版】(透かしなし) | https://810eigo-droid.github.io/lp-preview/yoshinori/ |
-| 旧バージョン(v1・仮データ) | https://810eigo-droid.github.io/lp-preview/yoshinori/index-v1.html |
-| v1サンプルA(全面ダーク・透かし入り) | https://810eigo-droid.github.io/lp-preview/yoshinori/index2-1.html |
-| v1サンプルB(紺×白ミックス・透かし入り) | https://810eigo-droid.github.io/lp-preview/yoshinori/index3.html |
+| 旧バージョン(v1・仮データ) | https://810eigo-droid.github.io/lp-preview/yoshinori/zz-boto/v1/ |
+| v1サンプルA(全面ダーク・透かし入り) | https://810eigo-droid.github.io/lp-preview/yoshinori/zz-boto/v1-a-dark/ |
+| v1サンプルB(紺×白ミックス・透かし入り) | https://810eigo-droid.github.io/lp-preview/yoshinori/zz-boto/v1-b-navy/ |
 
 ※ 各ページには `noindex` を入れてあり、検索エンジンには載らない。本公開時は本番サーバーへ移す。
 
 ## 画像ファイル名一覧 v2（包丁人よしのり・実写真）
 
 `yoshinori/images/` に以下の名前(すべてWEBP)でアップロードすると自動で表示される。
-旧 img01〜img14.webp は旧バージョン(index-v1.html / index2 / index3)用にそのまま残す。
+旧 img01〜img14.webp は旧バージョン（yoshinori/zz-boto/ の中）用にそのまま残す。
 
 | ファイル名 | 内容 | 実寸(受領済み) |
 |---|---|---|
