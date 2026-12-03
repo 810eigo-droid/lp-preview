@@ -320,19 +320,19 @@ dialog .btn{margin-top:18px;height:48px}
 @media(prefers-reduced-motion:reduce){.fv-sunlight{display:none}}
 </style><style>
 #flow .st{position:relative}
-#flow .st:not(.fl-rest .st:last-child)::after{content:"";position:absolute;pointer-events:none;z-index:2;background:var(--flow-arrow) center/100% 100% no-repeat}
+#flow .st:not(:where(.fl-rest .st:last-child))::after{content:"";position:absolute;pointer-events:none;z-index:2;background:var(--flow-arrow) center/100% 100% no-repeat}
 #flow{--flow-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 22' fill='none' stroke='%2392714c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 17Q13 4 34 10m-6-6 7 6-8 4'/%3E%3C/svg%3E")}
 @media(min-width:900px){
 #flow .fl-grid{row-gap:68px}
-#flow .st:not(.fl-rest .st:last-child)::after{width:32px;height:20px;top:64px;right:-30px}
+#flow .st:not(:where(.fl-rest .st:last-child))::after{width:32px;height:20px;top:64px;right:-30px}
 #flow .fl-ok .st:first-of-type::after{right:-16px}
 #flow .fl-rest .st:first-child::after{background:none;top:auto;left:50%;bottom:-35px;width:calc(200% + 64px);height:30px;transform:translateX(-100%);border-bottom:1.5px solid #92714c;border-right:1.5px solid #92714c;border-bottom-right-radius:18px}
 #flow .fl-rest .st:nth-child(2)::before{content:"";position:absolute;left:50%;top:-35px;width:18px;height:24px;border-left:1.5px solid #92714c;border-top:1.5px solid #92714c;border-top-left-radius:15px}
 #flow .fl-rest .st:nth-child(2) .st-top::before{content:"";position:absolute;left:calc(50% - 3.5px);top:-18px;width:8px;height:8px;border-right:1.5px solid #92714c;border-bottom:1.5px solid #92714c;transform:rotate(45deg)}
 }
 @media(max-width:899px){
-#flow .st:not(.fl-rest .st:last-child){padding-bottom:45px}
-#flow .st:not(.fl-rest .st:last-child)::after{width:26px;height:17px;bottom:10px;left:calc(50% - 13px);transform:rotate(88deg)}
+#flow .st:not(:where(.fl-rest .st:last-child)){padding-bottom:45px}
+#flow .st:not(:where(.fl-rest .st:last-child))::after{width:26px;height:17px;bottom:10px;left:calc(50% - 13px);transform:rotate(88deg)}
 }
 </style></head>
 <body>
