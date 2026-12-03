@@ -13,6 +13,7 @@
 | 同 お問い合わせフォーム（3ステップ案・送信なし） | https://810eigo-droid.github.io/lp-preview/act-atkey/form.html |
 | **ビジたね（ビジネスの種）LP【決定 E案2】**（ボツ・過去の案は business-no-tane-e2/zz-boto/ の中。一覧は business-no-tane-e2/README.md） | https://810eigo-droid.github.io/lp-preview/business-no-tane-e2/ |
 | Good Pluck メンズアニソンD&Vプロジェクト オーディションLP（AIラフ忠実再現・画像はプレースホルダー。別案 alt・space は goodpluck/zz-boto/ の中） | https://810eigo-droid.github.io/lp-preview/goodpluck/ |
+| **さくらレーベン 中古マンション購入相談LP【A案・推奨】**（V1は sakuraleben-v1/ 直下。一覧は sakuraleben-v1/README.md） | https://810eigo-droid.github.io/lp-preview/sakuraleben-v1/a/ |
 | 包丁人よしのり 宴会LP【v2・実データ版】(透かしなし) | https://810eigo-droid.github.io/lp-preview/yoshinori/ |
 | 旧バージョン(v1・仮データ) | https://810eigo-droid.github.io/lp-preview/yoshinori/zz-boto/v1/ |
 | v1サンプルA(全面ダーク・透かし入り) | https://810eigo-droid.github.io/lp-preview/yoshinori/zz-boto/v1-a-dark/ |
