@@ -649,16 +649,16 @@ window.addEventListener('scroll',u,{passive:true});u()})();
 <div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div><script>
 (() => {
   const video = document.querySelector('.fv-sunlight');
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let visible = false;
-  function updateLight() {
-    if (motion.matches || !visible || document.hidden) { video.pause(); return; }
-    if (!video.hasAttribute('src')) video.src = video.dataset.src;
-    video.play().catch(() => {});
+  const rays = document.querySelector('.fv-window-light');
+  const finish = () => { video.pause(); video.style.display = 'none'; rays.style.display = 'none'; };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); return; }
+  video.loop = false;
+  video.src = video.dataset.src;
+  video.play().catch(() => {});
+  for (const layer of [video, rays]) {
+    layer.animate([{opacity:getComputedStyle(layer).opacity,offset:0},{opacity:getComputedStyle(layer).opacity,offset:.72},{opacity:0,offset:1}],{duration:6000,fill:'forwards'});
   }
-  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; updateLight(); }).observe(video.parentElement);
-  motion.addEventListener('change', updateLight);
-  document.addEventListener('visibilitychange', updateLight);
+  setTimeout(finish,6000);
 })();
 </script><script>
 (() => {
