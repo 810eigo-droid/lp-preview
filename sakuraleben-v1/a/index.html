@@ -465,7 +465,7 @@ footer{padding-bottom:calc(58px + var(--band))}
   #voices blockquote{font-size:calc(clamp(1.15rem,1.6vw,1.5rem) + 1px)}
   #voices .seminar-voice details p,#voices .sl-three li p{font-size:calc(1rem + 1px)}
 }
-</style></head>
+</style><style>#points h2 .sl-ink{background-image:linear-gradient(transparent 73%,#dcc38ac9 73%,#dcc38ac9 95%,transparent 95%)}@media(prefers-reduced-motion:no-preference){#points h2 .sl-ink.sl-play{animation-duration:1.05s}}</style></head>
 <body>
 
 <header class="hd" id="page-start">
@@ -528,7 +528,7 @@ footer{padding-bottom:calc(58px + var(--band))}
   <!-- 04 4つの視点 -->
   <section class="sec points" id="points">
     <div class="wrap">
-      <div class="sec-head"><p class="lbl"><span class="en">04</span><i></i>4 POINTS OF VIEW</p><h2 class="h2">私が物件を選ぶときに、<br>必ず見ること。</h2></div>
+      <div class="sec-head"><p class="lbl"><span class="en">04</span><i></i>4 POINTS OF VIEW</p><h2 class="h2">私が物件を選ぶときに、<br><span class="sl-ink">必ず見ること。</span></h2></div>
       <div class="pt-grid">
         <article class="pt"><img src="images/corridor.webp" alt="共用廊下のイメージ" width="508" height="508"><div class="pt-t"><span class="en">01</span><h3>管理と修繕の状態</h3></div><p class="tx">管理規約、長期修繕計画、修繕積立金の推移まで確認します。購入後に負担が増えないかを見ます。</p></article>
         <article class="pt"><img src="images/evening.webp" alt="夕方の帰り道のイメージ" width="508" height="508"><div class="pt-t"><span class="en">02</span><h3>一人暮らしの安心感</h3></div><p class="tx">オートロックや共用部の状態、夜道の様子、最寄り駅からの帰り道まで、実際に歩いて確認します。</p></article>
@@ -698,7 +698,7 @@ window.addEventListener('scroll',u,{passive:true});u()})();
     });
   }
   observe('.sl-ink, .sl-phrase-shift');
-  observe('.sl-worries h2, #points h2, #flow h2, .sl-fit h2, #voices h2', 'mask');
+  observe('.sl-worries h2, #flow h2, .sl-fit h2, #voices h2', 'mask');
   observe('.sl-worries figure img', 'drop', (el,i) => el.style.animationDelay = (i * .07) + 's');
   observe('#flow .st-img', 'slide', (el,i) => el.style.setProperty('--sl-x', i % 2 ? '12px' : '-12px'));
   observe('#points .pt img', 'zoom', el => el.style.setProperty('--sl-scale','.96'));
