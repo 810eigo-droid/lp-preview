@@ -13,12 +13,13 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
 -->
 <meta name="robots" content="noai, noimageai">
 
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>中古マンション購入相談｜さくらレーベン（A案）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--g:#2F5D55;--g2:#22443E;--sk:#F1DDE0;--sk2:#D9A3AC;--skt:#8A4652;--gray:#F5F5F5;--paper:#FAF8F5;--ink:#1F2A28;--tx:#3F4A48;--sub:#5B6663;--line:#E3E0DA;--band:34px}
 *{box-sizing:border-box}
@@ -71,7 +72,7 @@ h1,h2,h3{margin:0;font-family:'Shippori Mincho',serif;font-weight:600;letter-spa
 .eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.06em;color:var(--g);font-weight:500;line-height:1.4}
 .eyebrow::before{content:"";width:20px;height:1px;background:var(--g)}
 .fv h1{font-size:29px;line-height:1.48;margin-top:14px}
-.fv h1 span{color:var(--g)}
+.fv h1 .h1b{color:var(--g)}
 .fv-lead{margin-top:14px;font-size:13.5px;line-height:1.85;color:#4A5553}
 .fv-cta{margin-top:20px}
 
@@ -210,6 +211,8 @@ dialog .btn{margin-top:18px;height:48px}
   .fv-cta{display:flex;align-items:center;gap:28px;margin-top:40px}
   .fv-cta .btn{width:auto;padding:0 52px;height:72px;font-size:18px}
   .fv-cta .note{text-align:left;margin:0;font-size:13px}
+  .hd-menu{display:none}
+  .fv-ok .dot{width:12px;height:12px;border-radius:50%;background:var(--g)}
   .w-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
   .w-item{flex-direction:column;text-align:center;padding:36px 32px 40px;gap:22px;border-radius:0}
   .w-item img{width:128px;height:128px}
@@ -267,32 +270,68 @@ dialog .btn{margin-top:18px;height:48px}
   .fv-txt{max-width:64%}
   .fv-card{padding:16px 26px 16px 18px;gap:16px}.av{width:64px;height:64px}.av svg{width:32px;height:32px}.fv-card-t strong{font-size:19px}
 }
-@media (max-width:899px){.quote-pc,.fv-ok,.flow-head .btn,.pc-br{display:none}}
+@media (max-width:899px){
+  .hd{position:relative;height:58px;background:#FCF8F5;border-bottom:0;padding:0 12px 0 20px}
+  .hd-line{display:none}
+  .hd-menu{width:48px;height:48px;border:0;background:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;cursor:pointer;padding:0}
+  .hd-menu span{display:block;width:28px;height:2px;background:var(--g);border-radius:2px;transition:transform .25s,opacity .25s}
+  .hd-menu[aria-expanded="true"] span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+  .hd-menu[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .hd-menu[aria-expanded="true"] span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+  .hd nav.open{display:flex;flex-direction:column;position:absolute;top:58px;left:0;right:0;z-index:60;background:#FCF8F5;padding:8px 20px 20px;box-shadow:0 12px 24px rgba(31,42,40,.12)}
+  .hd nav.open a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:15px}
+  .fv{position:relative;background:#FCF6F1}
+  .fv-photo{height:auto;aspect-ratio:887/954}
+  .fv-photo::before{content:"";position:absolute;inset:0 0 auto 0;height:48%;background:linear-gradient(180deg,rgba(252,248,245,.5),rgba(252,248,245,0));z-index:1;pointer-events:none}
+  .fv-wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:10vw;z-index:1}
+  .fv-pill{display:none}
+  .fv-card{display:flex;position:absolute;z-index:2;right:3.4vw;bottom:8.6vw;align-items:center;gap:10px;background:rgba(255,255,255,.95);border-radius:10px;padding:10px 16px 10px 10px;box-shadow:0 8px 20px rgba(31,42,40,.12)}
+  .av{width:40px;height:40px;border-radius:50%;background:#E6E7E6;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .av svg{width:22px;height:22px}
+  .fv-card-t{display:flex;flex-direction:column;line-height:1.45}
+  .fv-card-t span{display:none}
+  .fv-card-t strong{font-family:'Shippori Mincho',serif;font-size:14.5px;font-weight:600;letter-spacing:.1em}
+  .fv-card-t em{font-style:normal;font-size:11px;font-weight:700;color:var(--g)}
+  .fv-txt{padding:0 24px 44px}
+  .eyebrow{position:absolute;z-index:2;top:7.6vw;left:5.9vw;font-size:12.5px;font-weight:700}
+  .fv h1{margin:0}
+  .h1br{display:none}
+  .h1a{position:absolute;z-index:2;top:13.4vw;left:5.6vw;font-size:min(8.4vw,42px);line-height:1.3;font-weight:800;letter-spacing:-.01em;color:var(--ink);text-shadow:0 0 18px rgba(252,248,245,.9)}
+  .h1b{display:block;margin-top:0;font-size:min(8.1vw,40px);line-height:1.38;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
+  .fv-lead{margin-top:12px;font-size:14px;line-height:1.7;color:#2E3836;word-break:auto-phrase}
+  .fv-ok{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;font-weight:700;color:var(--g)}
+  .fv-ok .dot{width:13px;height:13px;border-radius:50%;background:var(--g);flex-shrink:0}
+  .fv-cta{margin-top:16px}
+  .fv-cta .btn{height:56px;border-radius:12px;font-size:17px}
+  .fv-cta .note{font-size:13px;color:#2E3836;margin-top:12px}
+}
+@media (max-width:899px){.quote-pc,.flow-head .btn,.pc-br{display:none}}
 </style>
 </head>
 <body>
 
 <header class="hd">
   <a href="#top" class="logo"><span class="min">さくらレーベン</span><span class="en">SAKURA LEBEN</span></a>
-  <nav aria-label="ページ内">
+  <nav id="gnav" aria-label="ページ内">
     <a href="#about">代表紹介</a><a href="#points">選ぶときの視点</a><a href="#flow">ご相談の流れ</a><a href="#faq">よくある質問</a>
   </nav>
   <button class="hd-line js-line" type="button">LINEで相談する</button>
+  <button class="hd-menu" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><span></span><span></span><span></span></button>
 </header>
 
 <main id="top">
   <!-- 01 ファーストビュー -->
   <section class="fv">
     <div class="fv-photo">
-      <picture><source media="(min-width:900px)" srcset="images/fv-room.webp"><img src="images/fv-room-sp.webp" alt="窓から光が入る明るい相談スペースのイメージ" width="860" height="644"></picture>
-      <span class="fv-pill">まだ買うか決めていなくても大丈夫です</span>
+      <picture><source media="(min-width:900px)" srcset="images/fv-room.webp"><img src="images/fv-room-sp2.webp" alt="窓から光が入る明るい相談スペースのイメージ" width="887" height="954"></picture>
+      <svg class="fv-wave" viewBox="0 0 390 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26C60 10 120 2 180 12S300 38 390 24V40H0Z" fill="#FCF6F1"/></svg>
       <div class="fv-card"><span class="av" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 24 24" fill="#9A9FA0"><circle cx="12" cy="8.2" r="4.2"/><path d="M3.8 20.5c.9-4.2 4.2-6.6 8.2-6.6s7.3 2.4 8.2 6.6z"/></svg></span><div class="fv-card-t"><span>REPRESENTATIVE</span><strong>代表　涌波 文絵</strong><em>業界歴12年・FP資格</em></div></div>
     </div>
     <div class="fv-txt">
       <p class="eyebrow">都内・埼玉｜単身女性のための個別相談</p>
-      <h1>一人で買う<br>中古マンション。<br><span>選び方から、<br>私が一緒に考えます。</span></h1>
+      <h1><span class="h1a">一人で買う<br>中古マンション。</span><br class="h1br"><span class="h1b">選び方から、<br>私が一緒に考えます。</span></h1>
       <p class="fv-lead">都内・埼玉で自宅購入を考えている単身女性のための個別相談です。物件探しからローン、契約・引渡しまで、業界歴12年、FP資格を持つ代表が責任をもって担当します。</p>
-      <p class="fv-ok">● まだ買うか決めていなくても大丈夫です</p>
+      <p class="fv-ok"><span class="dot" aria-hidden="true"></span>まだ買うか決めていなくても大丈夫です</p>
       <div class="fv-cta" id="fv-cta">
         <button class="btn js-line" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4c-4.97 0-9 3.13-9 7 0 2.4 1.56 4.52 3.94 5.78L6 20l3.6-2.2c.78.13 1.58.2 2.4.2 4.97 0 9-3.13 9-7s-4.03-7-9-7z"/></svg>LINEで相談する <span class="ar" aria-hidden="true">↗</span></button>
         <p class="note">相談は無料です。<br class="pc-br">しつこい営業はしません。</p>
@@ -454,6 +493,7 @@ dialog .btn{margin-top:18px;height:48px}
 <dialog id="dlg"><p>確認用デザインです。公式LINEのURLを受領後に接続します。</p><form method="dialog"><button class="btn">閉じる</button></form></dialog>
 
 <script>
+(function(){var b=document.querySelector('.hd-menu'),n=document.getElementById('gnav');b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く')});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')})})})();
 document.querySelectorAll('.js-line').forEach(function(b){b.addEventListener('click',function(){document.getElementById('dlg').showModal()})});
 (function(){var s=document.getElementById('sticky'),a=document.getElementById('fv-cta'),c=document.getElementById('contact');
 function u(){var past=a.getBoundingClientRect().bottom<0,end=c.getBoundingClientRect().top<window.innerHeight;var on=past&&!end;s.classList.toggle('on',on);s.setAttribute('aria-hidden',on?'false':'true');s.querySelector('button').tabIndex=on?0:-1}
