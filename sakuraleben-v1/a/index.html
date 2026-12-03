@@ -352,6 +352,15 @@ dialog .btn{margin-top:18px;height:48px}
 #letter-reader .letter-scroll{overflow:auto;max-height:65dvh}
 #letter-reader .letter-scroll img{width:100%;min-width:800px;max-width:none;height:auto}
 html:has(#letter-reader[open]){overflow:hidden}
+</style><style>
+@media(min-width:900px){
+#faq .sec-head{min-height:570px}
+#faq .sec-head::before{left:clamp(-120px,-7vw,-48px);right:-60px;top:95px;height:clamp(475px,36vw,575px);background-position:48% 35%;opacity:.45;mask-image:radial-gradient(ellipse at 50% 49%,#000 39%,transparent 76%)}
+}
+@media(max-width:899px){
+#faq .sec-head{min-height:clamp(156px,40vw,215px)}
+#faq .sec-head::before{right:-3%;top:-12px;width:64%;height:calc(100% + 16px);background-position:50% 32%;opacity:.38}
+}
 </style></head>
 <body>
 
