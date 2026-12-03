@@ -17,7 +17,7 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
 <title>中古マンション購入相談｜さくらレーベン（A案）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--g:#2F5D55;--g2:#22443E;--sk:#F1DDE0;--sk2:#D9A3AC;--skt:#8A4652;--gray:#F5F5F5;--paper:#FAF8F5;--ink:#1F2A28;--tx:#3F4A48;--sub:#5B6663;--line:#E3E0DA;--band:34px}
 *{box-sizing:border-box}
@@ -101,15 +101,24 @@ h1,h2,h3{margin:0;font-family:'Shippori Mincho',serif;font-weight:600;letter-spa
 .pt-t h3{font-size:19px}
 
 /* 05 */
-.flow-ok{background:var(--sk);border-radius:14px;padding:20px 18px 6px}
-.flow-ok>p{font-size:12px;font-weight:700;color:var(--skt);letter-spacing:.04em;margin-bottom:14px}
-.step{display:flex;gap:16px;padding-bottom:20px}
-.num{width:40px;height:40px;flex-shrink:0;border-radius:50%;border:1px solid var(--g);color:var(--g);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:19px}
-.flow-ok .num{background:var(--g);color:#fff}
-.step h3{font-size:17px;margin:7px 0 6px}
-.step p{font-size:13.5px;line-height:1.85;color:var(--tx)}
-.flow-rest{padding:22px 18px 0}
-.flow-cta{margin-top:20px}
+.flow-h{display:flex;align-items:flex-end;gap:10px}
+.flow-h .leaf{width:64px;height:auto;margin-bottom:2px;mix-blend-mode:multiply}
+.fl-ok{background:#FBEDED;border-radius:16px;padding:22px 18px 8px}
+.fl-ok-lbl{text-align:center;font-size:12px;font-weight:700;color:var(--skt);letter-spacing:0;white-space:nowrap;line-height:1.6;margin-bottom:6px}
+.fl-ok-lbl::before{content:"＼ "}.fl-ok-lbl::after{content:" ／"}
+.st{padding:18px 0 22px}
+.fl-ok .st+.st{border-top:1px solid #E9CFD2}
+.fl-rest .st{border-top:1px solid var(--g);padding-top:22px}
+.fl-rest{margin-top:28px;padding:0 4px}
+.st-top{display:flex;align-items:center;gap:12px}
+.st-img{flex:1;min-width:0;height:132px;display:flex;justify-content:center}
+.st-img img{height:100%;width:auto;max-width:100%;object-fit:contain;-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
+.fl-rest .st-img img{mix-blend-mode:multiply}
+.num{width:46px;height:46px;flex-shrink:0;border-radius:50%;border:1.5px solid var(--g);color:var(--g);display:flex;align-items:center;justify-content:center;font-family:'Shippori Mincho',serif;font-weight:600;font-size:21px;line-height:1;box-sizing:border-box;align-self:flex-start;margin-top:6px}
+.fl-ok .num{background:var(--g);border-color:var(--g);color:#fff}
+.st h3{font-size:19px;font-weight:700;line-height:1.5;margin:12px 0 6px}
+.st p{font-size:13.5px;line-height:1.9;color:var(--tx)}
+.flow-cta{margin-top:24px}
 
 /* 06 */
 .fit{background:var(--paper)}
@@ -213,17 +222,19 @@ dialog .btn{margin-top:18px;height:48px}
   .pt img{height:340px}
   .pt-t .en{font-size:40px}.pt-t h3{font-size:23px}
   .flow-head{display:flex;justify-content:space-between;align-items:flex-end}
-  .flow-head .btn{width:auto;padding:0 32px;height:56px;font-size:15px}
-  .flow-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-  .flow-ok{grid-column:span 2;border-radius:0;padding:28px 32px 16px}
-  .flow-ok>p{font-size:13px}
-  .flow-ok-in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
-  .flow-rest{display:contents}
-  .step{flex-direction:column;gap:12px}
-  .flow-rest .step{border-top:1px solid var(--g);padding:28px 8px 0}
-  .num{width:48px;height:48px;font-size:22px}
-  .step h3{font-size:20px;margin:0}
-  .step p{font-size:14.5px}
+  .flow-head .btn{width:auto;padding:0 36px;height:60px;font-size:16px}
+  .flow-h .leaf{width:120px}
+  .fl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;row-gap:28px}
+  .fl-ok{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:0;padding:22px 0 26px;border-radius:14px}
+  .fl-ok-lbl{grid-column:1/-1;text-align:left;padding:0 28px;font-size:14.5px;letter-spacing:.04em;margin-bottom:0}
+  .fl-ok .st{padding:14px 28px 0}
+  .fl-ok .st+.st{border-top:0;border-left:1px solid #E9CFD2}
+  .fl-rest{display:contents}
+  .fl-rest .st{padding:26px 6px 0;margin-top:0}
+  .st-img{height:150px}
+  .num{width:56px;height:56px;font-size:26px}
+  .st h3{font-size:clamp(21px,1.9vw,25px);margin:16px 0 10px}
+  .st p{font-size:14.5px}
   .flow-cta{display:none}
   .fit .sec-head{text-align:center}.fit .lbl{justify-content:center}
   .fit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
@@ -334,22 +345,20 @@ dialog .btn{margin-top:18px;height:48px}
   <section class="sec" id="flow">
     <div class="wrap">
       <div class="sec-head flow-head">
-        <div><p class="lbl"><span class="en">05</span><i></i>FLOW</p><h2 class="h2">ご相談の流れ</h2></div>
+        <div><p class="lbl"><span class="en">05</span><i></i>FLOW</p><div class="flow-h"><h2 class="h2">ご相談の流れ</h2><img class="leaf" src="images/leaf.webp" alt=""></div></div>
         <button class="btn js-line" type="button">LINEで相談する <span class="ar" aria-hidden="true">↗</span></button>
       </div>
-      <div class="flow-grid">
-        <div class="flow-ok">
-          <p>ここまでは、買うと決めていなくて大丈夫です</p>
-          <div class="flow-ok-in">
-            <div class="step"><span class="num">1</span><div><h3>LINEでご相談</h3><p>決まっている範囲で、まだ決まっていなくても大丈夫です。</p></div></div>
-            <div class="step"><span class="num">2</span><div><h3>状況を整理する</h3><p>「今、買うべきか」「いつ頃がよいか」「無理のない予算はいくらか」を一緒に整理します。まだ早い、買わない、という結論になっても構いません。</p></div></div>
-          </div>
+      <div class="fl-grid">
+        <div class="fl-ok">
+          <p class="fl-ok-lbl">ここまでは、買うと決めていなくて大丈夫です</p>
+          <div class="st"><div class="st-top"><span class="num">1</span><div class="st-img"><img src="images/flow-1.webp" alt="スマートフォンのLINEで相談するイラスト"></div></div><h3>LINEでご相談</h3><p>決まっている範囲で、まだ決まっていなくても大丈夫です。</p></div>
+          <div class="st"><div class="st-top"><span class="num">2</span><div class="st-img"><img src="images/flow-2.webp" alt="代表と一緒に状況を整理するイラスト"></div></div><h3>状況を整理する</h3><p>「今、買うべきか」「いつ頃がよいか」「無理のない予算はいくらか」を一緒に整理します。まだ早い、買わない、という結論になっても構いません。</p></div>
         </div>
-        <div class="flow-rest">
-          <div class="step"><span class="num">3</span><div><h3>ローンの目安を一緒に確認</h3><p>年収やご状況から、無理のない借入額を整理します。金利が上がった場合の返済額も、あわせて試算します。</p></div></div>
-          <div class="step"><span class="num">4</span><div><h3>厳選した物件をご提案</h3><p>条件に合う物件を絞ってお送りします。管理状態などの確認結果も添えます。</p></div></div>
-          <div class="step"><span class="num">5</span><div><h3>内見・購入判断</h3><p>ご一緒に内見し、気になる点はその場で確認します。決めるのは、あなたです。</p></div></div>
-          <div class="step"><span class="num">6</span><div><h3>契約・お引渡しまで担当</h3><p>手続きは分かりやすくご説明しながら、最後まで同じ担当者が進めます。</p></div></div>
+        <div class="fl-rest">
+          <div class="st"><div class="st-top"><span class="num">3</span><div class="st-img"><img src="images/flow-3.webp" alt="電卓と返済計画のイラスト"></div></div><h3>ローンの目安を一緒に確認</h3><p>年収やご状況から、無理のない借入額を整理します。金利が上がった場合の返済額も、あわせて試算します。</p></div>
+          <div class="st"><div class="st-top"><span class="num">4</span><div class="st-img"><img src="images/flow-4.webp" alt="間取り図と物件写真のイラスト"></div></div><h3>厳選した物件をご提案</h3><p>条件に合う物件を絞ってお送りします。管理状態などの確認結果も添えます。</p></div>
+          <div class="st"><div class="st-top"><span class="num">5</span><div class="st-img"><img src="images/flow-5.webp" alt="内見するお部屋のイラスト"></div></div><h3>内見・購入判断</h3><p>ご一緒に内見し、気になる点はその場で確認します。決めるのは、あなたです。</p></div>
+          <div class="st"><div class="st-top"><span class="num">6</span><div class="st-img"><img src="images/flow-6.webp" alt="鍵を受け取るイラスト"></div></div><h3>契約・お引渡しまで担当</h3><p>手続きは分かりやすくご説明しながら、最後まで同じ担当者が進めます。</p></div>
         </div>
       </div>
       <div class="flow-cta"><button class="btn js-line" type="button">まずはLINEで相談する <span class="ar" aria-hidden="true">↗</span></button></div>
