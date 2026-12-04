@@ -75,19 +75,27 @@ button{font-family:inherit;cursor:pointer}
 .hd-nav{display:none}
 @media (max-width:379px){.logo span{font-size:9.5px}.hd-tel{padding:0 10px;font-size:12px}.hd-tel .ico{display:none}}
 /* FV */
-.fv{position:relative;padding:0 0 40px}
-.fv-photo{height:min(105vw,440px);overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,#000 42%,transparent 100%);mask-image:linear-gradient(to bottom,#000 42%,transparent 100%)}
+.fv{position:relative;padding:50px 0 40px}
+.fv-photo{height:min(76vw,320px);overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 12%,#000 44%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 12%,#000 44%,transparent 100%)}
 .fv-photo img,.vthumb img{height:100%}
-.fv-photo img{width:100%;object-fit:cover;object-position:62% 30%}
-.fv-text{position:relative;margin-top:-92px;padding:0 24px;text-shadow:0 0 12px var(--ground),0 0 4px var(--ground)}
-.fv-text .en{font-size:19px}
+.fv-photo img{width:100%;object-fit:cover;object-position:62% 30%;transform:scale(1.22);transform-origin:64% 92%}
+.fv::before{content:"";position:absolute;left:-30%;top:min(66vw,280px);width:120%;height:460px;background:radial-gradient(closest-side,rgba(246,217,207,.55),transparent);pointer-events:none}
+.fv-badge{position:absolute;top:6px;right:12px;z-index:2;width:106px;height:106px;border-radius:50%;background:rgba(255,253,250,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 14px 26px -16px rgba(120,70,55,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);line-height:1.25}
+.fv-badge::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1px dashed #D9A595}
+.fv-badge img{width:34px;height:auto;margin-bottom:2px}
+.fv-badge b{font-family:var(--maru);font-size:13px;color:var(--rose-d)}
+.fv-badge span{font-size:8.5px;color:var(--sub);letter-spacing:0;white-space:nowrap}
+.fv-text{position:relative;margin-top:-64px;padding:0 24px;text-shadow:0 0 12px var(--ground),0 0 4px var(--ground)}
+.fv-text .en{display:none}
+.fv-en-top{position:absolute;top:16px;left:22px;z-index:2;font-size:30px;line-height:1;color:var(--rose);text-shadow:0 0 14px rgba(255,255,255,.95),0 0 4px rgba(255,255,255,.9)}
 .fv h1{margin-top:12px;font-weight:400}
 .fv-area{display:inline-block;font-size:13px;font-weight:700;color:#4F4540;letter-spacing:.08em;padding-bottom:4px;border-bottom:1.5px solid #9DB4A0}
 .fv-hand{display:block;font-family:'Zen Kurenaido',sans-serif;font-size:clamp(22px,6.8vw,28px);color:var(--rose);margin-top:14px;line-height:1.3}
 .swoosh{display:block;width:min(100%,300px);height:14px;margin-top:2px;fill:none;stroke:#D9A595;stroke-width:2;stroke-linecap:round}
 .fv-avg{display:block;font-family:var(--maru);font-weight:700;font-size:20px;margin-top:10px;line-height:1.3}
 .fv-avg em{font-style:normal;font-size:36px;color:var(--rose);letter-spacing:.02em}
-.fv-big{display:block;font-family:var(--maru);font-weight:700;font-size:clamp(38px,12vw,48px);line-height:1.2;letter-spacing:.04em;margin-top:2px}
+.fv-big{display:block;font-family:var(--maru);font-weight:700;font-size:clamp(42px,13.4vw,54px);line-height:1.2;letter-spacing:.04em;margin-top:2px}
+.fv-big span{background:linear-gradient(transparent 66%,rgba(232,178,160,.5) 66%,rgba(232,178,160,.5) 90%,transparent 90%);padding:0 2px}
 .fv-card{margin:24px 16px 0;position:relative;background:#fff;border-radius:28px;padding:20px 20px 22px;box-shadow:0 20px 40px -24px rgba(120,80,60,.35)}
 .fv-card .points{margin-top:0}
 .points{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
@@ -311,14 +319,17 @@ button{font-family:inherit;cursor:pointer}
   .hd-tel{font-size:15px;padding:0 18px}
   .fv{padding:0;overflow:hidden}
   .fv-photo{position:absolute;top:0;right:0;bottom:0;width:64%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%);mask-image:linear-gradient(to right,transparent 0%,#000 32%)}
-  .fv-photo img{object-position:55% 40%}
+  .fv-photo img{object-position:55% 40%;transform:scale(1.14);transform-origin:70% 100%}
+  .fv::before,.fv-badge,.fv-en-top{display:none}
+  .fv-text .en{display:block}
+  .fv-big span{background:linear-gradient(transparent 70%,rgba(232,178,160,.45) 70%,rgba(232,178,160,.45) 90%,transparent 90%)}
   @media (min-width:1500px){
-    .fv::before{content:"";position:absolute;inset:0;background:url("https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%83%9E%E3%83%9E%E3%81%95%E3%82%93%E3%81%9F%E3%81%A1%E3%81%AE%E5%A3%B0.jpg") 0% 30%/cover no-repeat;filter:blur(10px) saturate(.85);opacity:.46;transform:scale(1.06);-webkit-mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%);mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%);pointer-events:none}
+    .fv::before{display:block;content:"";position:absolute;inset:0;background:url("https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%83%9E%E3%83%9E%E3%81%95%E3%82%93%E3%81%9F%E3%81%A1%E3%81%AE%E5%A3%B0.jpg") 0% 30%/cover no-repeat;filter:blur(10px) saturate(.85);opacity:.46;transform:scale(1.06);-webkit-mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%);mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%);pointer-events:none}
     .fv-photo{right:calc((100% - 1440px)/2);width:920px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%)}
   }
   .fv-in{position:relative;max-width:1200px;margin:0 auto;padding:80px 32px 88px}
   .fv-text{margin:0;padding:0;max-width:600px}
-  .fv-text .en{font-size:26px}
+  .fv-text .en{font-size:30px}
   .fv h1{margin-top:18px}
   .fv-area{font-size:15px;padding-bottom:6px;letter-spacing:.1em}
   .fv-hand{font-size:40px;margin-top:22px}
@@ -473,6 +484,8 @@ button{font-family:inherit;cursor:pointer}
 <div class="fv-photo">
 <img src="https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%83%9E%E3%83%9E%E3%81%95%E3%82%93%E3%81%9F%E3%81%A1%E3%81%AE%E5%A3%B0.jpg" alt="長岡京市の産後骨盤矯正 みやもと鍼灸整骨院の待合で赤ちゃんを抱っこしながら話すママさん" width="2000" height="1333" fetchpriority="high">
 </div>
+<p class="en fv-en-top" aria-hidden="true">Postpartum Care</p>
+<p class="fv-badge" aria-hidden="true"><img src="images/illust-stroller.png" alt="" width="116" height="120"><b>子連れOK</b><span>ベビーカーのまま</span></p>
 <div class="fv-in">
 <div class="fv-text">
 <p class="en">Postpartum Care</p>
@@ -481,7 +494,7 @@ button{font-family:inherit;cursor:pointer}
 <span class="fv-hand">赤ちゃんと一緒に通える、</span>
 <svg class="swoosh" viewBox="0 0 280 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 C 70 1, 160 2, 276 7"/></svg>
 <span class="fv-avg">平均<em>7〜8</em>回で終わる</span>
-<span class="fv-big">産後骨盤矯正</span>
+<span class="fv-big"><span>産後骨盤矯正</span></span>
 </h1>
 </div>
 <div class="fv-card">
@@ -603,7 +616,7 @@ button{font-family:inherit;cursor:pointer}
 </div>
 </article>
 <article class="rcard rv">
-<div class="rimg"><img src="images/reason-plan-v3.jpg" alt="カウンセリングで回数と費用を説明するスタッフ" loading="lazy" width="1000" height="750"></div>
+<div class="rimg"><img src="images/reason-plan-v2.jpg" alt="カウンセリングで回数と費用を説明するスタッフ" loading="lazy" width="1000" height="750"></div>
 <div class="rbody">
 <p class="no">02</p>
 <h3>回数も料金も最初にわかる</h3>
@@ -616,7 +629,7 @@ button{font-family:inherit;cursor:pointer}
 </div>
 </article>
 <article class="rcard rv">
-<div class="rimg"><img src="images/reason-reception-v3.jpg" alt="受付でお子様連れのママさんを迎えるスタッフ" loading="lazy" width="1000" height="750"></div>
+<div class="rimg"><img src="images/reason-reception-v2.jpg" alt="受付でお子様連れのママさんを迎えるスタッフ" loading="lazy" width="1000" height="750"></div>
 <div class="rbody">
 <p class="no">03</p>
 <h3>予約制で待ち時間なし</h3>
