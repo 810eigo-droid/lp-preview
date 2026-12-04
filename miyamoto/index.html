@@ -97,7 +97,7 @@ button{font-family:inherit;cursor:pointer}
 .mnav-bg .s2{top:150px;right:44px;width:10px;height:10px;fill:#B9CDBD;animation-delay:-1s}
 .mnav-bg .s3{bottom:200px;right:30px;width:16px;height:16px;fill:#D9B6D6;animation-delay:-2s}
 .mnav-bg .s4{bottom:120px;left:46px;width:9px;height:9px;animation-delay:-.5s}
-.mnav-in{position:relative;height:100%;overflow-y:auto;padding:14px 20px calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.mnav-in{position:relative;height:100%;overflow-y:auto;padding:calc(9px + env(safe-area-inset-top)) 16px calc(14px + env(safe-area-inset-bottom)) 20px;display:flex;flex-direction:column}
 .mnav-top{display:flex;align-items:center;justify-content:space-between}
 .mnav-logo{font-family:var(--maru);font-weight:700;font-size:18px;letter-spacing:.06em;line-height:1.2}
 .mnav-logo .en{display:block;font-size:18px;color:var(--rose);letter-spacing:.02em;font-weight:500}
@@ -106,22 +106,22 @@ button{font-family:inherit;cursor:pointer}
 .mnav-x span{position:absolute;left:50%;top:50%;width:20px;height:2.2px;margin:-1.1px 0 0 -10px;border-radius:2px;background:#B35A48;transform:rotate(45deg)}
 .mnav-x span+span{transform:rotate(-45deg)}
 .mnav-area{margin-top:10px;font-size:12px;color:var(--sub);letter-spacing:.06em}
-.mnav-list{display:flex;flex-direction:column;gap:8px;margin-top:18px}
-.mnav-list a{display:flex;align-items:center;gap:14px;min-height:52px;padding:6px 18px 6px 8px;border-radius:999px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 8px 20px -16px rgba(140,70,60,.6);color:var(--ink);text-decoration:none;opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .4s ease}
+.mnav-list{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.mnav-list a{display:flex;align-items:center;gap:14px;min-height:44px;padding:4px 16px 4px 5px;border-radius:999px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 8px 20px -16px rgba(140,70,60,.6);color:var(--ink);text-decoration:none;opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .4s ease}
 .mnav.on .mnav-list a{opacity:1;transform:none}
 .mnav-list a:nth-child(2){transition-delay:.04s}.mnav-list a:nth-child(3){transition-delay:.08s}.mnav-list a:nth-child(4){transition-delay:.12s}.mnav-list a:nth-child(5){transition-delay:.16s}.mnav-list a:nth-child(6){transition-delay:.2s}.mnav-list a:nth-child(7){transition-delay:.24s}
-.mnav-list .no{flex:none;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#fff;background:linear-gradient(145deg,#E8A897,#C8705A)}
+.mnav-list .no{flex:none;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#fff;background:linear-gradient(145deg,#E8A897,#C8705A)}
 .mnav-list a:nth-child(odd) .no{background:linear-gradient(145deg,#A9C4B0,#6F927B)}
 .mnav-list .tx{flex:1;display:flex;flex-direction:column;line-height:1.3}
-.mnav-list .tx em{font-family:'Cormorant Garamond',serif;font-size:13px;color:#B98B7E}
+.mnav-list .tx em{display:none;font-family:'Cormorant Garamond',serif;font-size:13px;color:#B98B7E}
 .mnav-list .tx b{font-family:var(--maru);font-size:16px;letter-spacing:.04em}
 .mnav-list a[hidden]{display:none}
 .mnav-list .arr{color:#D29A8A;font-size:22px;line-height:1}
 .mnav-list .mnav-camp{background:linear-gradient(120deg,#FFFFFF,#FBE6DE);border:1.5px dashed #DDA99A}
-.mnav-camp .no{background:linear-gradient(145deg,#B35A48,#8A3E30)!important;font-style:normal;font-family:var(--maru);font-size:11px;font-weight:700;line-height:1.15;text-align:center}
-.mnav-cta{margin-top:auto;padding-top:16px}
-.mnav-cta .btn-cta{min-height:60px}
-.mnav-ill{position:absolute;right:26px;top:74px;width:46px;opacity:.9;pointer-events:none;transform:rotate(6deg)}
+.mnav-camp .no{font-size:10px!important;background:linear-gradient(145deg,#B35A48,#8A3E30)!important;font-style:normal;font-family:var(--maru);font-size:11px;font-weight:700;line-height:1.15;text-align:center}
+.mnav-cta{padding-top:10px}
+.mnav-cta .btn-cta{min-height:54px}
+.mnav-cta .btn-row{margin-top:8px}
 /* TOPへ */
 .totop{position:absolute;left:14px;bottom:calc(100% + 12px);width:52px;height:52px;border:0;border-radius:50%;cursor:pointer;background:rgba(255,253,250,.95);color:#B35A48;box-shadow:0 10px 24px -10px rgba(120,70,60,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
 .totop::before{content:"";position:absolute;inset:4px;border-radius:50%;border:1px dashed #E2B4A6}
@@ -404,8 +404,14 @@ button{font-family:inherit;cursor:pointer}
 .rv .stat{opacity:0}
 .rv.in .stat{animation:pop .7s cubic-bezier(.3,1.4,.5,1) both}
 .rv.in .stat:nth-child(1){animation-delay:.35s}.rv.in .stat:nth-child(2){animation-delay:.5s}.rv.in .stat:nth-child(3){animation-delay:.65s}
-.bars s{transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.bars s{position:relative;overflow:hidden;transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1) .3s}
 .chart.in .bars s{transform:none}
+.bars .bar:nth-child(2) s{transition-delay:.5s}.bars .bar:nth-child(3) s{transition-delay:.7s}.bars .bar:nth-child(4) s{transition-delay:.9s}.bars .bar:nth-child(5) s{transition-delay:1.1s}.bars .bar:nth-child(6) s{transition-delay:1.3s}
+.bars s::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);animation:barShine 3.2s ease-in-out 2.6s infinite}
+.bars .bar:nth-child(even) s::after{animation-delay:2.9s}
+@keyframes barShine{0%{left:-40%}45%,100%{left:120%}}
+.bars b{opacity:0;transition:opacity .6s ease 1.2s}
+.chart.in .bars b{opacity:1}
 /* ボタンのきらっ */
 .btn-cta{position:relative;overflow:hidden}
 .btn-cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 4s ease-in-out infinite;pointer-events:none}
@@ -416,7 +422,8 @@ button{font-family:inherit;cursor:pointer}
   .mk{transition:none;background-size:100% 100%}
   .fv-photo,.fv-photo img,.fv-area-top,.fv-text .en,.fv-area,.fv-hand,.swoosh path,.fv-avg,.fv-big,.fv-big span,.fv-card,.fv-badge,.sh-photo img,.box-photo img,.pt-ill,.step-il img,.btn-cta::after,.camp-few,.rv.in .stat{animation:none}
   .swoosh path{stroke-dashoffset:0}.fv-badge{transform:rotate(-8deg)}
-  .sh-photo,.box-photo,.w-ill,.rv .stat,.rcard img,.bars s{opacity:1;transform:none;transition:none}
+  .sh-photo,.box-photo,.w-ill,.rv .stat,.rcard img,.bars s,.bars b{opacity:1;transform:none;transition:none}
+  .bars s::after{animation:none;display:none}
 }
 
 
@@ -615,8 +622,7 @@ button{font-family:inherit;cursor:pointer}
 <div class="mnav" id="mnav" hidden>
 <div class="mnav-bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><svg class="s1" viewBox="0 0 24 24"><path d="M12 1.5 13.7 10.3 22.5 12 13.7 13.7 12 22.5 10.3 13.7 1.5 12 10.3 10.3Z"/></svg><svg class="s2" viewBox="0 0 24 24"><path d="M12 1.5 13.7 10.3 22.5 12 13.7 13.7 12 22.5 10.3 13.7 1.5 12 10.3 10.3Z"/></svg><svg class="s3" viewBox="0 0 24 24"><path d="M12 1.5 13.7 10.3 22.5 12 13.7 13.7 12 22.5 10.3 13.7 1.5 12 10.3 10.3Z"/></svg><svg class="s4" viewBox="0 0 24 24"><path d="M12 1.5 13.7 10.3 22.5 12 13.7 13.7 12 22.5 10.3 13.7 1.5 12 10.3 10.3Z"/></svg></div>
 <div class="mnav-in" role="dialog" aria-modal="true" aria-label="メニュー">
-<div class="mnav-top"><p class="mnav-logo"><span class="en">Menu</span>みやもと鍼灸整骨院</p><button type="button" class="mnav-x" id="mnav-x" aria-label="メニューを閉じる"><span></span><span></span></button></div>
-<p class="mnav-area">長岡京市・京都市・向日市の産後骨盤矯正</p>
+<div class="mnav-top"><p class="mnav-logo"><span class="en">Menu</span></p><button type="button" class="mnav-x" id="mnav-x" aria-label="メニューを閉じる"><span></span><span></span></button></div>
 <nav class="mnav-list" aria-label="ページ内メニュー">
 <a href="#campaign" class="mnav-camp" id="mnav-camp"><span class="no">期間<br>限定</span><span class="tx"><em>Campaign</em><b>初回お試し 3,900円</b></span><span class="arr">›</span></a>
 <a href="#worries"><span class="no">01</span><span class="tx"><em>Worries</em><b>お悩み</b></span><span class="arr">›</span></a>
@@ -626,7 +632,6 @@ button{font-family:inherit;cursor:pointer}
 <a href="#voice"><span class="no">05</span><span class="tx"><em>Voice</em><b>ママさんの声</b></span><span class="arr">›</span></a>
 <a href="#faq"><span class="no">06</span><span class="tx"><em>Q&amp;A</em><b>よくある質問</b></span><span class="arr">›</span></a>
 </nav>
-<img class="mnav-ill" src="images/illust-stroller.png" alt="" width="116" height="120" loading="lazy">
 <div class="mnav-cta">
 <a class="btn btn-cta js-reserva" href="#">空きを見てネット予約<small>24時間 予約できます</small></a>
 <div class="btn-row">
@@ -1106,6 +1111,19 @@ var CHAT = {
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
     $$('.rv,.mk,.sh-photo').forEach(function(x){io.observe(x)});
   } else $$('.rv,.mk,.sh-photo').forEach(function(x){x.classList.add('in')});
+  /* アンケートの数字をカウントアップ */
+  (function(){
+    var ch=document.querySelector('.chart'); if(!ch||!('IntersectionObserver' in window)) return;
+    if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var bs=[].slice.call(ch.querySelectorAll('.bars b')), vals=bs.map(function(b){return parseInt(b.textContent,10)});
+    bs.forEach(function(b){b.textContent='0%'});
+    var o=new IntersectionObserver(function(es){ if(!es[0].isIntersecting) return; o.disconnect();
+      var t0=null; function step(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/1600), e=1-Math.pow(1-k,3);
+        bs.forEach(function(b,i){b.textContent=Math.round(vals[i]*e)+'%'}); if(k<1) requestAnimationFrame(step); }
+      setTimeout(function(){requestAnimationFrame(step)},500);
+    },{threshold:.3});
+    o.observe(ch);
+  })();
 })();
 </script>
 <div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
