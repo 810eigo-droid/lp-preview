@@ -166,6 +166,11 @@ button{font-family:inherit;cursor:pointer}
 .w-ill.wide{float:none;display:block;width:210px;max-width:100%;margin:12px 0 0 auto}
 .pt.g{background:var(--sage)} .pt.g b{color:var(--sage-ink)} .pt.g span{color:var(--sage-sub)}
 .fv-cta{margin-top:18px}
+/* スマホ：ネット予約のボタンだけ「産後骨盤矯正」のすぐ下に出す（電話・LINEは4つのポイントの下のまま） */
+.fv-card{display:flex;flex-direction:column}
+.fv-card .fv-cta{display:contents}
+.fv-card .fv-cta .btn-cta{order:-1;margin:0 0 20px}
+.fv-card .fv-cta .btn-row{margin-top:14px}
 /* campaign */
 .tag{display:inline-block;padding:4px 14px;border-radius:999px;background:#fff;color:var(--rose);font-size:12px;font-weight:700}
 .camp{padding:0 16px 48px}
@@ -471,7 +476,10 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
   .fv-avg{font-size:28px;margin-top:14px}
   .fv-avg em{font-size:54px}
   .fv-big{font-size:80px;line-height:1.15;margin-top:4px}
-  .fv-card{margin:28px 0 0;padding:0;background:none;box-shadow:none;max-width:640px}
+  .fv-card{display:block;margin:28px 0 0;padding:0;background:none;box-shadow:none;max-width:640px}
+  .fv-card .fv-cta{display:flex}
+  .fv-card .fv-cta .btn-cta{margin:0}
+  .fv-card .fv-cta .btn-row{margin-top:0}
   .points{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:32px}
   .pt{background:#fff}.pt.g{background:#fff}
   .pt b{font-size:19px}
@@ -1102,7 +1110,7 @@ var CHAT = {
 
   // 下の固定バー：ファーストビューを過ぎたら出す
   (function(){
-    var dock=$('.dock'), fv=$('.fv-cta')||$('.fv');
+    var dock=$('.dock'), fv=$('.fv .btn-cta')||$('.fv');
     function set(on){dock.classList.toggle('show',on); if(!on) setChat(false)}
     if('IntersectionObserver' in window){
       new IntersectionObserver(function(es){var e=es[0]; set(!e.isIntersecting && e.boundingClientRect.top<0)}).observe(fv);
