@@ -502,6 +502,12 @@ footer{padding-bottom:calc(58px + var(--band))}
     -webkit-mask-composite:source-in,source-over;mask-composite:intersect,add;
   }
 }
+</style><style>
+.hero-mark{background:linear-gradient(transparent 76%,#e6c679cc 76%,#e6c679cc 93%,transparent 93%) left center/100% 100% no-repeat}
+@media(prefers-reduced-motion:no-preference){
+.hero-mark.sl-play{animation:sl-underline .75s ease-out both}
+.hero-mark.sl-play:last-child{animation-delay:.55s}
+}
 </style></head>
 <body>
 
@@ -526,7 +532,7 @@ footer{padding-bottom:calc(58px + var(--band))}
     </div>
     <div class="fv-txt">
       <p class="eyebrow">都内・埼玉｜<span class="sl-ink">単身女性のための個別相談</span></p>
-      <h1><span class="h1a">一人で買う<br>中古マンション。</span><br class="h1br"><span class="h1b">選び方から、<br>私が一緒に考えます。</span></h1>
+      <h1><span class="h1a"><span class="hero-mark">一人で買う</span><br><span class="hero-mark">中古マンション。</span></span><br class="h1br"><span class="h1b">選び方から、<br>私が一緒に考えます。</span></h1>
       <p class="fv-lead">都内・埼玉で自宅購入を考えている単身女性のための個別相談です。購入するかどうかの整理から、物件探し、ローン、契約・引渡しまで、<strong class="sl-ink">業界歴12年、FP資格を持つ代表</strong>が責任をもって担当します。</p>
       <p class="fv-ok"><span class="dot" aria-hidden="true"></span>まだ買うか決めていなくても大丈夫です</p>
       <div class="fv-cta" id="fv-cta">
@@ -735,7 +741,7 @@ window.addEventListener('scroll',u,{passive:true});u()})();
       observer.observe(el);
     });
   }
-  observe('.sl-ink, .sl-phrase-shift');
+  observe('.sl-ink, .sl-phrase-shift, .hero-mark');
   observe('.sl-worries h2, #flow h2, .sl-fit h2, #voices h2', 'mask');
   observe('.sl-worries figure img', 'drop', (el,i) => el.style.animationDelay = (i * .07) + 's');
   observe('#flow .st-img', 'slide', (el,i) => el.style.setProperty('--sl-x', i % 2 ? '12px' : '-12px'));
