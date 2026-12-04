@@ -39,7 +39,7 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
   --maru:'Zen Maru Gothic',sans-serif; --en:'Cormorant Garamond',serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:#EFE7E0;color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,figure{margin:0}
 img,video{max-width:100%;height:auto;display:block}
@@ -66,7 +66,7 @@ button{font-family:inherit;cursor:pointer}
 .btn-line{background:var(--line-btn);color:var(--line-ink)}
 .btn-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 /* header */
-.hd{position:sticky;top:0;z-index:20;background:rgba(251,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid #EFE4DC}
+.hd{position:relative;top:0;z-index:20;background:rgba(251,247,242,.92);border-bottom:1px solid #EFE4DC}
 .hd-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px}
 .logo{display:flex;flex-direction:column;line-height:1.3}
 .logo b{font-family:var(--maru);font-size:18px;letter-spacing:.06em}
@@ -75,9 +75,9 @@ button{font-family:inherit;cursor:pointer}
 .hd-nav{display:none}
 .hd-tel{width:46px;height:46px;min-height:0;padding:0;justify-content:center;font-size:0;border-radius:50%}
 .hd-tel .ico{width:19px;height:19px}
-.hd-r{display:flex;align-items:center;gap:8px}
+.hd-r{display:flex;align-items:center;gap:8px;padding-right:60px}
 /* ハンバーガー */
-.hd-menu{position:relative;width:52px;height:52px;border:0;border-radius:50%;padding:0;cursor:pointer;background:linear-gradient(145deg,#FCE6DD 0%,#F4E2EE 100%);box-shadow:0 8px 18px -10px rgba(160,80,90,.55),inset 0 0 0 1.5px rgba(255,255,255,.8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.hd-menu{position:fixed;top:calc(9px + env(safe-area-inset-top));right:16px;z-index:45;width:52px;height:52px;border:0;border-radius:50%;padding:0;cursor:pointer;background:linear-gradient(145deg,#FCE6DD 0%,#F4E2EE 100%);box-shadow:0 8px 18px -10px rgba(160,80,90,.55),inset 0 0 0 1.5px rgba(255,255,255,.8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
 .hd-menu i{display:block;height:2.2px;border-radius:2px;background:#B35A48;transition:transform .35s ease,width .35s ease}
 .hd-menu i:nth-child(1){width:20px}.hd-menu i:nth-child(2){width:13px;margin-left:-7px;background:#D9907C}.hd-menu i:nth-child(3){width:17px;margin-left:3px}
 .hd-menu small{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:10px;line-height:1;color:#A8503F;margin-top:1px;letter-spacing:.04em}
@@ -374,6 +374,9 @@ button{font-family:inherit;cursor:pointer}
   .hd-nav a:hover{color:var(--rose)}
   .hd-tel{width:auto;height:auto;min-height:44px;font-size:15px;padding:0 18px;border-radius:999px}
   .hd-menu,.mnav{display:none!important}
+  .hd{position:sticky;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .hd-r{padding-right:0}
+  html{scroll-padding-top:80px}
   .totop{pointer-events:auto;left:auto;right:30px;bottom:96px}
   .fv{padding:0;overflow:hidden}
   .fv-photo{position:absolute;top:0;right:0;bottom:0;width:64%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%);mask-image:linear-gradient(to right,transparent 0%,#000 32%)}
