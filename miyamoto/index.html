@@ -94,6 +94,12 @@ button{font-family:inherit;cursor:pointer}
 .pt{border-radius:18px;padding:14px 12px;background:var(--blush)}
 .pt b{display:flex;align-items:center;gap:6px;font-family:var(--maru);font-size:18px;color:var(--rose-d)}
 .pt span{display:block;font-size:11.5px;color:var(--sub);line-height:1.6;margin-top:4px}
+.pt{text-align:center}
+.pt b{justify-content:center}
+.pt-ill{display:block;height:52px;width:auto;margin:0 auto 8px}
+.wcard>p{overflow:hidden}
+.w-ill{float:right;width:92px;height:auto;margin:2px 0 8px 12px}
+.w-ill.wide{float:none;display:block;width:210px;max-width:100%;margin:12px 0 0 auto}
 .pt.g{background:var(--sage)} .pt.g b{color:var(--sage-ink)} .pt.g span{color:var(--sage-sub)}
 .fv-cta{margin-top:18px}
 /* campaign */
@@ -302,6 +308,9 @@ button{font-family:inherit;cursor:pointer}
   .points{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:32px}
   .pt{background:#fff}.pt.g{background:#fff}
   .pt b{font-size:19px}
+  .pt-ill{height:60px}
+  .w-ill{width:120px}
+  .w-ill.wide{width:230px}
   .pt span{font-size:12px}
   .fv-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
   .fv-cta .btn-cta{padding:0 40px;min-height:68px;font-size:19px}
@@ -437,10 +446,10 @@ button{font-family:inherit;cursor:pointer}
 </div>
 <div class="fv-card">
 <div class="points">
-<div class="pt"><b><svg class="ico" style="width:20px;height:20px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M10 8.5h.01M14 8.5h.01M10.5 11a2 2 0 0 0 3 0M6 21a6 6 0 0 1 12 0"/></svg>子連れOK</b><span>ベビーカーのまま入れて<br>同じお部屋で施術</span></div>
-<div class="pt"><b>平均7〜8回</b><span>通い放題の契約は不要<br>約2か月で終了</span></div>
-<div class="pt g"><b>−3.71cm</b><span>骨盤周りの平均の変化<br>（当院で毎回測定）</span></div>
-<div class="pt g"><b>6万円程度</b><span>終了までの合計<br>最初にご説明します</span></div>
+<div class="pt"><img class="pt-ill" src="images/illust-stroller.png" alt="" width="116" height="120"><b>子連れOK</b><span>ベビーカーのまま入れて<br>同じお部屋で施術</span></div>
+<div class="pt"><img class="pt-ill" src="images/illust-calendar.png" alt="" width="174" height="120"><b>平均7〜8回</b><span>通い放題の契約は不要<br>約2か月で終了</span></div>
+<div class="pt g"><img class="pt-ill" src="images/illust-tape.png" alt="" width="216" height="120"><b>−3.71cm</b><span>骨盤周りの平均の変化<br>（当院で毎回測定）</span></div>
+<div class="pt g"><img class="pt-ill" src="images/illust-bill.png" alt="" width="146" height="120"><b>6万円程度</b><span>終了までの合計<br>最初にご説明します</span></div>
 </div>
 <p class="note" style="margin-top:12px">※骨盤周りの数値は当院での測定の平均です。変化には個人差があります。</p>
 <div class="fv-cta">
@@ -495,13 +504,13 @@ button{font-family:inherit;cursor:pointer}
 <article class="wcard rv">
 <p class="en">Worry 01</p>
 <h3>骨盤の開き・体型が気になる</h3>
-<p>出産で開いた骨盤を、やさしい矯正で整えます。当院の産後骨盤矯正では、骨盤周りのサイズが<b>平均3.71cm</b>締まっています。<span class="note">※個人差があります。</span></p>
+<p><img class="w-ill" src="images/illust-w1.png" alt="" width="220" height="299" loading="lazy">出産で開いた骨盤を、やさしい矯正で整えます。当院の産後骨盤矯正では、骨盤周りのサイズが<b>平均3.71cm</b>締まっています。<span class="note">※個人差があります。</span></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「施術後すぐに今まで履けなかったパンツが履けるようになり、とてもおどろきました。」</p><cite>M・S様（34歳）</cite></blockquote></div>
 </article>
 <article class="wcard rv">
 <p class="en">Worry 02</p>
 <h3>腰痛・肩こり・恥骨の痛みもつらい</h3>
-<p>抱っこや授乳で負担がかかった体も、骨盤矯正の前にしっかりほぐします。</p>
+<p><img class="w-ill" src="images/illust-w2.png" alt="" width="200" height="340" loading="lazy">抱っこや授乳で負担がかかった体も、骨盤矯正の前にしっかりほぐします。</p>
 <div class="pills"><span>腰痛・ぎっくり腰</span><span>頭痛・肩こり</span><span>骨盤のグラグラ感</span><span>恥骨の痛み</span><span>膝の痛み</span><span>手首の痛み（腱鞘炎）</span></div>
 <p class="note" style="margin-top:8px">※急なケガなどは健康保険が使える場合があります。</p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「毎回施術前後で骨盤周りを測定して数値が縮んでいくのが嬉しくて、痛いところも施術して頂きすっきりといつも帰らせてもらいました。」</p><cite>M・T様（31歳）</cite></blockquote></div>
@@ -509,13 +518,13 @@ button{font-family:inherit;cursor:pointer}
 <article class="wcard rv">
 <p class="en">Worry 03</p>
 <h3>産後の体型を戻したい</h3>
-<p>整えた骨盤のまわりの筋肉（骨盤底筋・腹筋）を、寝ているだけの業務用の機械でトレーニング。産後でも無理なく、体型戻しをサポートします。</p>
+<p>整えた骨盤のまわりの筋肉（骨盤底筋・腹筋）を、寝ているだけの業務用の機械でトレーニング。産後でも無理なく、体型戻しをサポートします。<img class="w-ill wide" src="images/illust-w3.png" alt="" width="440" height="247" loading="lazy"></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「体重がどんどん減りはじめ、デニムは1サイズちいさいのが入るようになりました。」</p><cite>F・N様（20歳）</cite></blockquote></div>
 </article>
 <article class="wcard rv">
 <p class="en">Worry 04</p>
 <h3>尿もれ・頻尿が気になる</h3>
-<p>出産でゆるみやすい「骨盤底筋（こつばんていきん）」も一緒に鍛えます。人に言いにくいお悩みも、お気軽にご相談ください。</p>
+<p>出産でゆるみやすい「骨盤底筋（こつばんていきん）」も一緒に鍛えます。人に言いにくいお悩みも、お気軽にご相談ください。<img class="w-ill wide" src="images/illust-w4.png" alt="" width="440" height="204" loading="lazy"></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「子供が泣いてしまっても、授乳の時間をとっていただいて、安心して施術を受けられてよかったです。」</p><cite>S・K様（31歳）</cite></blockquote></div>
 </article>
 </div>

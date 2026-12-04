@@ -3,6 +3,7 @@
 - 決定版・いまの案：産後骨盤矯正 V2（2026-12-04）：https://810eigo-droid.github.io/lp-preview/miyamoto/
   - スマホとPCを1つのファイルで切りかえ（960px以上でPC表示）
   - キャンペーンは index.html 下の CAMPAIGN で設定。確認用に preview: true（期間前でも表示）。本番は false
+  - images/illust-*.png：大村さんの ChatGPT 生成イラストを切り抜き、LPの色（ピンク・セージ）に色を合わせたもの（ポイント4つ・お悩み4つ）
   - デザインの元（Claude のデザインキャンバス）：https://claude.ai/artifact/7hadjetrw3875f9dkSu5ai
 - V1（お客様には見せていない・ボツ）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/sango-v1/ （2026-12-04 大村さん「2026年の最新のデザインに見劣りする。V2で作り直す」）
 - 案件の資料：taf-client `clients/miyamoto-esthe/`
