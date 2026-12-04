@@ -1,6 +1,9 @@
 # みやもと鍼灸整骨院 様（確認用）
 
-- 決定版・いまの案：産後骨盤矯正 V2 を制作中（できたら miyamoto/ 直下に置く）
+- 決定版・いまの案：産後骨盤矯正 V2（2026-12-04）：https://810eigo-droid.github.io/lp-preview/miyamoto/
+  - スマホとPCを1つのファイルで切りかえ（960px以上でPC表示）
+  - キャンペーンは index.html 下の CAMPAIGN で設定。確認用に preview: true（期間前でも表示）。本番は false
+  - デザインの元（Claude のデザインキャンバス）：https://claude.ai/artifact/7hadjetrw3875f9dkSu5ai
 - V1（お客様には見せていない・ボツ）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/sango-v1/ （2026-12-04 大村さん「2026年の最新のデザインに見劣りする。V2で作り直す」）
 - 案件の資料：taf-client `clients/miyamoto-esthe/`
 - 目印：TAF-2026-12-04-CB8C0D
