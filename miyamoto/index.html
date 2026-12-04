@@ -379,15 +379,15 @@ button{font-family:inherit;cursor:pointer}
   html{scroll-padding-top:80px}
   .totop{pointer-events:auto;left:auto;right:30px;bottom:96px}
   .fv{padding:0;overflow:hidden}
-  .fv-photo{position:absolute;top:0;right:0;bottom:0;width:64%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%);mask-image:linear-gradient(to right,transparent 0%,#000 32%)}
+  .fv-photo{position:absolute;top:0;right:0;bottom:0;width:64%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%),linear-gradient(to bottom,transparent 0%,#000 24%);mask-image:linear-gradient(to right,transparent 0%,#000 32%),linear-gradient(to bottom,transparent 0%,#000 24%);-webkit-mask-composite:source-in;mask-composite:intersect}
   .fv-photo img{object-position:55% 40%;transform:scale(1.14);transform-origin:70% 100%}
   .fv::before,.fv-badge,.fv-area-top{display:none}
   .fv-text .en{opacity:1}
   .fv-text .fv-area{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;padding-bottom:6px;border-bottom:1.5px solid #9DB4A0}
   .fv-big span{background:linear-gradient(transparent 70%,rgba(232,178,160,.45) 70%,rgba(232,178,160,.45) 90%,transparent 90%)}
   @media (min-width:1500px){
-    .fv::before{display:block;content:"";position:absolute;inset:0;background:url("https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%83%9E%E3%83%9E%E3%81%95%E3%82%93%E3%81%9F%E3%81%A1%E3%81%AE%E5%A3%B0.jpg") 0% 30%/cover no-repeat;filter:blur(10px) saturate(.85);opacity:.46;transform:scale(1.06);-webkit-mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%);mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%);pointer-events:none}
-    .fv-photo{right:calc((100% - 1440px)/2);width:920px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%)}
+    .fv::before{display:block;content:"";position:absolute;inset:0;background:url("https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%83%9E%E3%83%9E%E3%81%95%E3%82%93%E3%81%9F%E3%81%A1%E3%81%AE%E5%A3%B0.jpg") 0% 30%/cover no-repeat;filter:blur(10px) saturate(.85);opacity:.46;transform:scale(1.06);-webkit-mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%),linear-gradient(to bottom,transparent 0%,#000 24%);mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%),linear-gradient(to bottom,transparent 0%,#000 24%);-webkit-mask-composite:source-in;mask-composite:intersect;pointer-events:none}
+    .fv-photo{right:calc((100% - 1440px)/2);width:920px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 24%);mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 24%);-webkit-mask-composite:source-in;mask-composite:intersect}
   }
   .fv-in{position:relative;max-width:1200px;margin:0 auto;padding:80px 32px 88px}
   .fv-text{margin:0;padding:0;max-width:600px}
@@ -589,7 +589,7 @@ button{font-family:inherit;cursor:pointer}
 </div>
 <div class="fv-card">
 <div class="points">
-<div class="pt"><img class="pt-ill" src="images/illust-stroller.png" alt="" width="116" height="120"><b>子連れOK</b><span>ベビーカーのまま入れて<br>同じお部屋で施術</span></div>
+<div class="pt"><img class="pt-ill" src="images/illust-stroller.png" alt="" width="116" height="120"><b>子連れOK</b><span><span style="display:inline-block">ベビーカーのまま</span><span style="display:inline-block">入れて</span><br>同じお部屋で施術</span></div>
 <div class="pt"><img class="pt-ill" src="images/illust-calendar.png" alt="" width="174" height="120"><b>平均7〜8回</b><span>通い放題の契約は不要<br>約2か月で終了</span></div>
 <div class="pt g"><img class="pt-ill" src="images/illust-tape.png" alt="" width="216" height="120"><b>−3.71cm</b><span>骨盤周りの平均の変化<br>（当院で毎回測定）</span></div>
 <div class="pt g"><img class="pt-ill" src="images/illust-bill.png" alt="" width="146" height="120"><b>6万円程度</b><span>終了までの合計<br>最初にご説明します</span></div>
