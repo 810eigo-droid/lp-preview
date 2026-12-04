@@ -659,13 +659,18 @@ footer{padding-bottom:calc(58px + var(--band))}
 :is(.sl-worries,.sl-fit,.sl-voice,#points,#faq,#about) :is(.lbl,.sl-label){font-weight:700;letter-spacing:.22em}
 :is(.sl-worries,.sl-fit,.sl-voice,#points,#faq,#contact) h2::after,#about .lbl::after{content:"";display:block;width:clamp(62px,8vw,108px);height:5px;margin-top:17px;border-top:1px solid #ab8756;background:linear-gradient(92deg,#bc9966,#e4cda1 29%,#d7aea9 52%,#b7c9d3 78%,#9db9ac) bottom left/70% 2px no-repeat}
 .sl-fit h2::after{margin-inline:auto}
-.sl-worries::before,.sl-fit::before,#faq::before,#points::before{content:"";position:absolute;inset:0 0 auto;pointer-events:none;height:clamp(12px,2.4vw,36px)}
-.sl-worries::before{background:white;clip-path:polygon(0 0,100% 0,65% 100%)}
-.sl-fit::before{background:#fff;border-radius:0 0 50% 50%/0 0 100% 100%}
-#points::before{background:linear-gradient(100deg,#fff 5%,#ede8dc 55%,#ead5d8 90%);clip-path:polygon(0 0,100% 0,24% 84%)}
-#faq::before{background:#103e3b;border-radius:0 0 50% 50%/0 0 100% 100%}
+/* Section transitions share the sand, rose and sage of the illustrations. */
+#top{--sl-seam:linear-gradient(103deg,#c6a784 0%,#ebd5ba 24%,#d8b6b8 53%,#b9cec7 78%,#9bb8a9 100%)}
+.sl-worries::before,.sl-fit::before,#faq::before,#points::before{content:"";position:absolute;inset:0 0 auto;pointer-events:none;height:clamp(19px,2.9vw,45px)}
+.sl-worries::before{background:var(--sl-seam);clip-path:polygon(0 0,100% 0,65% 100%,0 12%)}
+.sl-fit::before{background:linear-gradient(172deg,#fff 18%,#f0e4d5 55%,#c8b09a 100%);border-radius:0 0 50% 50%/0 0 100% 100%}
+#points::before{background:var(--sl-seam);clip-path:polygon(0 0,100% 0,24% 95%,0 8%)}
+#faq::before{background:linear-gradient(178deg,#103e3b 42%,#24564f 74%,#738e78 94%,#d7c3a4);border-radius:0 0 50% 50%/0 0 100% 100%}
+#about,#flow,#contact{border-block-start:4px solid #cbb69c;border-image:var(--sl-seam) 1}
+.sl-voice{border-top:6px solid #cbb69c;border-image:var(--sl-seam) 1}
+
 .sl-fit .sl-pair{box-shadow:0 14px 35px #3b433212;border-block:1px solid #c4ac88}
-.sl-voice{border-top:3px solid;border-image:linear-gradient(100deg,#bb9460,#efd4c3,#b9c7d2,#a8bdab,#c6a06e) 1}
+
 .sl-voice blockquote{box-shadow:0 9px 20px #082c2a44}
 #points .pt img{border-bottom:2px solid #bca47d}
 @media(max-width:700px){.sl-voice .sl-three>li+li:before{content:"↓";position:static;display:block;color:#eac796;margin:-10px 0 6px;text-align:center;font:20px/1.1 serif}}
