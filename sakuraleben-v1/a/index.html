@@ -496,9 +496,9 @@ footer{padding-bottom:calc(58px + var(--band))}
   .fv .fv-ok{order:4}
   .fv .fv-photo{aspect-ratio:1/1}
   .fv .fv-photo .hero-rep{
-    --rep-edge:radial-gradient(ellipse 37% 60% at 50% 45%,#000 57%,rgba(0,0,0,.86) 73%,transparent 100%),radial-gradient(ellipse 67% 46% at 52% 103%,#000 60%,transparent 100%);
+    --rep-edge:linear-gradient(to bottom,transparent,#000 11%),radial-gradient(ellipse 37% 60% at 50% 45%,#000 57%,rgba(0,0,0,.86) 73%,transparent 100%),radial-gradient(ellipse 67% 46% at 52% 103%,#000 60%,transparent 100%);
     -webkit-mask-image:var(--rep-edge);mask-image:var(--rep-edge);
-    -webkit-mask-composite:source-over;mask-composite:add;
+    -webkit-mask-composite:source-in,source-over;mask-composite:intersect,add;
   }
 }
 </style></head>
