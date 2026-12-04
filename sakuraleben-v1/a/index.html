@@ -487,6 +487,20 @@ footer{padding-bottom:calc(58px + var(--band))}
 .fv .fv-card-t em{font-size:13px}
 .fv .fv-txt{padding-top:40px;padding-bottom:46px}
 }
+</style><style>
+@media(max-width:899px){
+  .fv .fv-txt{display:flex;flex-direction:column}
+  .fv .fv-txt h1{order:1}
+  .fv .fv-cta{order:2;margin-top:12px}
+  .fv .fv-lead{order:3;margin-top:18px}
+  .fv .fv-ok{order:4}
+  .fv .fv-photo{aspect-ratio:1/1}
+  .fv .fv-photo .hero-rep{
+    --rep-edge:radial-gradient(ellipse 37% 60% at 50% 45%,#000 57%,rgba(0,0,0,.86) 73%,transparent 100%),radial-gradient(ellipse 67% 46% at 52% 103%,#000 60%,transparent 100%);
+    -webkit-mask-image:var(--rep-edge);mask-image:var(--rep-edge);
+    -webkit-mask-composite:source-over;mask-composite:add;
+  }
+}
 </style></head>
 <body>
 
