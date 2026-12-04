@@ -151,7 +151,7 @@ button{font-family:inherit;cursor:pointer}
 .fv-avg{display:block;font-family:var(--maru);font-weight:700;font-size:20px;margin-top:10px;line-height:1.3}
 .fv-avg em{font-style:normal;font-size:36px;color:var(--rose);letter-spacing:.02em}
 .fv-big{display:block;font-family:var(--maru);font-weight:700;font-size:clamp(42px,13.4vw,54px);line-height:1.2;letter-spacing:.04em;margin-top:2px}
-.fv-big span{background:linear-gradient(transparent 66%,rgba(232,178,160,.5) 66%,rgba(232,178,160,.5) 90%,transparent 90%);padding:0 2px}
+.fv-big span{background:linear-gradient(transparent 66%,rgba(232,178,160,.5) 66%,rgba(232,178,160,.5) 90%,transparent 90%) no-repeat 0 0/100% 100%;padding:0 2px}
 .fv-card{margin:24px 16px 0;position:relative;background:#fff;border-radius:28px;padding:20px 20px 22px;box-shadow:0 20px 40px -24px rgba(120,80,60,.35)}
 .fv-card .points{margin-top:0}
 .points{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
@@ -355,6 +355,70 @@ button{font-family:inherit;cursor:pointer}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* ===== 動き ===== */
+/* 動くマーカー */
+.mk{font-weight:700;background:linear-gradient(transparent 58%,rgba(246,198,182,.8) 58%,rgba(246,198,182,.8) 92%,transparent 92%) no-repeat 0 0/0% 100%;transition:background-size 1.2s cubic-bezier(.6,.1,.3,1) .3s}
+.mk.g{background-image:linear-gradient(transparent 58%,rgba(184,212,192,.85) 58%,rgba(184,212,192,.85) 92%,transparent 92%)}
+.mk.in{background-size:100% 100%}
+/* ファーストビュー：読み込み時 */
+@keyframes fvUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fvPhoto{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+@keyframes write{from{clip-path:inset(-10% 100% -10% 0)}to{clip-path:inset(-10% -2% -10% 0)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes mkr{from{background-size:0% 100%}to{background-size:100% 100%}}
+@keyframes badgeIn{from{opacity:0;transform:rotate(-30deg) scale(.4)}to{opacity:1;transform:rotate(-8deg) scale(1)}}
+@keyframes sway{0%,100%{rotate:0deg;translate:0 0}50%{rotate:5deg;translate:0 -4px}}
+@keyframes drift{from{translate:0 0}to{translate:-1.6% -1.2%}}
+.fv-photo{animation:fvPhoto 1.6s cubic-bezier(.2,.7,.2,1) both}
+.fv-photo img{animation:drift 20s ease-in-out 1.6s infinite alternate}
+.fv-area-top{animation:fvUp .8s cubic-bezier(.2,.7,.2,1) .2s both}
+.fv-text .en,.fv-area{animation:fvUp .8s cubic-bezier(.2,.7,.2,1) .35s both}
+.fv-hand{animation:write 1.6s cubic-bezier(.5,.1,.3,1) .55s both}
+.swoosh path{stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.1s ease 1.6s forwards}
+.fv-avg{animation:fvUp .8s cubic-bezier(.2,.7,.2,1) 1.1s both}
+.fv-big{animation:fvUp .9s cubic-bezier(.2,.7,.2,1) 1.3s both}
+.fv-big span{animation:mkr 1s cubic-bezier(.6,.1,.3,1) 2s both}
+.fv-card{animation:fvUp .9s cubic-bezier(.2,.7,.2,1) 1.6s both}
+.fv-badge{animation:badgeIn .9s cubic-bezier(.3,1.5,.5,1) 1.2s both,sway 5s ease-in-out 2.2s infinite}
+/* 写真・画像の入り方 */
+.sh-photo{opacity:0;transform:translateY(-34px);transition:opacity 1.1s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.sh-photo.in{opacity:1;transform:none}
+.sh-photo img,.box-photo img{animation:drift 18s ease-in-out infinite alternate}
+.sh-photo img{scale:1.06}
+.rcard .rimg,.rcard{overflow:hidden}
+.rcard img{transform:scale(1.18);transition:transform 2s cubic-bezier(.2,.7,.2,1)}
+.rcard.in img{transform:none}
+.box-photo{opacity:0;transform:translateY(30px);transition:opacity 1.1s ease .15s,transform 1.4s cubic-bezier(.2,.7,.2,1) .15s}
+.rv.in .box-photo{opacity:1;transform:none}
+.w-ill{opacity:0;transform:translateX(30px) rotate(8deg);transition:opacity .9s ease .35s,transform 1.1s cubic-bezier(.3,1.4,.5,1) .35s}
+.wcard.in .w-ill{opacity:1;transform:none}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.pt-ill,.step-il img{animation:bob 4s ease-in-out infinite}
+.pt:nth-child(2) .pt-ill,.step:nth-child(2) .step-il img{animation-delay:-1s}
+.pt:nth-child(3) .pt-ill,.step:nth-child(3) .step-il img{animation-delay:-2s}
+.pt:nth-child(4) .pt-ill{animation-delay:-3s}
+.step{transition-duration:.9s}
+.step:nth-child(2){transition-delay:.15s}.step:nth-child(3){transition-delay:.3s}
+.rcard:nth-child(2){transition-delay:.12s}.rcard:nth-child(3){transition-delay:.24s}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{transform:scale(1.06)}100%{opacity:1;transform:none}}
+.rv .stat{opacity:0}
+.rv.in .stat{animation:pop .7s cubic-bezier(.3,1.4,.5,1) both}
+.rv.in .stat:nth-child(1){animation-delay:.35s}.rv.in .stat:nth-child(2){animation-delay:.5s}.rv.in .stat:nth-child(3){animation-delay:.65s}
+.bars s{transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.chart.in .bars s{transform:none}
+/* ボタンのきらっ */
+.btn-cta{position:relative;overflow:hidden}
+.btn-cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 4s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%,62%{left:-60%}100%{left:130%}}
+@keyframes few{0%,100%{opacity:1}50%{opacity:.55}}
+.camp-few{animation:few 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+  .mk{transition:none;background-size:100% 100%}
+  .fv-photo,.fv-photo img,.fv-area-top,.fv-text .en,.fv-area,.fv-hand,.swoosh path,.fv-avg,.fv-big,.fv-big span,.fv-card,.fv-badge,.sh-photo img,.box-photo img,.pt-ill,.step-il img,.btn-cta::after,.camp-few,.rv.in .stat{animation:none}
+  .swoosh path{stroke-dashoffset:0}.fv-badge{transform:rotate(-8deg)}
+  .sh-photo,.box-photo,.w-ill,.rv .stat,.rcard img,.bars s{opacity:1;transform:none;transition:none}
+}
+
 
 /* ===== PC（960px〜） ===== */
 @media (min-width:960px){
@@ -384,7 +448,7 @@ button{font-family:inherit;cursor:pointer}
   .fv::before,.fv-badge,.fv-area-top{display:none}
   .fv-text .en{opacity:1}
   .fv-text .fv-area{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;padding-bottom:6px;border-bottom:1.5px solid #9DB4A0}
-  .fv-big span{background:linear-gradient(transparent 70%,rgba(232,178,160,.45) 70%,rgba(232,178,160,.45) 90%,transparent 90%)}
+  .fv-big span{background:linear-gradient(transparent 70%,rgba(232,178,160,.45) 70%,rgba(232,178,160,.45) 90%,transparent 90%) no-repeat 0 0/100% 100%}
   @media (min-width:1500px){
     .fv::before{display:block;content:"";position:absolute;inset:0;background:url("https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%83%9E%E3%83%9E%E3%81%95%E3%82%93%E3%81%9F%E3%81%A1%E3%81%AE%E5%A3%B0.jpg") 0% 30%/cover no-repeat;filter:blur(10px) saturate(.85);opacity:.46;transform:scale(1.06);-webkit-mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%),linear-gradient(to bottom,transparent 0%,#000 24%);mask-image:linear-gradient(to right,#000 0%,rgba(0,0,0,.6) 22%,transparent 48%),linear-gradient(to bottom,transparent 0%,#000 24%);-webkit-mask-composite:source-in;mask-composite:intersect;pointer-events:none}
     .fv-photo{right:calc((100% - 1440px)/2);width:920px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 24%);mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 24%);-webkit-mask-composite:source-in;mask-composite:intersect}
@@ -489,6 +553,10 @@ button{font-family:inherit;cursor:pointer}
   .final{padding:96px 32px 140px}
   .sh{display:flex;align-items:center;gap:48px}
   .sh.flip{flex-direction:row-reverse}
+  .sh .sh-photo{transform:translateX(-60px)}
+  .sh.flip .sh-photo{transform:translateX(60px)}
+  .sh .sh-photo.in{transform:none}
+  .box-photo{transform:translateX(50px)}
   .sh-txt{flex:1 1 0;margin:0}
   .sh-txt .center{text-align:left}
   .sh-photo{flex:1 1 0;margin:0;height:380px;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)}
@@ -609,7 +677,7 @@ button{font-family:inherit;cursor:pointer}
 
 <!-- キャンペーン（期間・残り人数は下の CAMPAIGN で設定） -->
 <section class="camp" id="campaign" hidden>
-<div class="camp-box">
+<div class="camp-box rv">
 <div class="camp-head">
 <span class="camp-flag">期間限定</span>
 <p class="camp-ttl">初回お試し<em>3,900</em><small>円</small></p>
@@ -653,13 +721,13 @@ button{font-family:inherit;cursor:pointer}
 <article class="wcard rv">
 <p class="en">Worry 01</p>
 <h3>骨盤の開き・体型が気になる</h3>
-<p><img class="w-ill" src="images/illust-w1.png" alt="" width="220" height="299" loading="lazy">出産で開いた骨盤を、やさしい矯正で整えます。当院の産後骨盤矯正では、骨盤周りのサイズが<b>平均3.71cm</b>締まっています。<span class="note">※個人差があります。</span></p>
+<p><img class="w-ill" src="images/illust-w1.png" alt="" width="220" height="299" loading="lazy">出産で開いた骨盤を、やさしい矯正で整えます。当院の産後骨盤矯正では、骨盤周りのサイズが<b class="mk">平均3.71cm</b>締まっています。<span class="note">※個人差があります。</span></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「施術後すぐに今まで履けなかったパンツが履けるようになり、とてもおどろきました。」</p><cite>M・S様（34歳）</cite></blockquote></div>
 </article>
 <article class="wcard rv">
 <p class="en">Worry 02</p>
 <h3>腰痛・肩こり・恥骨の痛みもつらい</h3>
-<p><img class="w-ill" src="images/illust-w2.png" alt="" width="200" height="340" loading="lazy">抱っこや授乳で負担がかかった体も、骨盤矯正の前にしっかりほぐします。</p>
+<p><img class="w-ill" src="images/illust-w2.png" alt="" width="200" height="340" loading="lazy">抱っこや授乳で負担がかかった体も、<span class="mk">骨盤矯正の前にしっかりほぐします</span>。</p>
 <div class="pills"><span>腰痛・ぎっくり腰</span><span>頭痛・肩こり</span><span>骨盤のグラグラ感</span><span>恥骨の痛み</span><span>膝の痛み</span><span>手首の痛み（腱鞘炎）</span></div>
 <p class="note" style="margin-top:8px">※急なケガなどは健康保険が使える場合があります。</p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「毎回施術前後で骨盤周りを測定して数値が縮んでいくのが嬉しくて、痛いところも施術して頂きすっきりといつも帰らせてもらいました。」</p><cite>M・T様（31歳）</cite></blockquote></div>
@@ -667,13 +735,13 @@ button{font-family:inherit;cursor:pointer}
 <article class="wcard rv">
 <p class="en">Worry 03</p>
 <h3>産後の体型を戻したい</h3>
-<p>整えた骨盤のまわりの筋肉（骨盤底筋・腹筋）を、寝ているだけの業務用の機械でトレーニング。産後でも無理なく、体型戻しをサポートします。<img class="w-ill wide" src="images/illust-w3.png" alt="" width="440" height="247" loading="lazy"></p>
+<p>整えた骨盤のまわりの筋肉（骨盤底筋・腹筋）を、<span class="mk g">寝ているだけ</span>の業務用の機械でトレーニング。産後でも無理なく、体型戻しをサポートします。<img class="w-ill wide" src="images/illust-w3.png" alt="" width="440" height="247" loading="lazy"></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「体重がどんどん減りはじめ、デニムは1サイズちいさいのが入るようになりました。」</p><cite>F・N様（20歳）</cite></blockquote></div>
 </article>
 <article class="wcard rv">
 <p class="en">Worry 04</p>
 <h3>尿もれ・頻尿が気になる</h3>
-<p>出産でゆるみやすい「骨盤底筋（こつばんていきん）」も一緒に鍛えます。人に言いにくいお悩みも、お気軽にご相談ください。<img class="w-ill wide" src="images/illust-w4.png" alt="" width="440" height="204" loading="lazy"></p>
+<p>出産でゆるみやすい「骨盤底筋（こつばんていきん）」も一緒に鍛えます。<span class="mk">人に言いにくいお悩みも、お気軽にご相談ください</span>。<img class="w-ill wide" src="images/illust-w4.png" alt="" width="440" height="204" loading="lazy"></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「子供が泣いてしまっても、授乳の時間をとっていただいて、安心して施術を受けられてよかったです。」</p><cite>S・K様（31歳）</cite></blockquote></div>
 </article>
 </div>
@@ -703,7 +771,7 @@ button{font-family:inherit;cursor:pointer}
 <div class="stat"><b>半個室</b><span>同じお部屋で施術</span></div>
 <div class="stat"><b>無料</b><span>ベビーベッド・<br>ハイローチェア</span></div>
 </div>
-<p>泣いても大丈夫。施術の合間に授乳やおむつ替えもできます。平日10時〜15時頃は、受付スタッフがお子様を見守ります。</p>
+<p><span class="mk">泣いても大丈夫。</span>施術の合間に授乳やおむつ替えもできます。平日10時〜15時頃は、受付スタッフがお子様を見守ります。</p>
 </div>
 </article>
 <article class="rcard rv">
@@ -716,7 +784,7 @@ button{font-family:inherit;cursor:pointer}
 <div class="stat g"><b>約2か月</b><span>で卒業</span></div>
 <div class="stat g"><b>60,000円程度</b><span>終了までの合計</span></div>
 </div>
-<p>定額の通い放題の契約は不要です。最初に回数と費用をご説明するので、安心して始められます。</p>
+<p><span class="mk g">定額の通い放題の契約は不要です。</span>最初に回数と費用をご説明するので、安心して始められます。</p>
 </div>
 </article>
 <article class="rcard rv">
@@ -724,7 +792,7 @@ button{font-family:inherit;cursor:pointer}
 <div class="rbody">
 <p class="no">03</p>
 <h3>予約制で待ち時間なし</h3>
-<p style="margin-top:10px">1日の予定が立てやすく、忙しいママさんにもぴったり。お子様の急な体調不良でも、予約の変更はいつでもOK。<b class="mark">キャンセル料はかかりません。</b></p>
+<p style="margin-top:10px">1日の予定が立てやすく、忙しいママさんにもぴったり。お子様の急な体調不良でも、予約の変更はいつでもOK。<b class="mk">キャンセル料はかかりません。</b></p>
 <blockquote class="quote" style="margin:14px 0 0"><p>「子供と一緒に連れて行けるところ。予約制で待ち時間がないところが来院する決め手。」</p><cite>A・K様（31歳）</cite></blockquote>
 </div>
 </article>
@@ -739,7 +807,7 @@ button{font-family:inherit;cursor:pointer}
 <div>
 <p class="en">C-section</p>
 <h2>帝王切開のママさんも安心です</h2>
-<p>妊娠中はホルモンの影響で骨盤が少しずつ広がるため、帝王切開でも骨盤は開いています。当院の矯正は痛みのないソフトな方法なので、お腹の傷が気になる方にも受けていただけます。</p>
+<p>妊娠中はホルモンの影響で骨盤が少しずつ広がるため、帝王切開でも骨盤は開いています。当院の矯正は<span class="mk">痛みのないソフトな方法</span>なので、お腹の傷が気になる方にも受けていただけます。</p>
 </div>
 <blockquote class="quote cs-q"><p>「帝王切開で下腹部に違和感がある状態でも全く痛くない矯正なので安心した。ベビーベッドもあるので安心して施術を受けられる。」</p><cite>K・M様（42歳）</cite></blockquote>
 </div>
@@ -758,7 +826,7 @@ button{font-family:inherit;cursor:pointer}
 </div>
 <div class="steps">
 <div class="step rv"><span class="step-no"><small>STEP</small><b>1</b></span><div class="step-il"><img src="images/illust-step1.png" alt="" loading="lazy" width="348" height="370"></div><div><h3>整体で筋肉をほぐす</h3><p>腰痛・肩こり・恥骨や股関節の痛みなども一緒に診ます。</p></div></div>
-<div class="step rv"><span class="step-no"><small>STEP</small><b>2</b></span><div class="step-il"><img src="images/illust-step2.png" alt="" loading="lazy" width="543" height="382"></div><div><h3>やさしく骨盤を整える</h3><p>バキバキしない、痛みのないソフトな矯正です。</p></div></div>
+<div class="step rv"><span class="step-no"><small>STEP</small><b>2</b></span><div class="step-il"><img src="images/illust-step2.png" alt="" loading="lazy" width="543" height="382"></div><div><h3>やさしく骨盤を整える</h3><p><span class="mk">バキバキしない、痛みのないソフトな矯正</span>です。</p></div></div>
 <div class="step rv"><span class="step-no"><small>STEP</small><b>3</b></span><div class="step-il"><img src="images/illust-step3.png" alt="" loading="lazy" width="538" height="333"></div><div><h3>機械で骨盤まわりを筋トレ</h3><p>整った骨盤が戻らないように、寝ているだけで骨盤底筋・腹筋をトレーニング。</p></div></div>
 </div>
 <div class="flow-media">
@@ -795,14 +863,14 @@ button{font-family:inherit;cursor:pointer}
 <div class="prow"><p><b>2回目以降</b><small>1回</small></p><p class="yen">9,750<small>円</small></p></div>
 <div class="prow"><p><b>6回券</b><small>1回あたり 9,360円</small></p><p class="yen">56,160<small>円</small></p></div>
 </div>
-<p class="total">平均7〜8回で終了。終了までの合計 <b>60,000円程度</b></p>
-<p class="pay">各種クレジットカード・PayPay が使えます。回数券はご用意していますが、おすすめのお声がけはしていません。じっくりご検討ください。</p>
+<p class="total">平均7〜8回で終了。終了までの合計 <b class="mk">60,000円程度</b></p>
+<p class="pay">各種クレジットカード・PayPay が使えます。回数券はご用意していますが、<span class="mk g">おすすめのお声がけはしていません</span>。じっくりご検討ください。</p>
 <a class="btn btn-cta price-cta js-reserva" href="#">初回お試しをネット予約<small>空き状況をその場で確認できます</small></a>
 </div>
 <div>
 <div class="dr rv">
 <img src="https://kyotomiyamoto.com/wp-content/uploads/2019/03/0f1232d7a205ba30abf9d7702cfdbdce.jpg" alt="長岡京市 みやもと鍼灸整骨院 院長" loading="lazy" width="333" height="500">
-<div><h3>新しい方は毎月10名様まで</h3><p>ひとりひとりに時間をかけるため、ご新規の方は毎月10名様までとしています。午前中は2〜3週間先まで埋まることもあるので、お早めにご予約ください。</p></div>
+<div><h3>新しい方は毎月10名様まで</h3><p>ひとりひとりに時間をかけるため、<span class="mk">ご新規の方は毎月10名様まで</span>としています。午前中は2〜3週間先まで埋まることもあるので、お早めにご予約ください。</p></div>
 </div>
 <div class="areas rv">
 <h3>通っていただいている地域</h3>
@@ -1036,8 +1104,8 @@ var CHAT = {
   // ふわっと表示
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
-    $$('.rv').forEach(function(x){io.observe(x)});
-  } else $$('.rv').forEach(function(x){x.classList.add('in')});
+    $$('.rv,.mk,.sh-photo').forEach(function(x){io.observe(x)});
+  } else $$('.rv,.mk,.sh-photo').forEach(function(x){x.classList.add('in')});
 })();
 </script>
 <div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
