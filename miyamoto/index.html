@@ -296,6 +296,9 @@ button{font-family:inherit;cursor:pointer}
   .fv{padding:0;overflow:hidden}
   .fv-photo{position:absolute;top:0;right:0;bottom:0;width:64%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%);mask-image:linear-gradient(to right,transparent 0%,#000 32%)}
   .fv-photo img{object-position:55% 40%}
+  @media (min-width:1500px){
+    .fv-photo{right:calc((100% - 1440px)/2);width:920px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 32%,#000 82%,transparent 100%)}
+  }
   .fv-in{position:relative;max-width:1200px;margin:0 auto;padding:80px 32px 88px}
   .fv-text{margin:0;padding:0;max-width:600px}
   .fv-text .en{font-size:26px}
