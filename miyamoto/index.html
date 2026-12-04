@@ -191,7 +191,7 @@ button{font-family:inherit;cursor:pointer}
 .mags{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
 .mags figure{text-align:center}
 .mags img{width:100%;border-radius:14px;box-shadow:0 10px 24px -14px rgba(90,60,50,.5)}
-.mags figcaption{font-size:12px;margin-top:8px}
+.mags figcaption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* voices */
 .voices{display:flex;flex-direction:column;gap:14px;margin-top:26px}
 .vcard{display:flex;gap:14px;padding:16px;border-radius:24px;background:#fff}
@@ -253,6 +253,16 @@ button{font-family:inherit;cursor:pointer}
 .lb[hidden]{display:none}
 .lb img{max-width:100%;max-height:80vh;border-radius:12px;background:#fff}
 .lb button{min-height:48px;padding:0 28px;border-radius:999px;border:0;background:#fff;color:var(--ink);font-weight:700}
+/* section photos */
+.sh-photo{margin:-56px -20px 0;height:240px;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,#000 40%,transparent 100%);mask-image:linear-gradient(to bottom,#000 40%,transparent 100%)}
+.sh-photo img{width:100%;height:100%;object-fit:cover}
+.sh-txt{position:relative;margin-top:-60px;text-shadow:0 0 12px var(--ground),0 0 4px var(--ground)}
+.sec.white .sh-txt{text-shadow:0 0 12px #fff,0 0 4px #fff}
+.cs-box,.final-box{overflow:hidden;position:relative}
+.box-photo{height:210px;-webkit-mask-image:linear-gradient(to bottom,#000 40%,transparent 100%);mask-image:linear-gradient(to bottom,#000 40%,transparent 100%)}
+.box-photo img{width:100%;height:100%;object-fit:cover}
+.cs-box .box-photo{margin:-26px -22px 14px}
+.final-box .box-photo{margin:-32px -22px 8px;height:240px}
 /* reveal */
 .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
@@ -358,6 +368,24 @@ button{font-family:inherit;cursor:pointer}
   .faq summary{font-size:15px;padding:16px 20px;min-height:60px}
   .faq p{font-size:14px;padding:0 20px 18px 50px}
   .final{padding:96px 32px 140px}
+  .sh{display:flex;align-items:center;gap:48px}
+  .sh.flip{flex-direction:row-reverse}
+  .sh-txt{flex:1 1 0;margin:0}
+  .sh-txt .center{text-align:left}
+  .sh-photo{flex:1 1 0;margin:0;height:380px;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)}
+  .media .in{max-width:1200px}
+  .media .media-hd{flex:1 1 0}
+  .media .h2{white-space:nowrap;font-size:28px}
+  .final-box .box-photo,.cs-box .box-photo{height:auto}
+  .media .sh-photo{height:320px}
+  .box-photo{position:absolute;top:0;right:0;bottom:0;width:52%;height:auto;margin:0 !important;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 45%);mask-image:linear-gradient(to right,transparent 0%,#000 45%)}
+  .cs-box>div:not(.box-photo),.cs-box .quote{position:relative}
+  .final-box{max-width:1200px;text-align:left}
+  .final-txt{position:relative;max-width:62%}
+  .final-box .final-txt .cta-line{justify-content:flex-start}
+  .final-box .final-txt .cta-line .btn-cta{padding:0 30px}
+  .final-box .final-txt .btn-row .btn{padding:0 20px}
+  .final-box .cta-line{justify-content:flex-start}
   .final-box{max-width:1000px;margin:0 auto;border-radius:40px;padding:56px 48px}
   .final-box h2{font-size:34px}
   .final-box>p{font-size:15px}
@@ -443,9 +471,14 @@ button{font-family:inherit;cursor:pointer}
 <!-- お悩み -->
 <section class="sec white" id="worries">
 <div class="in">
+<div class="sh">
+<div class="sh-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2018/12/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8%E6%82%A3%E8%80%85%E6%A7%98%E3%81%AE%E5%A3%B0KS%E6%A7%98-e1547851316413.jpg" alt="赤ちゃんを抱きしめるママさん" loading="lazy" style="object-position:50% 30%"></div>
+<div class="sh-txt">
 <p class="en center">Worries</p>
 <p class="kicker center">産後骨盤矯正のママさんに聞きました</p>
 <h2 class="h2 center">出産後、こんなお悩みは<br>ありませんか？</h2>
+</div>
+</div>
 <div class="wgrid">
 <div class="chart rv">
 <p style="font-size:13px;font-weight:700">来院時のお悩み（当院アンケート）</p>
@@ -493,9 +526,14 @@ button{font-family:inherit;cursor:pointer}
 <!-- 選ばれる理由 -->
 <section class="sec" id="reason">
 <div class="in">
+<div class="sh flip">
+<div class="sh-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%81%BF%E3%82%84%E3%82%82%E3%81%A8%E9%8D%BC%E7%81%B8%E6%95%B4%E9%AA%A8%E9%99%A2%E5%8F%97%E4%BB%98%E3%81%AE%E7%BE%BD%E5%A0%B4%E3%81%95%E3%82%93%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E5%86%99%E7%9C%9F.jpg" alt="お子様と遊ぶ受付スタッフ" loading="lazy" style="object-position:40% 50%"></div>
+<div class="sh-txt">
 <p class="en center">Reason</p>
 <p class="kicker center">長岡京市・京都市・向日市のママさんに</p>
 <h2 class="h2 center">選ばれ続ける3つの理由</h2>
+</div>
+</div>
 <div class="reasons">
 <article class="rcard rv">
 <img src="https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%83%99%E3%83%93%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%92%E6%8A%BC%E3%81%99%E3%83%9E%E3%83%9E%E3%81%95%E3%82%93.jpg" alt="ベビーカーのままみやもと鍼灸整骨院に入るママさん" loading="lazy" width="666" height="1000">
@@ -537,6 +575,7 @@ button{font-family:inherit;cursor:pointer}
 <!-- 帝王切開 -->
 <section class="cs">
 <div class="cs-box rv">
+<div class="box-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%81%BF%E3%82%84%E3%82%82%E3%81%A8%E9%8D%BC%E7%81%B8%E6%95%B4%E9%AA%A8%E9%99%A2%E9%99%A2%E9%95%B7%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E5%86%99%E7%9C%9F.jpg" alt="ハイローチェアの赤ちゃんと院長" loading="lazy" style="object-position:50% 45%"></div>
 <div>
 <p class="en">C-section</p>
 <h2>帝王切開のママさんも安心です</h2>
@@ -549,9 +588,14 @@ button{font-family:inherit;cursor:pointer}
 <!-- 施術の流れ -->
 <section class="sec white" id="flow">
 <div class="in">
+<div class="sh">
+<div class="sh-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/03/d7adb2d846cb0c0db053ba52c75e3fe7.jpg" alt="ベビーベッドの横で産後骨盤矯正を受けるママさん" loading="lazy" style="object-position:50% 50%"></div>
+<div class="sh-txt">
 <p class="en center">Flow</p>
 <p class="kicker center">1回 約60分</p>
 <h2 class="h2 center">産後骨盤矯正の流れ</h2>
+</div>
+</div>
 <div class="steps">
 <div class="step rv"><span class="step-no"><small>STEP</small><b>1</b></span><div><h3>整体で筋肉をほぐす</h3><p>腰痛・肩こり・恥骨や股関節の痛みなども一緒に診ます。</p></div></div>
 <div class="step rv"><span class="step-no"><small>STEP</small><b>2</b></span><div><h3>やさしく骨盤を整える</h3><p>バキバキしない、痛みのないソフトな矯正です。</p></div></div>
@@ -573,8 +617,13 @@ button{font-family:inherit;cursor:pointer}
 <!-- 料金 -->
 <section class="sec" id="price">
 <div class="in">
+<div class="sh flip">
+<div class="sh-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/03/f76aa47f0abe16f698013f6db3e1eefc.jpg" alt="みやもと鍼灸整骨院 院長" loading="lazy" style="object-position:50% 20%"></div>
+<div class="sh-txt">
 <p class="en center">Price</p>
 <h2 class="h2 center">産後骨盤矯正の料金<span style="font-size:13px;color:var(--sub)">（税込）</span></h2>
+</div>
+</div>
 <div class="pgrid">
 <div>
 <div class="price-top">
@@ -608,7 +657,10 @@ button{font-family:inherit;cursor:pointer}
 <!-- メディア -->
 <section class="sec white media">
 <div class="in">
-<div class="media-hd center"><p class="en">Media</p><h2 class="h2">雑誌でも紹介されました</h2></div>
+<div class="sh media-hd">
+<div class="sh-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/03/ef32a8e2a054d1ff3e0db8294a61ea5c.jpg" alt="みやもと鍼灸整骨院の受付" loading="lazy" style="object-position:50% 50%"></div>
+<div class="sh-txt center"><p class="en">Media</p><h2 class="h2">雑誌でも紹介されました</h2></div>
+</div>
 <div class="mags">
 <figure class="rv"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%81%B2%E3%82%88%E3%81%93%E3%81%8F%E3%82%89%E3%81%B62018.png" alt="ひよこクラブ 2018年5月号" loading="lazy" width="460" height="732"><figcaption>ひよこクラブ 2018年5月号</figcaption></figure>
 <figure class="rv"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/01/%E3%81%B2%E3%82%88%E3%81%93%E3%81%8F%E3%82%89%E3%81%B62016.png" alt="ひよこクラブ 2016年9月号" loading="lazy" width="468" height="715"><figcaption>ひよこクラブ 2016年9月号</figcaption></figure>
@@ -619,9 +671,14 @@ button{font-family:inherit;cursor:pointer}
 <!-- ママさんの声 -->
 <section class="sec" id="voice">
 <div class="in">
+<div class="sh">
+<div class="sh-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/03/DSCF5246.jpg" alt="キッズスペースでお子様を見守るスタッフ" loading="lazy" style="object-position:50% 50%"></div>
+<div class="sh-txt">
 <p class="en center">Voice</p>
 <p class="kicker center">長岡京市・京都市・向日市から</p>
 <h2 class="h2 center">産後骨盤矯正を受けた<br>ママさんの声</h2>
+</div>
+</div>
 <div class="voices" id="voices"></div>
 <button type="button" class="more" id="more">ほかのママさんの声も見る（5件）</button>
 <p class="note voice-note" style="margin-top:14px">※お写真のアンケートはタップすると大きく見られます。<br>※個人の感想であり、変化には個人差があります。</p>
@@ -631,8 +688,13 @@ button{font-family:inherit;cursor:pointer}
 <!-- よくあるご質問 -->
 <section class="sec white" id="faq">
 <div class="in">
+<div class="sh flip">
+<div class="sh-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2019/03/DSCF5589-1.jpg" alt="待合で赤ちゃんを抱っこしながら相談するママさん" loading="lazy" style="object-position:50% 50%"></div>
+<div class="sh-txt">
 <p class="en center">Q&amp;A</p>
 <h2 class="h2 center">産後骨盤矯正<br>よくあるご質問</h2>
+</div>
+</div>
 <div class="faqs" id="faqs"></div>
 </div>
 </section>
@@ -640,6 +702,8 @@ button{font-family:inherit;cursor:pointer}
 <!-- 最後のよびかけ -->
 <section class="final">
 <div class="final-box rv">
+<div class="box-photo"><img src="https://kyotomiyamoto.com/wp-content/uploads/2018/12/%E6%82%A3%E8%80%85%E6%A7%98%E3%81%AE%E5%A3%B0G%E6%A7%98-e1547851222608.jpg" alt="赤ちゃんを抱っこするママさん" loading="lazy" style="object-position:50% 35%"></div>
+<div class="final-txt">
 <p class="en">With your baby</p>
 <h2>赤ちゃんと一緒に、<br>まずは初回お試しから</h2>
 <p>長岡京市・京都市・向日市の産後骨盤矯正、産後ケアのご相談はお気軽に。</p>
@@ -651,6 +715,7 @@ button{font-family:inherit;cursor:pointer}
 </div>
 </div>
 <p class="esthe">★産後エステ／リラクゼーションも大好評です</p>
+</div>
 </div>
 <p class="ft">© みやもと鍼灸整骨院</p>
 </section>
