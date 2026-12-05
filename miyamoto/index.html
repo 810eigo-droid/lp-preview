@@ -231,8 +231,11 @@ button{font-family:inherit;cursor:pointer}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;text-align:center}
 .stat{border-radius:16px;padding:12px 4px;background:var(--blush)}
 .stat b{display:block;font-family:var(--maru);font-size:19px;color:var(--rose-d)}
+.stat b.sm{font-size:15.5px;letter-spacing:0;white-space:nowrap}
 .stat span{display:block;font-size:10.5px;color:var(--sub);line-height:1.4}
 .stat.g{background:var(--sage)} .stat.g b{color:var(--sage-ink);font-size:17px} .stat.g span{color:var(--sage-sub)}
+.stat.g b.sm{font-size:15.5px}
+@media(max-width:359px){.stat b,.stat.g b,.stat.g b.sm{font-size:13px;letter-spacing:0;white-space:nowrap}}
 /* c-section */
 .cs{padding:0 20px 56px}
 .cs-box{border-radius:28px;padding:26px 22px;background:var(--sage)}
@@ -827,14 +830,14 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 </div>
 </article>
 <article class="rcard rv">
-<div class="rimg"><img src="images/reason-plan-v2.jpg" alt="カウンセリングで回数と費用を説明するスタッフ" loading="lazy" width="1000" height="750"></div>
+<div class="rimg"><img src="images/reason-plan-v4.jpg" alt="受付で回数と費用をご説明するスタッフと、ベビーカーで来院したママさん" loading="lazy" width="1000" height="750"></div>
 <div class="rbody">
 <p class="no">02</p>
 <h3>回数も料金も最初にわかる</h3>
 <div class="stats">
 <div class="stat g"><b>平均7〜8回</b><span>で終了</span></div>
 <div class="stat g"><b>約2か月</b><span>で卒業</span></div>
-<div class="stat g"><b>合計約6万円</b><span>終了まで</span></div>
+<div class="stat g"><b class="sm">合計約6万円</b><span>終了まで</span></div>
 </div>
 <p><span class="mk g">定額の通い放題の契約は不要です。</span>最初に回数と費用をご説明するので、安心して始められます。</p>
 </div>
