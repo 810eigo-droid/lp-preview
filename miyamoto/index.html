@@ -209,6 +209,13 @@ button{font-family:inherit;cursor:pointer}
 .cards{display:flex;flex-direction:column;gap:16px;margin-top:24px}
 .wcard{border-radius:24px;border:1px solid var(--line);padding:22px 20px;background:#fff;display:flex;flex-direction:column}
 .wcard .en{font-size:15px}
+.num{display:flex;align-items:baseline;gap:10px;margin:0 0 6px;color:var(--rose)}
+.num b{font-family:var(--en);font-weight:600;font-style:normal;font-variant-numeric:lining-nums;font-size:44px;line-height:1}
+.num i{font-family:var(--en);font-style:italic;font-size:14px;letter-spacing:.08em}
+.num::after{content:"";flex:1;height:1px;background:var(--line);align-self:center}
+.vtext .num{margin:0 0 4px;gap:8px}
+.vtext .num b{font-size:32px}
+.vtext .num i{font-size:13px}
 .wcard h3{font-family:var(--maru);font-size:18px;line-height:1.5;margin-top:2px}
 .wcard>p{font-size:14px;margin-top:8px}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
@@ -595,6 +602,8 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
   .vcard{padding:22px;border-radius:28px;gap:20px}
   .vthumb{width:132px;height:176px;border-radius:16px}
   .vtext p{font-size:15px}
+  .wcard .num b{font-size:52px}
+  .vtext .num b{font-size:40px}
   .vtext .who{font-size:12.5px}
   .more{display:block;width:auto;margin:24px auto 0;padding:0 40px;min-height:54px}
   .voice-note{text-align:center}
@@ -774,13 +783,13 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 </div>
 <div class="cards">
 <article class="wcard rv">
-<p class="en">Worry 01</p>
+<p class="num"><b>01</b><i>Worry</i></p>
 <h3>骨盤の開き・体型が気になる</h3>
 <p><img class="w-ill" src="images/illust-w1.png" alt="" width="220" height="299" loading="lazy">出産で開いた骨盤を、やさしい矯正で整えます。当院の産後骨盤矯正では、骨盤周りのサイズが<b class="mk">平均3.71cm</b>締まっています。<span class="note">※個人差があります。</span></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「施術後すぐに今まで履けなかったパンツが履けるようになり、とてもおどろきました。」</p><cite>M・S様（34歳）</cite></blockquote></div>
 </article>
 <article class="wcard rv">
-<p class="en">Worry 02</p>
+<p class="num"><b>02</b><i>Worry</i></p>
 <h3>腰痛・肩こり・恥骨の痛みもつらい</h3>
 <p><img class="w-ill" src="images/illust-w2.png" alt="" width="200" height="340" loading="lazy">抱っこや授乳で負担がかかった体も、<span class="mk">骨盤矯正の前にしっかりほぐします</span>。</p>
 <div class="pills"><span>腰痛・ぎっくり腰</span><span>頭痛・肩こり</span><span>骨盤のグラグラ感</span><span>恥骨の痛み</span><span>膝の痛み</span><span>手首の痛み（腱鞘炎）</span></div>
@@ -788,16 +797,16 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「毎回施術前後で骨盤周りを測定して数値が縮んでいくのが嬉しくて、痛いところも施術して頂きすっきりといつも帰らせてもらいました。」</p><cite>M・T様（31歳）</cite></blockquote></div>
 </article>
 <article class="wcard rv">
-<p class="en">Worry 03</p>
+<p class="num"><b>03</b><i>Worry</i></p>
 <h3>産後の体型を戻したい</h3>
 <p>整えた骨盤のまわりの筋肉（骨盤底筋・腹筋）を、<span class="mk g">寝ているだけ</span>の業務用の機械でトレーニング。産後でも無理なく、体型戻しをサポートします。<img class="w-ill wide" src="images/illust-w3.png" alt="" width="440" height="247" loading="lazy"></p>
 <div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「体重がどんどん減りはじめ、デニムは1サイズちいさいのが入るようになりました。」</p><cite>F・N様（20歳）</cite></blockquote></div>
 </article>
 <article class="wcard rv">
-<p class="en">Worry 04</p>
+<p class="num"><b>04</b><i>Worry</i></p>
 <h3>尿もれ・頻尿が気になる</h3>
 <p>出産でゆるみやすい「骨盤底筋（こつばんていきん）」も一緒に鍛えます。<span class="mk">人に言いにくいお悩みも、お気軽にご相談ください</span>。<img class="w-ill wide" src="images/illust-w4.png" alt="" width="440" height="204" loading="lazy"></p>
-<div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「尿もれ、恥骨の違和感、足の付け根の痛みは、通院してすぐに改善しました。」</p><cite>当院アンケートより（個人の感想です）</cite></blockquote></div>
+<div class="q-wrap"><blockquote class="quote" style="margin:0"><p>「尿もれ、恥骨の違和感、足の付け根の痛みは、通院してすぐに改善しました。」</p><cite>S・K様（31歳）</cite></blockquote></div>
 </article>
 </div>
 </div>
@@ -1137,7 +1146,7 @@ var CHAT = {
     var z=el('span'); z.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>';
     b.appendChild(img); b.appendChild(z);
     b.addEventListener('click',function(){lastFocus=b;lbImg.src=img.src;lbImg.alt=img.alt;lb.hidden=false;$('#lb-x').focus()});
-    var t=el('div','vtext'); t.appendChild(el('p',null,v[0])); t.appendChild(el('p','who',v[1]));
+    var t=el('div','vtext'); var nm=el('p','num'); nm.appendChild(el('b',null,('0'+(i+1)).slice(-2))); nm.appendChild(el('i',null,'Voice')); t.appendChild(nm); t.appendChild(el('p',null,v[0])); t.appendChild(el('p','who',v[1]));
     var cm=el('span','cm'); cm.innerHTML='骨盤周り <b></b>'; cm.querySelector('b').textContent=v[2]+'→'+v[3]+'cm'; t.appendChild(cm);
     art.appendChild(b); art.appendChild(t); box.appendChild(art);
   });
