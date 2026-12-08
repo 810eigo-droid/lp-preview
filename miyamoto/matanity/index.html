@@ -195,6 +195,9 @@ a{color:var(--sage)}
 .pc-only{display:none}
 .finals{display:grid;gap:24px}
 .prwrap{padding:0}
+/* ピンクの方眼の背景（大村さん案・元画像より薄く） */
+.grid-pink{background-color:#FBEDEA;background-image:linear-gradient(#fff 1.5px,transparent 1.5px),linear-gradient(90deg,#fff 1.5px,transparent 1.5px);background-size:30px 30px;background-position:-1px -1px}
+.grid-pink .w{background:#fff;box-shadow:0 10px 24px -18px rgba(168,80,63,.35)}
 /* dock */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .35s ease,transform .35s ease,visibility .35s}
 .dock.show{opacity:1;visibility:visible;transform:none}
@@ -271,6 +274,7 @@ a{color:var(--sage)}
   .pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:start}
   .pr .lbl,.pr .h2{text-align:left}
   .prwrap{padding:96px 40px}
+  .grid-pink{background-size:40px 40px}
   .pr .sec{padding:0}
   .pr .white{background:none}
   .price-tag{text-align:left!important}
@@ -336,7 +340,7 @@ a{color:var(--sage)}
 </section>
 
 <!-- 1 お悩み -->
-<section class="sec white" id="worries"><div class="in">
+<section class="sec grid-pink" id="worries"><div class="in">
   <p class="lbl en">Worries</p>
   <h2 class="h2 maru">妊娠中の、こんなお悩みに</h2>
   <p class="lead">お薬を飲みにくい時期だからこそ、<br>体の外からやさしくケアします。</p>
