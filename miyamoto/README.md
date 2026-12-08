@@ -11,3 +11,8 @@
 - 目印：TAF-2026-12-04-CB8C0D
 - 画像・動画は、みやもと鍼灸整骨院のサイト（kyotomiyamoto.com）にあるものをそのまま読み込んでいる（ご本人の了承あり）
 - 今後のページ（エステ・ピーリングなど）は、このフォルダの下に足す（例：miyamoto/esthe/）
+- マタニティページ V1（2026-12-08）：https://810eigo-droid.github.io/lp-preview/miyamoto/matanity/
+  - トンマナは産後V2と同じ骨格・主役の色をセージ。デザインの元（Claude のデザインキャンバス）：https://claude.ai/artifact/STiYBUJJLmJBCMTnZabHvF
+  - images/pregnant.jpg：宮本様の妊婦さん写真（2026-12-08 受領）。icon-w1〜5.svg：お悩みの線アイコン（仮）
+  - イラスト2つ（横向きの施術・足首のお灸）は準備中。「要確認」「原稿待ち」の札は宮本様の回答待ち
+  - 目印：TAF-2026-12-08-E0373D

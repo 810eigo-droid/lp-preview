@@ -7,6 +7,7 @@
 | プレビュー | URL |
 |---|---|
 | みやもと鍼灸整骨院様 産後骨盤矯正ページ（V2。V1 は zz-boto/sango-v1/） | https://810eigo-droid.github.io/lp-preview/miyamoto/ |
+| みやもと鍼灸整骨院様 マタニティページ（V1・2026-12-08。イラストは準備中・「要確認」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/matanity/ |
 | 結-yui-繋がる様 HP（V2確認用・更新手順書・過去のV1） | [YUIの資料一覧](yui-tsunagaru/) · [V2の確認ページ](https://810eigo-droid.github.io/lp-preview/yui-tsunagaru/01-preview-v2/) |
 | ACT株式会社 ATKey.Pro LP（BtoB・不正アクセス対策）【v3・白バック・11月12日ドラフト原稿版・透かし入り】 | https://810eigo-droid.github.io/lp-preview/act-atkey/ |
 | 同 黒バック版の控え（2026-11-15 に白バックへ変更する前の版） | https://810eigo-droid.github.io/lp-preview/act-atkey/zz-boto/dark/ ／ https://810eigo-droid.github.io/lp-preview/act-atkey/zz-boto/fv-dark/ |
