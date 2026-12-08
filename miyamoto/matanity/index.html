@@ -227,10 +227,6 @@ a{color:var(--sage)}
 @keyframes shine{0%,70%{left:-60%}100%{left:130%}}
 .fv-visual .deco-s{animation:morph 11s ease-in-out infinite,spin 40s linear infinite}
 .fv-visual .deco-p{animation:morph 9s ease-in-out infinite reverse,floaty 7s ease-in-out infinite}
-.bub{position:absolute;border-radius:50%;pointer-events:none;animation:floaty 6s ease-in-out infinite}
-.bub.b1{width:14px;height:14px;background:#E7A48F;left:-26px;top:38%;opacity:.7}
-.bub.b2{width:9px;height:9px;background:#9DBB9F;left:6px;bottom:-22px;animation-delay:-2s}
-.bub.b3{width:22px;height:22px;border:1.5px solid #9DBB9F;left:-30px;top:6%;animation-delay:-4s}
 .fv-bgl .ring{border-style:dashed;animation:spin 60s linear infinite}
 .fv-bgl .c1{animation:morph 14s ease-in-out infinite}
 .fv-bgl .c2{animation:morph 10s ease-in-out infinite reverse}
@@ -268,6 +264,14 @@ a{color:var(--sage)}
   .js .rv,.js .split .ch{opacity:1!important;translate:none!important;scale:none!important}
   .mk{background-size:100% 100%}
 }
+/* FV の水玉：上からふわふわ落ちる */
+.fv-drops{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.drop{position:absolute;top:-30px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:var(--c);opacity:0;animation:drop var(--t) linear var(--dl) infinite}
+.drop.ring{background:none;border:1.5px solid var(--c)}
+.drop.pc{display:none}
+@media (min-width:960px){.drop.pc{display:block}}
+@keyframes drop{0%{opacity:0;translate:0 0}8%{opacity:.85}25%{translate:14px 25vh}50%{translate:-10px 50vh}75%{translate:12px 75vh}92%{opacity:.7}100%{opacity:0;translate:0 100vh}}
+@media (min-width:960px){@keyframes drop{0%{opacity:0;translate:0 0}8%{opacity:.85}25%{translate:18px 200px}50%{translate:-14px 400px}75%{translate:16px 600px}92%{opacity:.7}100%{opacity:0;translate:0 820px}}}
 /* ハンバーガーメニュー・上にもどる */
 .hd{padding-right:76px}
 .burger{position:fixed;top:14px;right:max(20px,calc((100vw - 440px)/2 + 20px));z-index:45;display:flex;flex-direction:column;justify-content:center;gap:5px;width:46px;height:46px;padding:0 12px;border:0;border-radius:50%;background:var(--sage);cursor:pointer;box-shadow:0 8px 18px -8px rgba(31,74,50,.55)}
@@ -477,12 +481,13 @@ body.lock{overflow:hidden}
 
 <!-- 0 ファーストビュー -->
 <section class="fv">
+  <div class="fv-drops" aria-hidden="true"><i class="drop ring" style="--x:44.9%;--s:18px;--t:13.1s;--dl:-15.4s;--c:#9DBB9F"></i><i class="drop" style="--x:50.7%;--s:9px;--t:9.8s;--dl:-5.5s;--c:#E7A48F"></i><i class="drop" style="--x:87.4%;--s:6px;--t:14.4s;--dl:-7.1s;--c:#B9CDBE"></i><i class="drop ring" style="--x:60.7%;--s:9px;--t:14.6s;--dl:-15.0s;--c:#E7A48F"></i><i class="drop" style="--x:19.5%;--s:10px;--t:14.4s;--dl:-14.0s;--c:#F2C9B6"></i><i class="drop ring" style="--x:82.7%;--s:10px;--t:14.8s;--dl:-9.0s;--c:#E9B9A6"></i><i class="drop" style="--x:64.5%;--s:16px;--t:18.0s;--dl:-17.9s;--c:#E7A48F"></i><i class="drop" style="--x:31.6%;--s:10px;--t:13.6s;--dl:-0.5s;--c:#C9DCC5"></i><i class="drop ring" style="--x:39.8%;--s:12px;--t:12.5s;--dl:-17.2s;--c:#E9B9A6"></i><i class="drop" style="--x:21.3%;--s:6px;--t:13.2s;--dl:-17.6s;--c:#B9CDBE"></i><i class="drop" style="--x:55.9%;--s:10px;--t:16.0s;--dl:-4.9s;--c:#E7A48F"></i><i class="drop" style="--x:2.5%;--s:16px;--t:15.8s;--dl:-2.1s;--c:#9DBB9F"></i><i class="drop ring" style="--x:2.1%;--s:18px;--t:16.2s;--dl:-3.2s;--c:#C9DCC5"></i><i class="drop" style="--x:50.4%;--s:9px;--t:12.8s;--dl:-6.9s;--c:#B9CDBE"></i><i class="drop" style="--x:21.6%;--s:12px;--t:16.8s;--dl:-17.5s;--c:#C9DCC5"></i><i class="drop" style="--x:86.8%;--s:10px;--t:10.7s;--dl:-17.9s;--c:#C9DCC5"></i><i class="drop" style="--x:10.7%;--s:9px;--t:10.9s;--dl:-4.6s;--c:#C9DCC5"></i><i class="drop ring" style="--x:29.7%;--s:8px;--t:9.7s;--dl:-3.8s;--c:#E9B9A6"></i><i class="drop pc" style="--x:59.3%;--s:14px;--t:14.6s;--dl:-2.3s;--c:#C9DCC5"></i><i class="drop pc" style="--x:56.7%;--s:16px;--t:10.6s;--dl:-2.8s;--c:#9DBB9F"></i><i class="drop ring pc" style="--x:25.2%;--s:10px;--t:10.4s;--dl:-11.3s;--c:#C9DCC5"></i><i class="drop ring pc" style="--x:93.2%;--s:18px;--t:14.4s;--dl:-7.6s;--c:#E7A48F"></i><i class="drop pc" style="--x:50.7%;--s:12px;--t:11.1s;--dl:-12.7s;--c:#F2C9B6"></i><i class="drop pc" style="--x:88.8%;--s:18px;--t:11.6s;--dl:-3.2s;--c:#E9B9A6"></i><i class="drop ring pc" style="--x:13.3%;--s:18px;--t:14.0s;--dl:-15.3s;--c:#C9DCC5"></i><i class="drop pc" style="--x:21.6%;--s:10px;--t:15.7s;--dl:-1.2s;--c:#B9CDBE"></i><i class="drop ring pc" style="--x:6.9%;--s:9px;--t:11.5s;--dl:-9.6s;--c:#9DBB9F"></i><i class="drop pc" style="--x:14.4%;--s:18px;--t:17.8s;--dl:-11.8s;--c:#E9B9A6"></i></div>
   <div class="fv-bgl" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="ring"></span><span class="dots"></span><img src="images/illust-branch.png" alt="" width="344" height="166"></div>
   <div class="fv-in">
     <p class="fv-label en">Maternity Care</p>
     <div class="fv-visual" aria-hidden="false">
       <span class="deco-s" aria-hidden="true"></span><span class="deco-p" aria-hidden="true"></span>
-      <span class="fv-frame" aria-hidden="true"></span><span class="bub b1" aria-hidden="true"></span><span class="bub b2" aria-hidden="true"></span><span class="bub b3" aria-hidden="true"></span>
+      <span class="fv-frame" aria-hidden="true"></span>
       <div class="fv-photo"><img src="images/pregnant.jpg" alt="みやもと鍼灸整骨院の院内で、お腹に手をそえてほほえむ妊婦さん" width="1050" height="1400"></div>
     </div>
     <div class="fv-text">
@@ -578,7 +583,7 @@ body.lock{overflow:hidden}
 <section class="sec white" id="reserve">
   <p class="lbl en">Reservation</p>
   <h2 class="h2 maru">ご予約のしかた<img class="ill-letter" src="images/illust-letter.png" alt="" width="208" height="103"></h2>
-  <div class="rv-line"><p class="t maru">迷ったら、公式LINEでご相談ください</p><p>「どのメニューを選べばいい？」「この症状でも大丈夫？」など、お気軽にどうぞ。</p><a class="btn btn-line js-line" href="#">公式LINEで相談する</a></div>
+  <div class="rv-line"><p class="t maru">迷ったら、公式LINEで<br class="sp-only">ご相談ください</p><p>「どのメニューを選べばいい？」「この症状でも大丈夫？」など、お気軽にどうぞ。</p><a class="btn btn-line js-line" href="#">公式LINEで相談する</a></div>
   <p style="font-size:13.5px;font-weight:700;text-align:center;margin-top:26px">ネット予約のときは、メニューをこちらから</p>
   <div class="menus">
     <div class="menu"><span class="i" style="background:#F6E9E4"><svg width="28" height="28" viewBox="0 0 40 40" fill="none" stroke="#A8503F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6c-4 6-4 10 0 14s4 8 0 14"/><path d="M11 18l-4 2 4 2M29 18l4 2-4 2"/></svg></span><p class="n maru">腰やお尻の痛み</p><p>メニューは<br><b>「健康保険」</b>を選択</p><a class="btn btn-out js-res" href="#">ネット予約へ</a></div>
