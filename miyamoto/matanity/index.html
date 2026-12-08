@@ -271,6 +271,13 @@ a{color:var(--sage)}
 @media (min-width:960px){.drop.pc{display:block}}
 @keyframes drop{0%{opacity:0;translate:0 0}8%{opacity:.85}25%{translate:14px 25vh}50%{translate:-10px 50vh}75%{translate:12px 75vh}92%{opacity:.7}100%{opacity:0;translate:0 100vh}}
 @media (min-width:960px){@keyframes drop{0%{opacity:0;translate:0 0}8%{opacity:.85}25%{translate:18px 200px}50%{translate:-14px 400px}75%{translate:16px 600px}92%{opacity:.7}100%{opacity:0;translate:0 820px}}}
+/* 最後のカード：水玉が下から上へ */
+.close{position:relative;overflow:hidden}
+.close > *:not(.close-dots){position:relative;z-index:1}
+.close-dots{position:absolute;inset:0;pointer-events:none;z-index:0}
+.up-dot{position:absolute;bottom:-30px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:var(--c);opacity:0;animation:rise var(--t) linear var(--dl) infinite}
+.up-dot.ring{background:none;border:1.5px solid var(--c)}
+@keyframes rise{0%{opacity:0;translate:0 0}10%{opacity:.85}30%{translate:-12px -200px}55%{translate:12px -380px}80%{translate:-8px -560px}92%{opacity:.6}100%{opacity:0;translate:0 -720px}}
 /* ハンバーガーメニュー・上にもどる */
 .hd{padding-right:76px}
 .burger{position:fixed;top:14px;right:max(20px,calc((100vw - 440px)/2 + 20px));z-index:45;display:flex;flex-direction:column;justify-content:center;gap:5px;width:46px;height:46px;padding:0 12px;border:0;border-radius:50%;background:var(--sage);cursor:pointer;box-shadow:0 8px 18px -8px rgba(31,74,50,.55)}
@@ -631,6 +638,7 @@ body.lock{overflow:hidden}
     <div class="bd"><p class="en">After birth</p><h2 class="maru">ご出産後は、<br>産後骨盤矯正へ<img class="ill-bouquet" src="images/illust-bouquet.png" alt="" width="181" height="169"></h2><p>1か月健診のあとから受けていただけます。<span class="mk">赤ちゃんと一緒に、同じお部屋で通えます。</span></p><a class="btn" href="https://kyotomiyamoto.com/treatment/sango/">産後骨盤矯正のページを見る <span aria-hidden="true">›</span></a></div>
   </div>
   <div class="close" style="margin-top:0">
+    <div class="close-dots" aria-hidden="true"><i class="up-dot" style="--x:18.3%;--s:16px;--t:10.9s;--dl:-4.2s;--c:#9DBB9F"></i><i class="up-dot ring" style="--x:47.1%;--s:14px;--t:9.3s;--dl:-7.9s;--c:#E7A48F"></i><i class="up-dot" style="--x:89.7%;--s:12px;--t:8.5s;--dl:-11.9s;--c:#9DBB9F"></i><i class="up-dot" style="--x:67.5%;--s:12px;--t:15.0s;--dl:-11.1s;--c:#B9CDBE"></i><i class="up-dot" style="--x:6.2%;--s:10px;--t:11.8s;--dl:-10.4s;--c:#E9B9A6"></i><i class="up-dot" style="--x:37.3%;--s:8px;--t:13.2s;--dl:-1.3s;--c:#E7A48F"></i><i class="up-dot ring" style="--x:54.3%;--s:10px;--t:10.8s;--dl:-2.3s;--c:#E9B9A6"></i><i class="up-dot" style="--x:83.5%;--s:8px;--t:8.5s;--dl:-3.0s;--c:#E9B9A6"></i><i class="up-dot ring" style="--x:86.1%;--s:20px;--t:14.6s;--dl:-13.5s;--c:#E9B9A6"></i><i class="up-dot" style="--x:55.1%;--s:14px;--t:13.8s;--dl:-3.0s;--c:#9DBB9F"></i><i class="up-dot" style="--x:41.1%;--s:10px;--t:14.7s;--dl:-7.5s;--c:#F2C9B6"></i><i class="up-dot" style="--x:39.0%;--s:6px;--t:13.8s;--dl:-2.4s;--c:#E9B9A6"></i><i class="up-dot ring" style="--x:49.1%;--s:12px;--t:8.5s;--dl:-9.0s;--c:#FFFFFF"></i><i class="up-dot ring" style="--x:59.6%;--s:14px;--t:14.9s;--dl:-1.7s;--c:#E9B9A6"></i><i class="up-dot ring" style="--x:35.4%;--s:10px;--t:10.4s;--dl:-9.0s;--c:#F2C9B6"></i><i class="up-dot" style="--x:18.7%;--s:20px;--t:9.2s;--dl:-6.4s;--c:#9DBB9F"></i></div>
     <img src="images/pregnant.jpg" alt="お腹に手をそえる妊婦さん" loading="lazy">
     <p class="en">For you and your baby</p>
     <h2 class="maru">マタニティ期間を、<br>少しでも心地よく</h2>
