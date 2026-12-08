@@ -162,6 +162,7 @@ a{color:var(--sage)}
 .rv-line .t{font-size:18px;color:var(--sage-d)}
 .rv-line p{font-size:13px;color:#4A5249;margin-top:6px}
 .rv-line .btn{min-height:58px;margin-top:14px;font-size:17px}
+.rv-photo{margin:24px 0 0;text-align:center}.rv-photo img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 80%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 80%,transparent);mask-composite:intersect}.rv-photo figcaption{margin-top:2px;font-size:14px;font-weight:700;color:var(--green);letter-spacing:.06em}
 .menus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
 .menu{border-radius:22px;border:1px solid var(--sage-line);padding:18px 14px;text-align:center;display:flex;flex-direction:column;align-items:center;background:#fff}
 .menu .i{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center}
@@ -598,6 +599,7 @@ body.lock{overflow:hidden}
   <p style="font-size:13.5px;font-weight:700;text-align:center;margin-top:26px">ネット予約は、妊婦さん専用のメニューから</p>
   <a class="btn btn-out js-res" href="#" style="margin-top:10px;min-height:52px">ネット予約（妊婦さん専用）</a>
   <a class="btn btn-tel" href="tel:0752022472" style="margin-top:14px;min-height:52px">お電話 075-202-2472</a>
+  <figure class="rv-photo"><img src="images/reception.jpg" alt="受付で笑顔で立つ院長と受付スタッフ" loading="lazy" width="1200" height="667"><figcaption class="maru">院長と受付スタッフが、お待ちしています</figcaption></figure>
 </section>
 </div></div>
 
@@ -680,7 +682,7 @@ var LINKS = {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function add(sel, cls, step){ document.querySelectorAll(sel).forEach(function(el){ el.classList.add('rv', cls);
     if(step){ var i = Array.prototype.indexOf.call(el.parentNode.children, el); el.style.setProperty('--d', (i*step)+'s'); } }); }
-  add('.sec .lbl, .sec .lead, .ftime, .w-note, .bring, .small, .facts, .rv-line, .faq details', 'rv-up');
+  add('.rv-photo, .sec .lbl, .sec .lead, .ftime, .w-note, .bring, .small, .facts, .rv-line, .faq details', 'rv-up');
   add('.w, .r, .st, .pc, .menu', 'rv-up', .12);
   add('.who img, .msg > img, .breech .bimg', 'rv-l');
   add('.breech .bimg', 'rv-r');
