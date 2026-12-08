@@ -56,6 +56,7 @@ a{color:var(--sage)}
 .hd .tel-ic{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--sage-bg);color:var(--sage)}
 /* FV */
 .fv{position:relative;padding:14px 0 32px;overflow:hidden}
+.fv-bgl{display:none}
 .fv-label{position:relative;z-index:2;display:flex;align-items:center;gap:10px;padding:0 24px;font-size:17px;line-height:1;color:var(--sage)}
 .fv-label:after{content:"";width:90px;height:1px;background:#B9CDBE}
 .fv-visual{position:relative;height:236px;margin:16px 0 0 44px}
@@ -252,6 +253,13 @@ a{color:var(--sage)}
   .fv-visual .deco-p{left:-120px;bottom:-110px;width:420px;height:300px}
   .fv-photo{border-radius:400px 0 0 400px;border-width:10px}
   .fv-frame{inset:-20px 0 -20px -20px;border-radius:420px 0 0 420px}
+  /* FV 左側のうすい飾り（横に広い画面で左が空かないように） */
+  .fv-bgl{display:block;position:absolute;left:0;top:0;bottom:0;width:calc((100vw - 1200px)/2 + 260px);min-width:300px;pointer-events:none;z-index:0}
+  .fv-bgl .c1{position:absolute;left:-180px;top:40px;width:440px;height:440px;border-radius:50%;background:#EEF3EE}
+  .fv-bgl .c2{position:absolute;left:-60px;bottom:-90px;width:300px;height:240px;border-radius:50%;background:#FBEDE4}
+  .fv-bgl .ring{position:absolute;left:-200px;top:20px;width:480px;height:480px;border-radius:50%;border:1.5px solid #C9DAC9}
+  .fv-bgl .dots{display:none;position:absolute;left:calc((100vw - 1200px)/2 - 120px);top:150px;width:112px;height:96px;background:radial-gradient(#B9CDBE 1.6px,transparent 1.8px) 0 0/16px 16px;opacity:.8}
+  .fv-bgl img{display:none;position:absolute;left:calc((100vw - 1200px)/2 - 250px);bottom:70px;width:250px;height:auto;opacity:.6;transform:rotate(-14deg)}
   .fv-card{margin:30px 0 0;display:block}
   .fv-card .ctas{margin:28px 0 0}
   .pts{gap:14px}
@@ -319,6 +327,7 @@ a{color:var(--sage)}
   .copy{padding-bottom:60px}
 }
 @media (min-width:960px) and (max-width:1199px){.hd nav{display:none}}
+@media (min-width:1500px){.fv-bgl .dots,.fv-bgl img{display:block}}
 </style>
 <style>/* 確認用だけ：下の帯の上に固定ボタンを出す */.dock{bottom:21px}.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}@media (min-width:960px){.taf-mihon-band{font-size:12px!important;padding:7px 12px!important}}</style></head>
 <body>
@@ -333,6 +342,7 @@ a{color:var(--sage)}
 
 <!-- 0 ファーストビュー -->
 <section class="fv">
+  <div class="fv-bgl" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="ring"></span><span class="dots"></span><img src="images/illust-branch.png" alt="" width="344" height="166"></div>
   <div class="fv-in">
     <p class="fv-label en">Maternity Care</p>
     <div class="fv-visual" aria-hidden="false">
