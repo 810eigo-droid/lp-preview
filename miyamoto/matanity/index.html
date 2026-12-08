@@ -19,9 +19,9 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
 <meta name="description" content="長岡京市・京都市・向日市のマタニティ整体。妊娠中の腰痛やお尻の痛みを、お腹に負担をかけない横向き・座った姿勢でケアします。逆子の鍼灸は院長が担当。半個室で上のお子様と一緒にお越しいただけます。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kurenaido&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kurenaido&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--sage:#3F5E4B;--sage-d:#2F4A3A;--sage-bg:#EAF0EB;--sage-line:#D5E2D8;--terra:#A8503F;--cream:#FBF7F2;--ink:#33362F;--sub:#4F5A50;--line:#00873F}
+:root{--sage:#3F5E4B;--sage-d:#2F4A3A;--sage-bg:#EAF0EB;--sage-line:#D5E2D8;--terra:#A8503F;--cream:#FBF7F2;--ink:#33362F;--sub:#4F5A50;--line:#1F6B40;--green:#1F4A32;--salmon:#D0705A;--min:"Shippori Mincho B1",serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#E4EAE3;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--ink);line-height:1.8;font-size:15px;-webkit-text-size-adjust:100%}
@@ -54,30 +54,37 @@ a{color:var(--sage)}
 .hd .sub,.hd nav,.hd .pc-btns{display:none}
 .hd .tel-ic{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--sage-bg);color:var(--sage)}
 /* FV */
-.fv{position:relative;padding:22px 0 40px}
-.fv:before{content:"";position:absolute;right:-90px;top:40px;width:360px;height:360px;border-radius:50%;background:radial-gradient(closest-side,rgba(200,219,204,.7),transparent)}
-.fv-in{position:relative}
-.fv-label{display:flex;align-items:center;gap:10px;padding:0 24px;font-size:16px;line-height:1;color:var(--sage)}
-.fv-label:after{content:"";flex:1;height:1px;background:#C9D8CC}
-.fv-grid{display:grid;grid-template-columns:minmax(0,1fr) 48%;gap:8px;align-items:end;padding:14px 0 0 24px}
-.fv h1{font-weight:400;padding-bottom:8px}
-.fv .hand{display:block;font-family:'Zen Kurenaido',sans-serif;font-size:22px;line-height:1.45;color:var(--sage)}
-.fv .mid{display:block;font-size:17px;line-height:1.5;margin-top:10px}
-.fv .big{display:block;font-size:34px;white-space:nowrap;line-height:1.25;letter-spacing:.03em;margin-top:4px}
-.mk{background:linear-gradient(transparent 64%,rgba(168,196,176,.55) 64%,rgba(168,196,176,.55) 90%,transparent 90%)}
-.fv-photo{height:310px;border-radius:160px 0 0 160px;overflow:hidden;box-shadow:0 24px 40px -28px rgba(50,70,55,.6)}
-.fv-photo img{width:100%;height:100%;object-fit:cover;object-position:46% 30%}
-.fv-area{margin:18px 24px 0;font-size:13.5px;line-height:1.75;color:#4A5249}
-.fv-card{margin:22px 16px 0;padding:20px 18px;border-radius:28px;background:#fff;box-shadow:0 20px 40px -26px rgba(50,70,55,.45)}
+.fv{position:relative;padding:18px 0 36px;overflow:hidden}
+.fv-label{position:relative;z-index:2;display:flex;align-items:center;gap:10px;padding:0 24px;font-size:17px;line-height:1;color:var(--sage)}
+.fv-label:after{content:"";width:90px;height:1px;background:#B9CDBE}
+.fv-visual{position:relative;height:330px;margin:20px 0 0 34px}
+.fv-visual .deco-s{position:absolute;left:-90px;top:-70px;width:300px;height:300px;border-radius:50%;background:#C9DCC5}
+.fv-visual .deco-p{position:absolute;left:-40px;bottom:-60px;width:220px;height:170px;border-radius:50%;background:#F7DCCB}
+.fv-photo{position:absolute;inset:0;border-radius:165px 0 0 165px;border:7px solid #fff;border-right:0;overflow:hidden;box-shadow:0 26px 44px -30px rgba(40,60,45,.7)}
+.fv-photo img{width:100%;height:100%;object-fit:cover;object-position:52% 28%}
+.fv-frame{position:absolute;inset:-14px 0 -14px -14px;border-radius:179px 0 0 179px;border:1.5px solid #7FA08A;border-right:0;pointer-events:none}
+.fv-text{position:relative;padding:0 22px;margin-top:26px}
+.fv h1{font-weight:400}
+.fv .hand{position:relative;display:inline-block;font-family:'Zen Kurenaido',sans-serif;font-size:27px;line-height:1.35;color:var(--salmon);letter-spacing:.03em}
+.fv .hand svg{position:absolute;left:12%;right:-4%;bottom:-10px;width:92%;height:14px}
+.fv .mid{display:block;font-family:var(--min);font-weight:700;font-size:21px;line-height:1.5;margin-top:16px;color:#2B2B28;letter-spacing:.06em}
+.fv .big{position:relative;display:inline-block;font-family:var(--min);font-weight:800;font-size:46px;line-height:1.2;color:var(--green);letter-spacing:.02em;margin-top:2px;white-space:nowrap;z-index:0}
+.fv .big svg{position:absolute;left:-14px;bottom:-12px;width:108%;height:26px;z-index:-1}
+.fv .big span{position:relative}
+.fv-area{font-family:var(--min);font-weight:500;font-size:15.5px;line-height:1.7;color:#33362F;margin-top:18px;letter-spacing:.04em}
+.fv-card{margin:22px 14px 0}
 .pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.pt{border-radius:18px;background:var(--sage-bg);padding:14px 6px 12px;text-align:center}
-.pt svg{width:34px;height:34px}
-.pt p{font-size:12.5px;line-height:1.45;color:var(--sage-d);margin-top:4px}
-.cta-main{min-height:64px;margin-top:16px;gap:10px}
-.cta-main .t{display:flex;flex-direction:column;line-height:1.3}
-.cta-main .t b{font-size:18.5px;letter-spacing:.04em}.cta-main .t small{font-size:11.5px;font-weight:500}
-.cta-sub{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:10px}
-.cta-sub .btn{font-size:14px}
+.pt{border-radius:20px;background:#fff;padding:12px 4px 12px;text-align:center;box-shadow:0 14px 28px -22px rgba(60,70,55,.55)}
+.pt img{height:58px;width:auto;margin:0 auto}
+.pt p{font-family:var(--min);font-weight:700;font-size:13px;line-height:1.45;color:#2B2B28;margin-top:6px}
+.ctas{margin-top:16px}
+.cta-main{min-height:64px;gap:10px;background:var(--line)}
+.cta-main .t{display:flex;flex-direction:column;line-height:1.35;text-align:center}
+.cta-main .t b{font-size:19px;letter-spacing:.06em}.cta-main .t small{font-size:11.5px;font-weight:500}
+.cta-sub{display:grid;grid-template-columns:1fr 1.15fr;gap:10px;margin-top:10px}
+.cta-sub .btn{font-size:15px}
+.cta-sub .btn-out{border-color:var(--green);color:var(--green)}
+.tel-link{display:flex;align-items:center;justify-content:center;gap:6px;min-height:50px;font-family:var(--min);font-weight:700;font-size:19px;color:var(--green);text-decoration:none;letter-spacing:.02em}
 /* worries */
 .wlist{display:grid;gap:12px;margin-top:28px}
 .w{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start;padding:18px 18px 18px 16px;border-radius:24px;background:var(--cream)}
@@ -199,28 +206,32 @@ a{color:var(--sage)}
   .hd .pc-btns .tel{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:18px;color:var(--sage-d);text-decoration:none}
   .hd .pc-btns .btn{min-height:46px;padding:0 20px;font-size:14.5px;box-shadow:none}
   .hd .tel-ic{display:none}
-  .fv{padding:0}
-  .fv:before{right:8%;top:40px;width:620px;height:620px}
-  .fv-in{max-width:1200px;margin:0 auto;padding:64px 40px 72px;display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:56px;align-items:center}
-  .fv-text{grid-column:1;grid-row:1}
-  .fv-label{padding:0;font-size:20px}
-  .fv-label:after{flex:none;width:120px}
-  .fv-grid{display:block;padding:0;margin-top:22px}
-  .fv .hand{font-size:32px;line-height:1.4}.fv .hand br{display:none}
-  .fv .mid{font-size:26px}
-  .fv .big{font-size:64px;line-height:1.2;white-space:normal}.fv .big br{display:none}
-  .fv-in{min-height:740px}
-  .fv-photo{position:absolute;right:40px;top:64px;width:440px;height:600px;border-radius:240px 240px 36px 36px;box-shadow:0 34px 60px -40px rgba(50,70,55,.7)}
-  .fv-area{margin:18px 0 0;font-size:16px}.fv-area br{display:none}
-  .fv-card{margin:28px 0 0;padding:0;background:none;box-shadow:none;max-width:600px}
-  .pts{gap:12px;max-width:560px}
-  .pt{background:#fff;border-radius:20px;padding:16px 10px;box-shadow:0 14px 30px -24px rgba(50,70,55,.5)}
-  .pt svg{width:38px;height:38px}.pt p{font-size:15px}
-  .ctas{display:flex;gap:12px;align-items:center;margin-top:28px}
-  .cta-main{margin-top:0;padding:0 40px}
-  .cta-sub{display:flex;margin-top:0;gap:12px}
-  .cta-sub .btn{min-height:56px;padding:0 28px}
-  .fv-spacer{min-height:600px}
+  .fv{padding:0;min-height:760px}
+  .fv-label{padding:0;font-size:24px}
+  .fv-label:after{width:220px}
+  .fv-in{position:static;max-width:1200px;margin:0 auto;padding:44px 40px 60px}
+  .fv-text{padding:0;margin:0;width:min(640px,calc(56vw - 120px))}
+  .fv .hand{font-size:clamp(30px,3.2vw,46px);margin-top:18px}
+  .fv .hand svg{bottom:-14px;height:18px}
+  .fv .mid{font-size:clamp(24px,2.4vw,34px);margin-top:22px}
+  .fv .big{font-size:clamp(46px,5.2vw,80px)}
+  .fv .big svg{bottom:-18px;height:34px}
+  .fv-area{font-size:clamp(17px,1.6vw,22px);margin-top:26px}
+  .fv-visual{position:absolute;right:0;top:52px;bottom:52px;width:44vw;height:auto;margin:0}
+  .fv-visual .deco-s{left:-150px;top:-120px;width:min(620px,46vw);height:min(620px,46vw)}
+  .fv-visual .deco-p{left:-120px;bottom:-110px;width:420px;height:300px}
+  .fv-photo{border-radius:400px 0 0 400px;border-width:10px}
+  .fv-frame{inset:-20px 0 -20px -20px;border-radius:420px 0 0 420px}
+  .fv-card{margin:30px 0 0}
+  .pts{gap:14px}
+  .pt{padding:16px 8px 16px;border-radius:24px}
+  .pt img{height:clamp(64px,6.6vw,96px)}
+  .pt p{font-size:clamp(14px,1.3vw,18px)}
+  .ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+  .cta-main{padding:0 44px;min-height:70px}
+  .cta-sub{display:flex;gap:18px;margin-top:0;align-items:center}
+  .cta-sub .btn{min-height:58px;padding:0 34px;font-size:17px}
+  .tel-link{font-size:clamp(20px,1.8vw,26px)}
   .sec{padding:96px 40px}
   .lbl{font-size:22px}.h2{font-size:32px}.h2 br{display:none}
   .lead{font-size:15px}
@@ -257,8 +268,10 @@ a{color:var(--sage)}
   .after img{height:240px}
   .finals .sec{padding:0}
   .dock{display:none}
+  .hd .pc-btns a,.hd .name,.hd .sub{white-space:nowrap}
   .copy{padding-bottom:60px}
 }
+@media (min-width:960px) and (max-width:1199px){.hd nav{display:none}}
 </style>
 <style>/* 確認用だけ：下の帯の上に固定ボタンを出す */.dock{bottom:21px}.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}@media (min-width:960px){.taf-mihon-band{font-size:12px!important;padding:7px 12px!important}}</style>
 </head>
@@ -275,30 +288,32 @@ a{color:var(--sage)}
 <!-- 0 ファーストビュー -->
 <section class="fv">
   <div class="fv-in">
-  <div class="fv-text">
     <p class="fv-label en">Maternity Care</p>
-    <div class="fv-grid">
-      <h1>
-        <span class="hand">お腹に負担を<br>かけない、</span>
-        <span class="mid maru">横向き・座ったままの</span>
-        <span class="big maru"><span class="mk">マタニティ</span><br><span class="mk">整体</span></span>
-        <span class="sr">｜長岡京市・京都市・向日市</span>
-      </h1>
+    <div class="fv-visual" aria-hidden="false">
+      <span class="deco-s" aria-hidden="true"></span><span class="deco-p" aria-hidden="true"></span>
+      <span class="fv-frame" aria-hidden="true"></span>
       <div class="fv-photo"><img src="images/pregnant.jpg" alt="みやもと鍼灸整骨院の院内で、お腹に手をそえてほほえむ妊婦さん" width="1050" height="1400"></div>
     </div>
-    <p class="fv-area">長岡京市・京都市・向日市｜<br>妊娠中の腰痛・お尻の痛み・逆子のご相談に</p>
-    <div class="fv-card">
-      <div class="pts">
-        <div class="pt"><svg viewBox="0 0 40 40" fill="none" stroke="#3F5E4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="4"/><path d="M5 29c3-6 8-9 14-9 3 0 5 2 7 3s5 1 9 1M5 33h30"/></svg><p class="maru">横向き・<br>座った姿勢で</p></div>
-        <div class="pt"><svg viewBox="0 0 40 40" fill="none" stroke="#3F5E4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 34V10M34 34V10M6 10h28M20 10v24"/><circle cx="27" cy="20" r="3"/><path d="M23 30c1-3 2-5 4-5s3 2 4 5"/></svg><p class="maru">半個室・<br>上の子も一緒に</p></div>
-        <div class="pt"><svg viewBox="0 0 40 40" fill="none" stroke="#3F5E4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="9" width="28" height="25" rx="4"/><path d="M6 16h28M13 5v7M27 5v7"/><path d="M15 25l4 4 7-8"/></svg><p class="maru">臨月まで<br>ご相談OK</p></div>
-      </div>
-      <div class="ctas">
-        <a class="btn btn-line cta-main js-line fv-cta" href="#"><span class="line-badge" aria-hidden="true">LINE</span><span class="t"><b>公式LINEで相談</b><small>迷ったら、まずはこちらから</small></span></a>
-        <div class="cta-sub"><a class="btn btn-out js-res" href="#">ネット予約</a><a class="btn btn-tel" href="tel:0752022472">075-202-2472</a></div>
+    <div class="fv-text">
+      <h1>
+        <span class="hand">お腹に負担をかけない、<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 70 3, 170 2, 296 8" stroke="#E7A48F" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></span>
+        <span class="mid">横向き・座ったままの</span>
+        <span class="big"><svg viewBox="0 0 520 30" preserveAspectRatio="none" aria-hidden="true"><path d="M2 24 C 110 6, 300 2, 518 10 C 330 9, 150 14, 2 28 Z" fill="#B7CFB2" opacity=".85"/></svg><span>マタニティ整体</span></span>
+        <span class="sr">｜長岡京市・京都市・向日市</span>
+      </h1>
+      <p class="fv-area">妊娠中の腰痛・お尻の痛み・逆子のご相談に</p>
+      <div class="fv-card">
+        <div class="pts">
+          <div class="pt"><img src="images/illust-fv1.png" alt="" width="180" height="134"><p>横向き・<br>座った姿勢で</p></div>
+          <div class="pt"><img src="images/illust-fv2.png" alt="" width="165" height="136"><p>半個室・<br>上の子も一緒に</p></div>
+          <div class="pt"><img src="images/illust-fv3.png" alt="" width="135" height="113"><p>臨月まで<br>ご相談OK</p></div>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-line cta-main js-line fv-cta" href="#"><span class="t"><b>公式LINEで相談</b><small>迷ったら、まずはこちらから</small></span></a>
+          <div class="cta-sub"><a class="btn btn-out js-res" href="#">ネット予約</a><a class="tel-link" href="tel:0752022472"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>075-202-2472</a></div>
+        </div>
       </div>
     </div>
-  </div>
   </div>
 </section>
 
