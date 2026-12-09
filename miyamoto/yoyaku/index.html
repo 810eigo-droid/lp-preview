@@ -117,6 +117,11 @@ input:focus,textarea:focus,select:focus{outline:0;border-color:#9DBCA7;box-shado
 .adm td{border-bottom:1px dashed var(--line);padding:6px 4px;vertical-align:top}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--sage);color:#fff;border-radius:999px;padding:8px 18px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}
 .toast.on{opacity:1}
+.modal{position:fixed;inset:0;z-index:40;background:rgba(40,34,30,.45);display:grid;place-items:center;padding:16px}
+.modal .box{position:relative;background:#fff;border-radius:22px;padding:22px 20px 18px;max-width:380px;width:100%;text-align:center}
+.modal h2{font-size:18px;margin:0 0 6px}.modal p{font-size:13.5px;color:var(--sub);margin:0 0 10px}
+.modal .x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:24px;color:var(--sub)}
+#qr svg{width:260px;height:260px;display:block;margin:0 auto}
 .adm-link{display:block;text-align:center;font-size:12.5px;color:var(--sub);margin-top:28px}
 </style>
 <style>/* 確認用だけ */.foot{bottom:21px}.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}@media (min-width:960px){.taf-mihon-band{font-size:12px!important;padding:7px 12px!important}.foot{bottom:33px}}</style></head>
@@ -129,6 +134,8 @@ input:focus,textarea:focus,select:focus{outline:0;border-color:#9DBCA7;box-shado
 <main class="wrap" id="app"></main>
 <div class="foot hide" id="foot"><div class="in"><p class="pick" id="pick"></p><button class="btn btn-main" id="next" disabled>次へ</button></div></div>
 <div class="toast" id="toast"></div>
+<div class="modal hide" id="pcline"><div class="box"><button class="x" id="pc-x" aria-label="閉じる">×</button><h2 class="maru">スマホで読み取ってください</h2><p>パソコンでは LINE のアプリが開けません。<br>スマホのカメラ（または LINE の「QRコードリーダー」）で読み取ると、予約の内容が入った状態で LINE が開きます。</p><div id="qr"></div><button class="btn btn-mail" id="pc-copy" style="margin-top:6px">予約の内容をコピーする</button><p class="note">コピーした内容は、パソコン版の LINE で院の公式LINEに貼りつけて送ることもできます。</p></div></div>
+<script src="qrcode.js"></script>
 
 <script>
 /* =========================================================
@@ -360,6 +367,7 @@ function message(){
 }
 function remember(via){
   var m = menuById(st.menu), x = message(), list = sent();
+  var lb = list[list.length-1]; if(lb && lb.date===st.date && lb.time===st.time && lb.name===st.form.name && lb.menu===m.name) return;
   list.push({date:st.date, time:st.time, min:m.min, staff:x.sid, menu:m.name, name:st.form.name, via:via, at:new Date().toISOString()});
   localStorage.setItem(KEY_SENT, JSON.stringify(list));
   var f = st.form;
@@ -381,7 +389,20 @@ function renderConfirm(){
   app.innerHTML = h;
   function row(a,b){ return '<div><dt>'+a+'</dt><dd>'+(/<br>|<small/.test(b)?b:esc(b))+'</dd></div>'; }
   document.getElementById('bk').onclick = function(){ st.step = 3; render(); };
-  document.getElementById('go-line').onclick = function(){ remember('LINE'); setTimeout(function(){ st.step = 5; st.via = 'LINE'; render(); }, 400); };
+  var UA = navigator.userAgent, mobile = /iPhone|iPad|iPod|Android/i.test(UA) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(UA));
+  document.getElementById('go-line').onclick = function(e){
+    if(!mobile){ // パソコン：QRを出す（スマホで読むと文入りで LINE が開く）
+      e.preventDefault();
+      var q = qrcode(0, 'L'); q.addData(lineUrl); q.make();
+      document.getElementById('qr').innerHTML = q.createSvgTag({cellSize:2, margin:2, scalable:true});
+      document.getElementById('pcline').classList.remove('hide');
+      document.getElementById('pc-x').onclick = function(){ document.getElementById('pcline').classList.add('hide'); };
+      document.getElementById('pc-copy').onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(x.text) : Promise.reject()).then(function(){ toast('コピーしました'); }, function(){ prompt('この内容をコピーしてください', x.text); }); };
+      remember('LINE');
+      return;
+    }
+    remember('LINE'); setTimeout(function(){ st.step = 5; st.via = 'LINE'; render(); }, 400);
+  };
   document.getElementById('go-mail').onclick = function(){ remember('メール'); setTimeout(function(){ st.step = 5; st.via = 'メール'; render(); }, 400); };
   setFoot(false);
 }
