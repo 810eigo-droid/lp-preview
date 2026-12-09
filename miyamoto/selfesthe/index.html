@@ -537,6 +537,9 @@ br.pc{display:none}
   #price .nofee{justify-content:center}
   #price .note{text-align:center}
 }
+/* 機械・通い放題の見出しは右寄せ */
+#machines .hdg,#rules .hdg{text-align:right}
+#machines .hdg::after,#rules .hdg::after{margin-left:auto;margin-right:0}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -697,7 +700,7 @@ br.pc{display:none}
 <!-- 6 rules -->
 <section class="sec white" id="rules">
   <div class="in">
-    <div class="hdg fu"><p class="en">Rules</p><h2>通い放題について</h2><p class="lead">安心して始めていただけるよう、決まりをまとめました。</p></div>
+    <div class="hdg fu"><p class="en">Rules</p><h2>通い放題について</h2><p class="lead">安心して始めていただけるよう、<br class="sp">決まりをまとめました。</p></div>
     <dl class="rules">
       <div class="rule card fu"><span class="ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><dt>使える回数</dt><dd><b>1日1回・45分まで</b><small>ペアプランは、プランごとに1日1回のご利用です</small></dd></div></div>
       <div class="rule card fu"><span class="ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="16.5" cy="7.5" r="2.5"/><path d="M3 20v-2a5 5 0 0 1 10 0v2M14 20v-2.5a4 4 0 0 1 7-1"/></svg></span><div><dt>ペアのお2人</dt><dd><b>ご家族・お友達どなたとでも</b><small>未成年の方どうしのペアはご遠慮いただいています</small></dd></div></div>
