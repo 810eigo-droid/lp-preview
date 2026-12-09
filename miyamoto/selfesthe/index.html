@@ -695,7 +695,7 @@ br.pc{display:none}
 @media(min-width:960px){.gbtn{margin-top:30px}.gbtn b{font-size:19px}}
 /* スマホ：見出しの帯は流れる・メニューボタンだけ右上に追従 */
 @media(max-width:959px){
-  .hd{position:relative}
+  .hd{position:relative;backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}
   .hd .in{padding-right:76px}
   .icbtn.menu{position:fixed;top:8px;right:12px;z-index:60;box-shadow:0 8px 20px -8px rgba(16,86,94,.6)}
   .drawer{position:fixed;left:0;right:0;top:0;z-index:55;padding-top:64px;max-height:100vh;overflow:auto}
