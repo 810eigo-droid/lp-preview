@@ -566,6 +566,26 @@ br.pc{display:none}
 @media(min-width:960px){.flow .st{align-items:start;align-content:start}}
 /* 締めは動く波をやめ、静かなグラデーションに */
 .last{background:radial-gradient(120% 90% at 0% 0%,#DDF1F3 0%,rgba(221,241,243,0) 60%),linear-gradient(170deg,#F3FAFA 0%,#FFFFFF 70%)}
+/* セクションのつなぎ目：動く波（濃淡3層） */
+.wv{position:absolute;left:0;right:0;bottom:-1px;height:64px;pointer-events:none;z-index:0}
+.wv i{position:absolute;left:0;right:0;bottom:0;height:100%;background:var(--c);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201200%20100%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2050%20C200%2010%20400%2010%20600%2050%20S1000%2090%201200%2050%20V100%20H0Z%27/%3E%3C/svg%3E") repeat-x;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201200%20100%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2050%20C200%2010%20400%2010%20600%2050%20S1000%2090%201200%2050%20V100%20H0Z%27/%3E%3C/svg%3E") repeat-x;-webkit-mask-size:1200px 100%;mask-size:1200px 100%;animation:wvx 22s linear infinite}
+.wv i:nth-child(1){height:100%;background:#8FD3D8;opacity:.28;-webkit-mask-size:900px 100%;mask-size:900px 100%;animation-duration:26s;animation-direction:reverse}
+.wv i:nth-child(2){height:86%;background:#1E7F86;opacity:.10;-webkit-mask-size:1500px 100%;mask-size:1500px 100%;animation-duration:19s}
+.wv i:nth-child(3){height:70%;animation-duration:30s}
+@keyframes wvx{to{-webkit-mask-position:1200px 0;mask-position:1200px 0}}
+.wv i:nth-child(1){animation-name:wvx1}@keyframes wvx1{to{-webkit-mask-position:900px 0;mask-position:900px 0}}
+.wv i:nth-child(2){animation-name:wvx2}@keyframes wvx2{to{-webkit-mask-position:1500px 0;mask-position:1500px 0}}
+/* アーチ（大きな半円）：ゆっくり上下にゆれる */
+.wv.arc i{-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201200%20100%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20100%20V70%20Q600%20-10%201200%2070%20V100Z%27/%3E%3C/svg%3E") no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201200%20100%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20100%20V70%20Q600%20-10%201200%2070%20V100Z%27/%3E%3C/svg%3E") no-repeat;-webkit-mask-size:100% 100%!important;mask-size:100% 100%!important;animation:bob 9s ease-in-out infinite!important}
+.wv.arc i:nth-child(1){transform-origin:30% 100%;animation-duration:11s!important}
+.wv.arc i:nth-child(2){animation-delay:-3s!important}
+@keyframes bob{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.18)}}
+/* フッターへ：濃いティールの波 */
+.wv.deep i:nth-child(1){background:#8FD3D8;opacity:.55}
+.wv.deep i:nth-child(2){background:#1E7F86;opacity:.45}
+.wv.deep i:nth-child(3){background:#155E65}
+@media(min-width:960px){.wv{height:96px}}
+@media (prefers-reduced-motion:reduce){.wv i{animation:none!important}}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -630,6 +650,7 @@ br.pc{display:none}
       <div class="card fu"><div class="no"><b>04</b><i>With kids</i></div><img class="il" src="images/for4.png" alt="" width="305" height="214" loading="lazy"><h3>お子様連れで通いたい</h3><p>子連れで行ける整骨院だから、お子様とご一緒にお越しいただけます。</p></div>
     </div>
   </div>
+  <div class="wv arc" style="--c:#EEF6F6" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 2 self -->
@@ -644,6 +665,7 @@ br.pc{display:none}
       <div class="card fu"><div class="no"><b>03</b><i>Support</i></div><img class="il" src="images/self3.png" alt="" width="410" height="184" loading="lazy"><h3>はじめにスタッフがご説明</h3><p>初回は機械の操作をスタッフがご説明します。セルフ脱毛は約6分の説明動画もご用意しています。</p></div>
     </div>
   </div>
+  <div class="wv " style="--c:#FFFFFF" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 3-4 machines -->
@@ -700,6 +722,7 @@ br.pc{display:none}
       </div>
     </div>
   </div>
+  <div class="wv " style="--c:#F6FBFB" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 5 price -->
@@ -722,6 +745,7 @@ br.pc{display:none}
     </ul>
     <p class="note">表示はすべて税込です。</p>
   </div>
+  <div class="wv " style="--c:#FFFFFF" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 6 rules -->
@@ -736,6 +760,7 @@ br.pc{display:none}
       <div class="rule card fu"><span class="ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg></span><div><dt>契約の期間・お支払い</dt><dd><b><span class="tag">要確認</span></b><small>最低の契約期間・月額のお支払い方法・おやめになるときのご連絡</small></dd></div></div>
     </dl>
   </div>
+  <div class="wv " style="--c:#EEF8F9" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 7 flow -->
@@ -753,6 +778,7 @@ br.pc{display:none}
       <p><b>持ち物</b><br><span class="tag">要確認</span>タオル・お着替えなど</p>
     </div>
   </div>
+  <div class="wv arc" style="--c:#FFFFFF" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 8 voice -->
@@ -765,6 +791,7 @@ br.pc{display:none}
       <div class="vc card fu"><div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></div><p><span class="tag">原稿待ち</span><br>お部屋・機械の写真も一緒に</p></div>
     </div>
   </div>
+  <div class="wv " style="--c:#EEF8F9" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 9 faq -->
@@ -784,6 +811,7 @@ br.pc{display:none}
     <!-- 10 other -->
     <a class="other card fu" href="#"><span class="ci"><svg class="ic" viewBox="0 0 24 24" style="width:24px;height:24px" aria-hidden="true"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 9.5V5a1.5 1.5 0 0 1 3 0v4.5M13 9.5V6a1.5 1.5 0 0 1 3 0v6M16 10a1.5 1.5 0 0 1 3 0v3.5A7.5 7.5 0 0 1 11.5 21 5.5 5.5 0 0 1 6.6 18L4.3 13.6a1.5 1.5 0 0 1 2.6-1.5L8 14"/></svg></span><span class="tx"><small>スタッフにおまかせしたい日は</small><b>エステ・リラクゼーションを見る</b></span><svg class="ic" viewBox="0 0 24 24" style="color:var(--m)" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   </div>
+  <div class="wv arc" style="--c:#E9F6F7" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- 11 closing -->
@@ -800,6 +828,7 @@ br.pc{display:none}
       <div class="cta-row"><a class="btn btn-res js-res" href="#">ネット予約<svg class="ic" viewBox="0 0 24 24" style="width:16px;height:16px" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><span class="bar"></span><a class="telno" href="tel:0752022472"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>075-202-2472</a></div>
     </div>
   </div>
+  <div class="wv deep" style="--c:#155E65" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 </main>
 
