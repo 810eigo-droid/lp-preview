@@ -620,6 +620,18 @@ br.pc{display:none}
   #rules .rule dd small{font-size:14px}
   #rules .rule:last-child{grid-column:1/-1}
 }
+/* よくある質問：見出し＋イラストと質問を横並び（PCは見出しを右） */
+.faq-il{display:block;width:70%;max-width:300px;height:auto;margin:14px auto 0;mix-blend-mode:multiply}
+#faq .faq summary{font-family:var(--mi);font-weight:800;font-size:15px}
+#faq .faq details{border:1px solid #CDE7EA}
+@media(min-width:960px){
+  .faq-wrap{display:grid;grid-template-columns:1fr 380px;gap:56px;align-items:center}
+  .faq-side{order:2;text-align:right}
+  .faq-wrap .faq{order:1;margin:0;max-width:none}
+  .faq-il{width:100%;max-width:none;margin:18px 0 0}
+  #faq .faq summary{font-size:17px;min-height:64px}
+  .faq-wrap+.other{margin:16px 0 0;max-width:calc(100% - 436px)}
+}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -832,7 +844,7 @@ br.pc{display:none}
 <!-- 9 faq -->
 <section class="sec aq" id="faq">
   <div class="in">
-    <div class="hdg fu"><p class="en">Q &amp; A</p><h2>よくある質問</h2></div>
+    <div class="faq-wrap"><div class="faq-side"><div class="hdg fu"><p class="en">Q &amp; A</p><h2>よくある質問</h2></div><img class="faq-il fu" src="images/faq-il.png" alt="" width="530" height="360" loading="lazy"></div>
     <div class="faq fu">
       <details><summary><span class="q">Q</span><span class="t">痛くないですか？</span><span class="pm"><svg class="ic" viewBox="0 0 24 24" style="width:14px;height:14px" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">セルフ脱毛の機械（DAISY）は、−10℃の冷却で痛みを感じにくい工夫がされています。感じ方には個人差がありますので、まずは30分のお試しで、ご自身の肌で確かめてみてください。</p></details>
       <details><summary><span class="q">Q</span><span class="t">操作は簡単ですか？</span><span class="pm"><svg class="ic" viewBox="0 0 24 24" style="width:14px;height:14px" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">初回にスタッフが操作をご説明します。セルフ脱毛は約6分の説明動画もご用意しています。セルフエステは機能が6種類あるため、エステティシャンによる当て方の説明（30分 2,000円）もおすすめです。</p></details>
@@ -841,7 +853,7 @@ br.pc{display:none}
       <details><summary><span class="q">Q</span><span class="t">ペアプランは誰とでも使えますか？</span><span class="pm"><svg class="ic" viewBox="0 0 24 24" style="width:14px;height:14px" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">ご家族・お友達どなたとでもご利用いただけます（未成年の方どうしのペアはご遠慮いただいています）。ご利用はプランごとに1日1回・45分です。</p></details>
       <details><summary><span class="q">Q</span><span class="t">子どもは何歳から脱毛できますか？</span><span class="pm"><svg class="ic" viewBox="0 0 24 24" style="width:14px;height:14px" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">小学生からご利用いただけます。セルフ脱毛は保護者の方の同意書をお願いしています。付き添いなしでもご利用いただけます。</p></details>
       <details><summary><span class="q">Q</span><span class="t">脱毛の前に、毛の処理は必要ですか？</span><span class="pm"><svg class="ic" viewBox="0 0 24 24" style="width:14px;height:14px" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">はい、事前に毛の処理をしてからお越しください。</p></details>
-    </div>
+    </div></div>
 
     <!-- 10 other -->
     <a class="other card fu" href="#"><span class="ci"><svg class="ic" viewBox="0 0 24 24" style="width:24px;height:24px" aria-hidden="true"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 9.5V5a1.5 1.5 0 0 1 3 0v4.5M13 9.5V6a1.5 1.5 0 0 1 3 0v6M16 10a1.5 1.5 0 0 1 3 0v3.5A7.5 7.5 0 0 1 11.5 21 5.5 5.5 0 0 1 6.6 18L4.3 13.6a1.5 1.5 0 0 1 2.6-1.5L8 14"/></svg></span><span class="tx"><small>スタッフにおまかせしたい日は</small><b>エステ・リラクゼーションを見る</b></span><svg class="ic" viewBox="0 0 24 24" style="color:var(--m)" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
