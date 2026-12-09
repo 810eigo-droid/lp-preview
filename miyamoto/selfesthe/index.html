@@ -456,6 +456,17 @@ br.pc{display:none}
   .selfx h3{font-size:20px}
   .selfx .card p{font-size:14.5px}
 }
+/* 締めの写真（カウンセリング・小さめ） */
+.last-img.cs{position:relative;display:block;right:auto;top:auto;width:72%;height:auto;aspect-ratio:792/941;margin:24px 4% 0 auto;opacity:1;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 22%,#000 84%,transparent),linear-gradient(to bottom,transparent 0,#000 14%,#000 80%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 22%,#000 84%,transparent),linear-gradient(to bottom,transparent 0,#000 14%,#000 80%,transparent);mask-composite:intersect}
+.last-img.cs+.in{padding-top:0;margin-top:-40px}
+@media(min-width:960px){
+  .last-img.cs{position:absolute;right:4%;top:auto;bottom:4%;width:34%;height:80%;aspect-ratio:auto;margin:0;object-position:50% 30%;
+    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 22%,#000 86%,transparent),linear-gradient(to bottom,transparent 0,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(to right,transparent 0,#000 22%,#000 86%,transparent),linear-gradient(to bottom,transparent 0,#000 16%,#000 84%,transparent);mask-composite:intersect}
+  .last-img.cs+.in{padding-top:96px;margin-top:0}
+}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -672,7 +683,7 @@ br.pc{display:none}
 <!-- 11 closing -->
 <section class="last" id="reserve">
   <div class="caus" aria-hidden="true"></div>
-  <img class="last-img" src="images/model.jpg" alt="" width="771" height="922" loading="lazy">
+  <img class="last-img cs" src="images/counsel.jpg" alt="スタッフがカウンセリングシートを見ながらお話ししているところ" width="792" height="941" loading="lazy">
   <div class="bokeh" aria-hidden="true"></div>
   <div class="in">
     <div class="last-t fu">
