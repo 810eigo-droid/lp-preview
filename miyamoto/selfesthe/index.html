@@ -440,6 +440,22 @@ br.pc{display:none}
   .last-t .btn-line{max-width:600px;min-height:80px}
   .last-t .btn-line .t b{font-size:26px}
 }
+/* About self（こんな方にと同じ作り） */
+.selfx .for-img{object-position:62% 30%}
+.selfx .for-hd .lead{font-size:13.5px;color:var(--sub);margin-top:12px;line-height:1.9}
+.selfx .for-list{grid-template-columns:1fr;gap:12px}
+.selfx .card{padding:18px 20px 20px}
+.selfx .il{height:110px}
+.selfx h3{font-size:17px;white-space:normal}
+.selfx .card p{font-size:13.5px}
+@media(min-width:960px){
+  .selfx .for-img{height:440px;width:60%;object-position:50% 30%}
+  .selfx .for-hd{min-height:280px}
+  .selfx .for-list{grid-template-columns:repeat(3,1fr);gap:22px}
+  .selfx .il{height:150px}
+  .selfx h3{font-size:20px}
+  .selfx .card p{font-size:14.5px}
+}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -505,13 +521,14 @@ br.pc{display:none}
 </section>
 
 <!-- 2 self -->
-<section class="sec aq" id="self">
+<section class="sec aq foryou selfx" id="self">
+  <img class="for-img" src="images/self-model.jpg" alt="業務用の美容機器をご自身で使う女性" width="890" height="385" loading="lazy">
   <div class="in">
-    <div class="hdg fu"><p class="en">About self</p><h2>「セルフ」だから、<br>本格的なケアをお手頃に</h2><p class="lead">エステや脱毛で使っている業務用の美容機器を、<br>ご自身で使っていただくスタイルです。</p></div>
-    <div class="self-list">
-      <div class="card fu"><div class="no"><b>01</b><i>Machine</i></div><h3>業務用の美容機器</h3><p>サロンと同じ業務用の機械を、ご自身の手で。施術の時間をご自身で使うので、お手頃な料金でご利用いただけます。</p></div>
-      <div class="card fu"><div class="no"><b>02</b><i>Private room</i></div><h3>個室でご自身のペースで</h3><p>お部屋は個室です。気になるところに、気になるだけ。周りを気にせずゆっくり過ごせます。</p></div>
-      <div class="card fu"><div class="no"><b>03</b><i>Support</i></div><h3>はじめにスタッフがご説明</h3><p>初回は機械の操作をスタッフがご説明します。セルフ脱毛は約6分の説明動画もご用意しています。</p></div>
+    <div class="for-hd fu"><p class="en">About self</p><h2>「セルフ」だから<span class="pn">、</span><br><span class="hl">本格的なケアをお手頃に</span></h2><p class="lead">エステや脱毛で使っている業務用の美容機器を、<br class="sp">ご自身で使っていただくスタイルです。</p></div>
+    <div class="for-list">
+      <div class="card fu"><div class="no"><b>01</b><i>Machine</i></div><img class="il" src="images/self1.png" alt="" width="320" height="200" loading="lazy"><h3>業務用の美容機器</h3><p>サロンと同じ業務用の機械を、ご自身の手で。施術の時間をご自身で使うので、お手頃な料金でご利用いただけます。</p></div>
+      <div class="card fu"><div class="no"><b>02</b><i>Private room</i></div><img class="il" src="images/self2.png" alt="" width="390" height="196" loading="lazy"><h3>個室でご自身のペースで</h3><p>お部屋は個室です。気になるところに、気になるだけ。周りを気にせずゆっくり過ごせます。</p></div>
+      <div class="card fu"><div class="no"><b>03</b><i>Support</i></div><img class="il" src="images/self3.png" alt="" width="410" height="184" loading="lazy"><h3>はじめにスタッフがご説明</h3><p>初回は機械の操作をスタッフがご説明します。セルフ脱毛は約6分の説明動画もご用意しています。</p></div>
     </div>
   </div>
 </section>
