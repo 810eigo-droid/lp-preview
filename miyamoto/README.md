@@ -17,3 +17,11 @@
   - 2026-12-08：FVを大村さんの ChatGPT 画像に近づけた（明朝の大見出し・手書き風の一文・写真の弧＋白い枠と細い線の2重フレーム・セージとピーチの飾り）。images/illust-fv1〜3.png はその画像から切り抜いたイラスト。FVの地域名は表示しない（検索用の見えない文字だけ）
   - イラスト2つ（横向きの施術・足首のお灸）は準備中。「要確認」「原稿待ち」の札は宮本様の回答待ち
   - 目印：TAF-2026-12-08-E0373D
+- セルフエステ・脱毛ページ V2（2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/selfesthe/
+  - 大村さんの指示で、産後・マタニティとは別のテーマで全面的に作り直し（7枚のLPはテーマごとにデザインを変える）。FVは大村さんの ChatGPT 画像（SP・PC）に合わせた：水色の光の背景・明朝（Shippori Mincho B1）の大見出し・モデル写真を枠に入れず背景になじませる
+  - 色：主役ティール #1E7F86／濃い #155E65／面 #E4F3F4／アクセントのピーチ #FBE3DA。LINEボタンはティール→濃い緑 #1F6B40 のグラデーション
+  - images/model.jpg：大村さんの ChatGPT 画像（PC版FV）から女性の部分だけを切り抜いたもの（771×922px）。「イメージです」の注記は入れない（大村さん）。本番は文字なしの元画像を大きいサイズでもらう
+  - 文章は V1（宮本様に確認ずみの内容）を引き継ぎ。「要確認」「原稿待ち」の札もそのまま
+  - 元のファイル：taf-client `clients/miyamoto-esthe/selfesthe-v2/`。デザインの元（Claude のデザインキャンバス・FVまで）：https://claude.ai/artifact/Su9UnNEz8r5YwuufN48zaH
+  - 目印：TAF-2026-12-09-AC8796
+- セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
