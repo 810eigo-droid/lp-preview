@@ -511,6 +511,18 @@ br.pc{display:none}
   .fv{background:linear-gradient(90deg,#E6F5F7 0%,#EEF8F9 35%,#D3EEF1 100%)}
   .badges{left:calc(50% - 96px)}
 }
+/* こんな方に・セルフとはの左側は店内写真をうすく（PCのみ） */
+.room{display:none}
+@media(min-width:960px){
+  .room{display:block;position:absolute;top:0;bottom:0;left:0;width:52%;background-size:cover;background-position:50% 50%;opacity:.5;pointer-events:none;z-index:0;
+    -webkit-mask-image:linear-gradient(to right,#000 0,#000 30%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 85%,transparent);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(to right,#000 0,#000 30%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 85%,transparent);mask-composite:intersect}
+  .room.b{background-image:url(images/room-b.jpg)}
+  .room.a{background-image:url(images/room-a.jpg)}
+  .room~.in{position:relative;z-index:1}
+  #for{background:linear-gradient(90deg,#F3F8F8 0%,#F8FBFB 50%,#fff 70%)}
+  #self{background:linear-gradient(90deg,#EEF6F6 0%,#EEF8F9 60%)}
+}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -564,7 +576,7 @@ br.pc{display:none}
 
 <!-- 1 for you -->
 <section class="sec white foryou" id="for">
-  <div class="caus w" aria-hidden="true"></div>
+  <div class="room b" aria-hidden="true"></div>
   <img class="for-img" src="images/for-model.jpg" alt="お子様と目線を合わせて笑い合う女性" width="1066" height="850" loading="lazy">
   <div class="in">
     <div class="for-hd fu"><p class="en">For you</p><h2>こんな方に<span class="hl">選ばれています</span></h2></div>
@@ -579,7 +591,7 @@ br.pc{display:none}
 
 <!-- 2 self -->
 <section class="sec aq foryou selfx" id="self">
-  <div class="caus w" aria-hidden="true"></div>
+  <div class="room a" aria-hidden="true"></div>
   <img class="for-img" src="images/self-model.jpg" alt="業務用の美容機器をご自身で使う女性" width="890" height="385" loading="lazy">
   <div class="in">
     <div class="for-hd fu"><p class="en">About self</p><h2>「セルフ」だから<span class="pn">、</span><br><span class="hl">本格的なケアをお手頃に</span></h2><p class="lead">エステや脱毛で使っている業務用の美容機器を、<br class="sp">ご自身で使っていただくスタイルです。</p></div>
