@@ -24,5 +24,6 @@
   - 文章は V1（宮本様に確認ずみの内容）を引き継ぎ。「要確認」「原稿待ち」の札もそのまま
   - 元のファイル：taf-client `clients/miyamoto-esthe/selfesthe-v2/`。デザインの元（Claude のデザインキャンバス・FVまで）：https://claude.ai/artifact/Su9UnNEz8r5YwuufN48zaH
   - 2026-12-09 修正：PCのFVは文字を減らし、予約まわり（お試し・LINE・ネット予約・電話）をFVのすぐ下の帯へ。3つの安心は水滴のような丸いバッジにして写真の横に（スマホはFVの中に横並び）
+  - 2026-12-09 修正：FVの背景に動きを追加（CSSだけ・動画やGIFなし）：ゆっくり流れる2層の波、横切る光の筋、水面のきらめき、のぼる泡、写真がそよ風のようにわずかに揺れる。「動きを減らす」設定の端末では止まる
   - 目印：TAF-2026-12-09-AC8796
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
