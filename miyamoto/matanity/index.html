@@ -473,6 +473,19 @@ body.lock{overflow:hidden}
 }
 @media (min-width:960px) and (max-width:1199px){.hd nav{display:none}.hd .burger{display:flex;position:static;margin-left:8px;box-shadow:none}}
 @media (min-width:1500px){.fv-bgl .dots,.fv-bgl img{display:block}}
+/* Googleの評価・口コミ（共通部品） */
+.ggl{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:26px;text-align:left}
+.grate{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 20px;background:#fff;border:1px solid #EAF0EB;border-radius:999px;box-shadow:0 10px 24px -18px rgba(0,0,0,.35)}
+.grate .gl{font-family:var(--min);font-weight:800;font-size:15px;color:#33362F}
+.grate b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:38px;line-height:1;font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1;color:#A8503F}
+.grate .gs{display:flex;gap:2px}.grate .gs svg{width:17px;height:17px;fill:#E2A93B}
+.grate small{width:100%;font-size:11px;opacity:.75;margin-top:-4px}
+.gbtn{display:flex;align-items:center;gap:14px;width:100%;max-width:460px;padding:12px 20px 12px 14px;background:#fff;border:1.5px solid #A8503F;border-radius:999px;color:#33362F;text-decoration:none;box-shadow:0 12px 26px -20px rgba(0,0,0,.4)}
+.gbtn .g{flex:none;width:40px;height:40px;border-radius:50%;background:#EAF0EB;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22px;color:#A8503F}
+.gbtn .t{flex:1;display:flex;flex-direction:column;line-height:1.35}
+.gbtn small{font-size:12px;opacity:.75}
+.gbtn b{font-family:var(--min);font-weight:800;font-size:17px;letter-spacing:.04em}
+@media(min-width:960px){.grate{padding:10px 26px}.grate b{font-size:48px}.grate .gl{font-size:17px}.gbtn b{font-size:19px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <style>/* 確認用だけ：下の帯の上に固定ボタンを出す */.dock{bottom:21px}.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}@media (min-width:960px){.taf-mihon-band{font-size:12px!important;padding:7px 12px!important}}.totop{bottom:105px}@media (min-width:960px){.totop{bottom:50px}}</style></head>
@@ -550,6 +563,10 @@ body.lock{overflow:hidden}
   <img class="ill-reason" src="images/illust-branch.png" alt="" width="344" height="166">
   <p class="lbl en">Reason</p>
   <h2 class="h2 maru">安心してお越しいただける<br>4つの理由</h2>
+<div class="ggl" style="margin:6px 0 30px">
+  <div class="grate"><span class="gl">Googleの評価</span><b>4.9</b><span class="gs" aria-label="5点中4.9"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></span><small>2026年12月時点</small></div>
+  <a class="gbtn" href="https://www.google.com/maps?cid=3939355261241172379" target="_blank" rel="noopener"><span class="g" aria-hidden="true">G</span><span class="t"><small>実際のお客様の声はこちら</small><b>Googleの口コミを見る</b></span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+</div>
   <div class="rlist">
     <article class="r"><img class="img arch" src="images/reason01-sitting.jpg" alt="座った姿勢で肩まわりをやさしくほぐしてもらう妊婦さん" loading="lazy" width="1200" height="800" style="object-position:50% 22%"><div class="bd"><p class="nohead"><span class="num">01</span><span class="en">Reason</span></p><h3 class="maru">お腹を圧迫しない、<br>横向き・座った姿勢で</h3><p>お腹に負担がかからないよう、<span class="mk">横向きや座った姿勢で施術します</span>。バキバキと鳴らすような強い刺激は与えません。</p></div></article>
     <article class="r"><img class="img arch" src="images/reason02-room.jpg" alt="仕切られた半個室の施術ベッド" loading="lazy" width="1200" height="800" style="object-position:42% 78%"><div class="bd"><p class="nohead"><span class="num">02</span><span class="en">Reason</span></p><h3 class="maru">半個室で、まわりを気にせず</h3><p>施術スペースは<span class="mk g">半個室</span>です。感染症の流行期も、安心してお越しいただけます。</p></div></article>
