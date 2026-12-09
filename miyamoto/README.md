@@ -35,3 +35,4 @@
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
 - ネット予約（お試し版）：https://810eigo-droid.github.io/lp-preview/miyamoto/yoyaku/
   - 2026-12-09：設定画面（#admin）への入口を、ページいちばん下の小さな文字だけでなく、上の帯の右に「お店の設定」ボタンとしても出した（お試し版のときだけ。本番のサーバーつなぎ込み時は出ない）。設定画面ではボタンが「予約画面へ」に変わる
+- 設定画面の使い方（宮本様向け・印刷用・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/manual/ （WordPress のプラグイン「みやもと 産後骨盤矯正LP」1.1.0 の「設定 > 産後LP」「設定 > 産後LPの中身」の説明。プラグインの欄を変えたらここも直す）

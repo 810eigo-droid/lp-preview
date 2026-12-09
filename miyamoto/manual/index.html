@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>産後骨盤矯正ページ　設定画面の使い方｜みやもと鍼灸整骨院様</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3B302C;--sub:#6E625C;--rose:#A8503F;--rose-d:#8A3E30;--blush:#FBEFEA;--line:#EBD9D2;--sage:#EAF0EB;--sage-ink:#3F5E4B;--warn:#FFF6E5;--warn-line:#E8C57A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F4EFEC;color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;font-size:15px;line-height:1.85}
+h1,h2,h3{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;line-height:1.45;margin:0}
+p{margin:0 0 10px}
+a{color:var(--rose-d)}
+.sheet{max-width:820px;margin:24px auto;background:#fff;padding:48px 56px;border-radius:6px;box-shadow:0 10px 30px -20px rgba(0,0,0,.35)}
+.tools{max-width:820px;margin:24px auto 0;display:flex;justify-content:flex-end;gap:10px}
+.tools button{font:inherit;font-weight:700;padding:10px 20px;border-radius:999px;border:0;background:var(--rose);color:#fff;cursor:pointer}
+/* 表紙 */
+.cover{text-align:center;padding:40px 0 8px}
+.cover .for{font-size:14px;color:var(--sub);letter-spacing:.1em}
+.cover h1{font-size:30px;margin:14px 0 8px;color:var(--rose-d)}
+.cover .lead{font-size:16px;margin:0 auto 22px;max-width:520px}
+.cover .meta{font-size:13px;color:var(--sub)}
+.toc{margin:28px auto 0;max-width:560px;border:1px solid var(--line);border-radius:14px;padding:18px 24px;text-align:left;background:var(--blush)}
+.toc ol{margin:6px 0 0;padding-left:1.4em}
+.toc li{margin:2px 0}
+.toc a{color:var(--ink);text-decoration:none}
+/* 章 */
+.ch{margin-top:44px}
+.ch-h{display:flex;align-items:center;gap:14px;border-bottom:2px solid var(--rose);padding-bottom:10px;margin-bottom:18px}
+.ch-h .n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rose);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:20px}
+.ch-h h2{font-size:22px}
+h3{font-size:17px;margin:24px 0 10px;padding-left:12px;border-left:5px solid var(--rose)}
+.where{display:inline-block;background:var(--sage);color:var(--sage-ink);font-weight:700;border-radius:8px;padding:2px 10px;font-size:14px}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 14px}
+ol.steps>li{counter-increment:s;position:relative;padding:8px 0 8px 44px;border-bottom:1px dashed var(--line)}
+ol.steps>li:last-child{border-bottom:0}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:50%;border:2px solid var(--rose);color:var(--rose-d);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1}
+.btnlike{display:inline-block;border:1px solid #2271b1;color:#2271b1;background:#f6f7f7;border-radius:4px;padding:0 8px;font-size:13px;line-height:1.7;white-space:nowrap}
+.btnlike.blue{background:#2271b1;color:#fff}
+table.f{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14px}
+table.f th,table.f td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+table.f th{background:var(--blush);width:34%;font-weight:700}
+table.f td small{color:var(--sub)}
+.note{background:var(--warn);border:1px solid var(--warn-line);border-radius:12px;padding:12px 16px;margin:12px 0 16px;font-size:14px}
+.note b{color:#8A5A00}
+.tip{background:var(--sage);border-radius:12px;padding:12px 16px;margin:12px 0 16px;font-size:14px}
+.tip b{color:var(--sage-ink)}
+.ng{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 16px;font-size:14px}
+.ng div{border-radius:12px;padding:10px 14px}
+.ng .x{background:#FCEDEA;border:1px solid #F0C9BF}
+.ng .o{background:var(--sage);border:1px solid #CFE0D3}
+.ng b{display:block;margin-bottom:4px}
+/* 画面のイメージ */
+.mock{border:1px solid #c3c4c7;border-radius:8px;overflow:hidden;margin:10px 0 16px;font-size:13px;background:#f0f0f1}
+.mock .bar{background:#1d2327;color:#fff;padding:6px 12px;font-size:12px}
+.mock .body{display:grid;grid-template-columns:150px 1fr}
+.mock .side{background:#2c3338;color:#c3c4c7;padding:8px 0}
+.mock .side div{padding:4px 12px}
+.mock .side .on{background:#2271b1;color:#fff}
+.mock .side .sub{padding-left:22px;font-size:12px}
+.mock .side .sub.on{background:transparent;color:#fff;font-weight:700}
+.mock .main{padding:12px 16px;background:#f0f0f1}
+.mock .main .t{font-size:16px;margin-bottom:8px}
+.mock .row{display:grid;grid-template-columns:130px 1fr;gap:8px;align-items:center;margin:6px 0}
+.mock .in{background:#fff;border:1px solid #8c8f94;border-radius:4px;height:24px;padding:0 6px;line-height:22px;color:#50575e;overflow:hidden;white-space:nowrap}
+.mock .mark{outline:3px solid #E2683C;outline-offset:2px;border-radius:4px}
+.mock .cap{font-size:11px;color:var(--sub);padding:6px 12px;background:#fff;border-top:1px solid #dcdcde}
+.urls{font-size:14px}
+.urls dt{font-weight:700;margin-top:8px}
+.urls dd{margin:0 0 4px;word-break:break-all}
+.sign{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);text-align:right}
+@media(max-width:720px){
+  .sheet{margin:0;padding:28px 18px;border-radius:0}
+  .tools{margin:12px 12px 0}
+  .cover h1{font-size:24px}
+  .ng{grid-template-columns:1fr}
+  .mock .body{grid-template-columns:1fr}.mock .side{display:none}
+  .mock .row{grid-template-columns:1fr}
+  table.f th{width:40%}
+}
+/* 印刷 */
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.7}
+  .tools{display:none}
+  .sheet{max-width:none;margin:0;padding:0;box-shadow:none;border-radius:0}
+  .ch{margin-top:0;break-before:page}
+  .ch-h{margin-bottom:12px}
+  h3{break-after:avoid}
+  ol.steps>li,table.f tr,.note,.tip,.mock,.ng{break-inside:avoid}
+  a{color:var(--ink);text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="tools"><button type="button" onclick="window.print()">印刷する／PDFで保存</button></div>
+<div class="sheet">
+
+<header class="cover">
+  <p class="for">みやもと鍼灸整骨院　宮本様</p>
+  <h1>産後骨盤矯正ページ<br>設定画面の使い方</h1>
+  <p class="lead">キャンペーン・料金・ママさんの声・よくある質問・写真を、WordPressの管理画面から宮本様ご自身で変更していただけます。</p>
+  <p class="meta">2026年12月　TAF Design</p>
+  <nav class="toc" aria-label="目次">
+    <b>目次</b>
+    <ol>
+      <li><a href="#c1">はじめに（変えられるもの・管理画面の開き方）</a></li>
+      <li><a href="#c2">キャンペーンを変える</a></li>
+      <li><a href="#c3">料金・新規の人数・Googleの評価を変える</a></li>
+      <li><a href="#c4">ママさんの声を足す・直す</a></li>
+      <li><a href="#c5">よくある質問を足す・直す</a></li>
+      <li><a href="#c6">写真を差しかえる</a></li>
+      <li><a href="#c7">書くときに気をつけること</a></li>
+      <li><a href="#c8">困ったときは</a></li>
+    </ol>
+  </nav>
+</header>
+
+<!-- 1 -->
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="n">1</span><h2>はじめに</h2></div>
+
+  <h3>変えられるもの</h3>
+  <table class="f">
+    <tr><th>設定 → 産後LP</th><td>キャンペーン（名前・POP画像・金額・期間・先着・予告）<br>料金（初回お試し・2回目以降・6回券・合計の目安）<br>新規の方は毎月◯名様まで<br>Googleの評価<br>ネット予約・公式LINE・エステのリンク先</td></tr>
+    <tr><th>設定 → 産後LPの中身</th><td>ママさんの声<br>よくある質問<br>ページの主な写真（14か所）</td></tr>
+    <tr><th>ページの編集画面の下<br>（All in One SEO の欄）</th><td>検索結果に出るタイトルと説明文</td></tr>
+  </table>
+  <p>見出しや本文の文章、イラスト、ページの形は、管理画面では変わりません。変えたいときは、TAF Design までご連絡ください。</p>
+
+  <h3>管理画面の開き方</h3>
+  <ol class="steps">
+    <li>いつものように WordPress にログインします。</li>
+    <li>左のメニューの <b>「設定」</b> にマウスを重ねる（スマホでは押す）と、下に小さなメニューが出ます。</li>
+    <li><b>「産後LP」</b> または <b>「産後LPの中身」</b> を押します。</li>
+  </ol>
+  <div class="mock" aria-hidden="true">
+    <div class="bar">みやもと鍼灸整骨院　（管理画面）</div>
+    <div class="body">
+      <div class="side">
+        <div>ダッシュボード</div><div>固定ページ</div><div>プラグイン</div><div class="on">設定</div>
+        <div class="sub">一般</div><div class="sub">表示設定</div><div class="sub on mark">産後LP</div><div class="sub on mark">産後LPの中身</div>
+      </div>
+      <div class="main"><div class="t">産後骨盤矯正LPの設定</div><div class="row"><span>ネット予約のURL</span><span class="in"></span></div><div class="row"><span>キャンペーンを出す</span><span>☑</span></div></div>
+    </div>
+    <div class="cap">画面のイメージ。左のメニューの「設定」の中にあります。</div>
+  </div>
+
+  <h3>変えたあとは、かならず「変更を保存」</h3>
+  <p>どの画面も、いちばん下の <span class="btnlike blue">変更を保存</span> を押すまでページには反映されません。</p>
+  <div class="tip"><b>ページで確かめるとき</b><br>パソコンは <b>Ctrl＋F5</b>（Mac は <b>command＋shift＋R</b>）で読みこみ直してください。スマホは、一度ページを閉じて開き直してください。前の表示が残っていることがあります。</div>
+  <dl class="urls">
+    <dt>産後骨盤矯正のページ</dt><dd>https://kyotomiyamoto.com/treatment/sango/</dd>
+  </dl>
+</section>
+
+<!-- 2 -->
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="n">2</span><h2>キャンペーンを変える</h2></div>
+  <p><span class="where">設定 → 産後LP →「キャンペーン」</span></p>
+  <p>キャンペーンは、ページの上のほう（写真のすぐ下）と、料金のところの2か所に出ます。</p>
+
+  <h3>入れる項目</h3>
+  <table class="f">
+    <tr><th>キャンペーンを出す</th><td>チェックを外すと、キャンペーンが2か所とも消えます。<br><small>キャンペーンをしていない期間は、ここを外して保存します。</small></td></tr>
+    <tr><th>キャンペーンの種類</th><td><b>期間＋先着</b>（例：12/19〜1/11・先着10名様）<br><b>期間だけ</b>（例：12/19〜1/11）<br><b>先着だけ</b>（例：先着10名様）</td></tr>
+    <tr><th>キャンペーンの名前</th><td>例：年末年始キャンペーン、ブラックフライデー<br><small>空欄にすると名前は出ません。</small></td></tr>
+    <tr><th>POPの画像</th><td><span class="btnlike">画像を選ぶ</span> から選びます（下の「POP画像の作り方」）。<span class="btnlike">外す</span> で出さなくなります。</td></tr>
+    <tr><th>内容・金額・対象</th><td>例：初回お試し ／ 3,900 ／ 新しいご予約の方<br><small>金額は数字だけ（「円」は自動で付きます）。</small></td></tr>
+    <tr><th>開始日・終了日</th><td>カレンダーから選びます。終了日の夜23:59を過ぎると、自動で消えます。</td></tr>
+    <tr><th>終了日の書き方</th><td>例：1月11日（月・祝）<br><small>祝日など、書き方を変えたいときだけ。空なら自動で書きます。</small></td></tr>
+    <tr><th>先着の残り人数</th><td>ご予約が入るたびに、数を減らして保存します。<br><b>0</b> にすると「受付は終了しました」に変わります。</td></tr>
+    <tr><th>予告を出しはじめる日</th><td>開始日の前から「12月19日から」のように前もってお知らせします。<br><small>空欄なら、開始日の14日前から自動で出ます。</small></td></tr>
+    <tr><th>開始日の前でも表示する（確認用）</th><td>見え方を確かめるときだけ使います。<b>ふだんはチェックを外してください。</b></td></tr>
+  </table>
+
+  <h3>新しいキャンペーンを始めるとき（例：ブラックフライデー）</h3>
+  <ol class="steps">
+    <li>「キャンペーンを出す」にチェックを入れます。</li>
+    <li>種類・名前・内容・金額・対象・開始日・終了日・先着の人数を入れます。</li>
+    <li>POPの画像を、新しいキャンペーンのものに選び直します。</li>
+    <li>「終了日の書き方」に前のキャンペーンの日付が残っていたら、直すか消します。</li>
+    <li><span class="btnlike blue">変更を保存</span> を押して、ページで確かめます。</li>
+  </ol>
+  <div class="note"><b>ご注意</b>　「先着の残り人数」は自動では減りません。ご予約が入ったら、ここの数を手で減らしてください。</div>
+
+  <h3>POP画像の作り方</h3>
+  <table class="f">
+    <tr><th>大きさ</th><td>横長　<b>横1200×縦800ピクセル</b>（3：2）がきれいに入ります。</td></tr>
+    <tr><th>形式・重さ</th><td>JPG か PNG。<b>300KBくらいまで</b>（重いとスマホで出るのが遅くなります）。</td></tr>
+    <tr><th>文字</th><td>スマホでは横およそ330ピクセルに縮みます。文字は大きく、少なめに。端ぎりぎりに文字を置かないでください。</td></tr>
+    <tr><th>入れなくてよいもの</th><td>期間・金額・先着の人数は、ページの文字で横に出ます。POPは、名前と雰囲気が伝わる絵で十分です。<br><small>金額を入れる場合は、設定画面の金額と必ず同じにしてください。</small></td></tr>
+  </table>
+  <p>POPは、先に左のメニューの <b>「メディア」→「新規追加」</b> でアップロードしておくと、「画像を選ぶ」から選べます（「画像を選ぶ」の画面からアップロードすることもできます）。</p>
+</section>
+
+<!-- 3 -->
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="n">3</span><h2>料金・新規の人数・Googleの評価を変える</h2></div>
+  <p><span class="where">設定 → 産後LP →「料金・Googleの評価・新規の人数」</span></p>
+  <table class="f">
+    <tr><th>初回お試し（円）</th><td>例：3,900</td></tr>
+    <tr><th>2回目以降 1回（円）</th><td>例：9,750</td></tr>
+    <tr><th>6回券（円）</th><td>例：56,160<br><small>「1回あたり ◯円」は自動で計算します。</small></td></tr>
+    <tr><th>終了までの合計の目安（円）</th><td>例：60,000<br><small>ページの上の「合計約6万円」も自動で変わります（65,000 なら「約6.5万円」）。</small></td></tr>
+    <tr><th>新規の方は毎月◯名様まで</th><td>例：10</td></tr>
+    <tr><th>Googleの評価</th><td>例：4.9<br><small>Googleマップで今の数字を確かめてから入れてください。</small></td></tr>
+    <tr><th>評価を確かめた時期</th><td>例：2026年12月時点<br><small>評価の数字を変えたら、ここも変えてください。</small></td></tr>
+  </table>
+  <div class="tip"><b>空欄のとき</b>は、いまページに出ている数字のままです。「4000」のようにカンマなしで入れても、ページでは「4,000」と表示されます。</div>
+  <div class="note"><b>料金を変えたら、もう1か所</b><br>検索結果に出る説明文にも「約60,000円」が入っています。料金を変えたときは、<b>固定ページ → 産後骨盤矯正 の編集画面</b>の下にある「All in One SEO」の <b>メタディスクリプション</b> も直してください。</div>
+
+  <h3>リンク先（ふだんはさわりません）</h3>
+  <p>ネット予約・公式LINE・エステのページのURLが変わったときだけ入れます。空欄なら、いまのURLのままです。</p>
+</section>
+
+<!-- 4 -->
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="n">4</span><h2>ママさんの声を足す・直す</h2></div>
+  <p><span class="where">設定 → 産後LPの中身 →「ママさんの声」</span></p>
+  <p>ページには最初の4件が出て、残りは「ほかのママさんの声も見る（◯件）」のボタンで開きます。件数は自動で変わります。</p>
+
+  <h3>1件足す</h3>
+  <ol class="steps">
+    <li>アンケートの写真を、スマホやデジカメで撮っておきます（文字が読めるように、明るい場所で）。</li>
+    <li><span class="btnlike">＋ 声を1件足す</span> を押すと、いちばん下に新しい枠が出ます。</li>
+    <li><b>お声</b>：カードに出る文を入れます。アンケートの中から、伝えたい一文を選んでください。</li>
+    <li><b>お名前（年齢）・お住まい・出産後・回数</b>：例「K・S様（31歳）」「長岡京市」「出産後1か月」「7回」。わからない欄は空欄で大丈夫です。</li>
+    <li><b>骨盤周り</b>：施術前と後の数字（cm）。どちらかが空欄なら、この部分は出ません。</li>
+    <li><span class="btnlike">画像を選ぶ</span> でアンケートの写真を選びます。写真がなくても出せます。</li>
+    <li><span class="btnlike blue">変更を保存</span> を押します。</li>
+  </ol>
+
+  <h3>順番を変える・消す</h3>
+  <ul>
+    <li><span class="btnlike">↑ 上へ</span> で1つ上に動きます。ページに最初から出したい声は、上の4件に入れてください。</li>
+    <li><span class="btnlike">この1件を消す</span> で消えます。「変更を保存」を押すまでは、ページを読みこみ直せば元に戻ります。</li>
+  </ul>
+  <div class="tip"><b>最初の内容に戻したいとき</b>　「ママさんの声」の下の「最初の内容に戻す」にチェックを入れて保存すると、はじめの9件に戻ります。</div>
+  <div class="note"><b>お名前・写真の掲載について</b>　お声やアンケートの写真を載せるときは、ご本人の了解をいただいてください。お名前はイニシャルにするのがおすすめです。</div>
+</section>
+
+<!-- 5 -->
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="n">5</span><h2>よくある質問を足す・直す</h2></div>
+  <p><span class="where">設定 → 産後LPの中身 →「よくある質問」</span></p>
+  <ol class="steps">
+    <li>直すときは、質問や答えの文をそのまま書きかえます。</li>
+    <li>足すときは <span class="btnlike">＋ 質問を1つ足す</span> を押して、質問と答えを入れます。</li>
+    <li><span class="btnlike">↑ 上へ</span> で順番を変えられます。<b>いちばん上の質問は、はじめから開いた状態</b>で出ます。</li>
+    <li><span class="btnlike blue">変更を保存</span> を押します。</li>
+  </ol>
+  <div class="tip"><b>検索にも使われます</b>　ここの質問と答えは、Googleなどの検索エンジン向けのデータにも自動で入ります。お客様が実際によく聞かれることを、短く答えるのがおすすめです。</div>
+  <p>質問か答えのどちらかが空欄の行は、保存すると消えます。</p>
+</section>
+
+<!-- 6 -->
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="n">6</span><h2>写真を差しかえる</h2></div>
+  <p><span class="where">設定 → 産後LPの中身 →「写真」</span></p>
+  <p>ページの主な写真14か所を差しかえられます。いまの写真が小さく出ているので、どこの写真かを見て選んでください。</p>
+  <ol class="steps">
+    <li>差しかえたい写真の <span class="btnlike">画像を選ぶ</span> を押します。</li>
+    <li>メディアの中から写真を選ぶか、「ファイルをアップロード」から新しい写真を入れます。</li>
+    <li><span class="btnlike blue">この画像を使う</span> を押すと、小さい写真が変わります。</li>
+    <li><span class="btnlike blue">変更を保存</span> を押して、ページで見え方を確かめます。</li>
+  </ol>
+  <table class="f">
+    <tr><th>写真の大きさ</th><td>横1200ピクセルくらいの写真がおすすめです（スマホで撮った写真で大丈夫です）。<br><small>大きすぎる写真（5MB以上など）は、ページが重くなります。</small></td></tr>
+    <tr><th>写真の形</th><td>ページの枠に合わせて自動で切り取られます。<b>顔など大事なものは、写真の真ん中</b>に来るように撮ってください。</td></tr>
+    <tr><th>元に戻す</th><td>「最初の写真に戻す」を押して保存すると、元の写真に戻ります。</td></tr>
+  </table>
+  <div class="note"><b>写っている方の了解を</b>　患者様やお子様が写っている写真は、ご本人（保護者の方）の了解をいただいてから使ってください。</div>
+</section>
+
+<!-- 7 -->
+<section class="ch" id="c7">
+  <div class="ch-h"><span class="n">7</span><h2>書くときに気をつけること</h2></div>
+  <p>整骨院・鍼灸院のホームページは、広告の決まり（医療広告ガイドライン・景品表示法など）の対象になります。ママさんの声やよくある質問、キャンペーンの文を書くときは、次のことに気をつけてください。</p>
+  <div class="ng">
+    <div class="x"><b>避けたい書き方</b>「必ず治ります」「絶対に締まる」<br>「最安」「No.1」「日本一」<br>「〇〇が完治」<br>根拠のない数字</div>
+    <div class="o"><b>おすすめの書き方</b>「楽になったと感じる方が多いです」<br>「〇〇にお悩みの方にもおすすめです」<br>「当院で計測した平均です」<br>「個人の感想です」</div>
+  </div>
+  <ul>
+    <li>ママさんの声の下には「個人の感想であり、変化には個人差があります」という注意書きが、自動で入っています。</li>
+    <li>「〇〇円オフ」と書くときは、元の金額（例：9,750円）がわかるようにしてください。</li>
+    <li>数字（3.71cm・80.7％など）を新しく載せるときは、いつ・何人を調べた数字かを手元に残しておいてください。</li>
+  </ul>
+</section>
+
+<!-- 8 -->
+<section class="ch" id="c8">
+  <div class="ch-h"><span class="n">8</span><h2>困ったときは</h2></div>
+  <table class="f">
+    <tr><th>変えたのにページが変わらない</th><td>「変更を保存」を押したか確かめてください。押していたら、ページを Ctrl＋F5 で読みこみ直してください。</td></tr>
+    <tr><th>キャンペーンが出ない</th><td>「キャンペーンを出す」にチェックがあるか、今日が予告の日〜終了日の間か、先着の人数が0になっていないかを確かめてください。</td></tr>
+    <tr><th>POPが出ない</th><td>「POPの画像」に画像が入っているか確かめてください。</td></tr>
+    <tr><th>声や質問を消しすぎてしまった</th><td>「最初の内容に戻す」にチェックを入れて保存すると、はじめの内容に戻ります。</td></tr>
+    <tr><th>写真がうまく合わない</th><td>「最初の写真に戻す」で戻せます。顔が切れる場合は、写真の真ん中に顔が来るように撮り直すか、TAF Design にご相談ください。</td></tr>
+    <tr><th>ページが表示されない・崩れた</th><td>設定を元に戻しても直らないときは、画面の写真（スクリーンショット）を撮って、TAF Design までご連絡ください。</td></tr>
+  </table>
+  <div class="tip"><b>ご連絡先</b>　ココナラのトークルームから、TAF Design 大村までお気軽にご連絡ください。</div>
+  <p class="sign">TAF Design　2026年12月</p>
+</section>
+
+</div>
+</body>
+</html>
