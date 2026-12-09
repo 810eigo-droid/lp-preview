@@ -135,6 +135,7 @@ input:focus,textarea:focus,select:focus{outline:0;border-color:#9DBCA7;box-shado
 <div class="foot hide" id="foot"><div class="in"><p class="pick" id="pick"></p><button class="btn btn-main" id="next" disabled>次へ</button></div></div>
 <div class="toast" id="toast"></div>
 <div class="modal hide" id="pcline"><div class="box"><button class="x" id="pc-x" aria-label="閉じる">×</button><h2 class="maru">スマホで読み取ってください</h2><p>パソコンでは LINE のアプリが開けません。<br>スマホのカメラ（または LINE の「QRコードリーダー」）で読み取ると、予約の内容が入った状態で LINE が開きます。</p><div id="qr"></div><button class="btn btn-mail" id="pc-copy" style="margin-top:6px">予約の内容をコピーする</button><p class="note">コピーした内容は、パソコン版の LINE で院の公式LINEに貼りつけて送ることもできます。</p></div></div>
+<div class="modal hide" id="pcmail"><div class="box"><button class="x" id="pm-x" aria-label="閉じる">×</button><h2 class="maru">どのメールで送りますか</h2><p>ふだん使っているメールを選んでください。予約の内容が入った状態で開くので、<b>「送信」を押せば完了</b>です。</p><a class="btn btn-mail pm-go" id="pm-gmail" target="_blank" rel="noopener">Gmail で送る</a><a class="btn btn-mail pm-go" id="pm-outlook" target="_blank" rel="noopener" style="margin-top:8px">Outlook（Hotmail）で送る</a><a class="btn btn-mail pm-go" id="pm-app" style="margin-top:8px">パソコンのメールアプリで送る</a><p class="note" style="margin-top:12px">どれも開かないときは、下の2つをコピーして、お使いのメールから送ってください。</p><button class="btn btn-mail" id="pm-addr">院のメールアドレスをコピー</button><button class="btn btn-mail" id="pm-copy" style="margin-top:8px">予約の内容をコピー</button></div></div>
 <script src="qrcode.js"></script>
 
 <script>
@@ -403,7 +404,24 @@ function renderConfirm(){
     }
     remember('LINE'); setTimeout(function(){ st.step = 5; st.via = 'LINE'; render(); }, 400);
   };
-  document.getElementById('go-mail').onclick = function(){ remember('メール'); setTimeout(function(){ st.step = 5; st.via = 'メール'; render(); }, 400); };
+  function copyText(t){ (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ toast('コピーしました'); }, function(){ prompt('この内容をコピーしてください', t); }); }
+  function mailDone(){ document.getElementById('pcmail').classList.add('hide'); remember('メール'); setTimeout(function(){ st.step = 5; st.via = 'メール'; render(); }, 400); }
+  document.getElementById('go-mail').onclick = function(e){
+    if(!mobile){ // パソコン：メールアプリが設定されていないことが多いので、選べるようにする
+      e.preventDefault();
+      var sub = 'ネット予約のお申し込み（'+jpDate(st.date)+' '+st.time+'〜）', E = encodeURIComponent;
+      document.getElementById('pm-gmail').href = 'https://mail.google.com/mail/?view=cm&fs=1&to='+E(cfg.mail)+'&su='+E(sub)+'&body='+E(x.text);
+      document.getElementById('pm-outlook').href = 'https://outlook.live.com/mail/0/deeplink/compose?to='+E(cfg.mail)+'&subject='+E(sub)+'&body='+E(x.text);
+      document.getElementById('pm-app').href = mailUrl;
+      ['pm-gmail','pm-outlook','pm-app'].forEach(function(id){ document.getElementById(id).onclick = mailDone; });
+      document.getElementById('pm-x').onclick = function(){ document.getElementById('pcmail').classList.add('hide'); };
+      document.getElementById('pm-addr').onclick = function(){ copyText(cfg.mail); };
+      document.getElementById('pm-copy').onclick = function(){ copyText('件名：'+sub+'\n\n'+x.text); };
+      document.getElementById('pcmail').classList.remove('hide');
+      return;
+    }
+    remember('メール'); setTimeout(function(){ st.step = 5; st.via = 'メール'; render(); }, 400);
+  };
   setFoot(false);
 }
 
