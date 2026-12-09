@@ -505,6 +505,12 @@ br.pc{display:none}
   .kids dt{font-size:16px}
   .kids dd{font-size:16px}
 }
+/* FVの水のゆらぎは極薄く・バッジを少し左へ */
+@media(min-width:960px){
+  .fv .caus.w{opacity:.22}
+  .fv{background:linear-gradient(90deg,#E6F5F7 0%,#EEF8F9 35%,#D3EEF1 100%)}
+  .badges{left:calc(50% - 96px)}
+}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
