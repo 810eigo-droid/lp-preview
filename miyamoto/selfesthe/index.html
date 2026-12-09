@@ -540,6 +540,26 @@ br.pc{display:none}
 /* 機械・通い放題の見出しは右寄せ */
 #machines .hdg,#rules .hdg{text-align:right}
 #machines .hdg::after,#rules .hdg::after{margin-left:auto;margin-right:0}
+/* 料金（参考画像に寄せる・PC） */
+@media(min-width:960px){
+  #price{padding:80px 0 72px}
+  #price .caus.w{opacity:.35}
+  #price .hdg .lead{margin-top:6px;font-family:var(--mi);font-weight:700;font-size:17px;color:var(--ink)}
+  #price .hdg::after{margin-top:12px}
+  #price .plans{margin-top:30px;gap:18px}
+  #price .plan{padding:22px 20px 20px}
+  #price .plan .pr em{font-size:68px}
+  #price .nofee{margin-top:14px}
+  #price .plist{margin-top:16px;padding:6px 24px}
+  #price .plist li{padding:12px 0}
+  #price .plist .k{display:grid;grid-template-columns:190px 1fr;align-items:center;flex:1}
+  #price .plist .k b{font-family:var(--mi);font-weight:800;font-size:19px;letter-spacing:.04em}
+  #price .plist .k small{font-size:13.5px;border-left:1px solid #CFDADB;padding-left:18px}
+  #price .plist .v{font-family:var(--en);font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1.2}
+  #price .plist .k b,#price .plist .k small{line-height:1.5}
+  #price .plist .v::after{content:none}
+  .price-img{object-position:50% 0}
+}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -678,6 +698,7 @@ br.pc{display:none}
 
 <!-- 5 price -->
 <section class="sec aq" id="price">
+  <div class="caus w" aria-hidden="true"></div>
   <img class="price-img" src="images/price-model.jpg" alt="" width="582" height="941" loading="lazy">
   <div class="in">
     <div class="hdg fu"><p class="en">Price</p><h2>料金</h2><p class="lead">1回45分・セルフエステもセルフ脱毛も通い放題</p></div>
