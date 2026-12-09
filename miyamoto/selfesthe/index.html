@@ -121,8 +121,8 @@ button{font:inherit;cursor:pointer}
 .sp::before,.sp::after{content:"";position:absolute;left:50%;top:50%;width:300%;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);transform:translate(-50%,-50%)}
 .sp::after{transform:translate(-50%,-50%) rotate(90deg)}
 @keyframes tw{0%,100%{opacity:0;transform:scale(.4)}45%{opacity:1;transform:scale(1)}60%{opacity:.85;transform:scale(.9)}}
-.bb{position:absolute;bottom:-30px;width:var(--z);height:var(--z);border-radius:50%;border:1px solid rgba(255,255,255,.9);background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95) 0 18%,rgba(255,255,255,.15) 40%,rgba(143,211,216,.25));box-shadow:0 0 8px rgba(255,255,255,.6);animation:bb var(--t) linear infinite;animation-delay:var(--d);opacity:0}
-@keyframes bb{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}50%{transform:translate(-14px,-300px)}90%{opacity:.7}100%{transform:translate(8px,-620px);opacity:0}}
+.bb{position:absolute;bottom:-30px;width:var(--z);height:var(--z);border-radius:50%;border:1.2px solid rgba(255,255,255,.95);background:radial-gradient(circle at 32% 30%,#fff 0 18%,rgba(255,255,255,.25) 42%,rgba(120,200,208,.35));box-shadow:0 0 10px rgba(255,255,255,.75),inset 0 -2px 4px rgba(30,127,134,.25);animation:bb var(--t) linear infinite;animation-delay:var(--d);opacity:0}
+@keyframes bb{0%{transform:translate(0,0);opacity:0}8%{opacity:1}35%{transform:translate(-12px,-260px)}65%{transform:translate(10px,-520px)}90%{opacity:.85}100%{transform:translate(-6px,-760px);opacity:0}}
 .wave{position:absolute;left:0;bottom:0;width:200%;height:64px;animation:wave 16s linear infinite}
 .wave.w1 path{fill:rgba(255,255,255,.45)}
 .wave.w2{height:48px;animation-duration:11s;animation-direction:reverse}
@@ -133,7 +133,21 @@ button{font:inherit;cursor:pointer}
 .bokeh{animation:shim 7s ease-in-out infinite alternate}
 @keyframes shim{from{opacity:.75}to{opacity:1}}
 @media (min-width:960px){.wave{height:96px}.wave.w2{height:70px}}
-@media (prefers-reduced-motion:reduce){.fx,.fv-img,.bokeh{animation:none!important}.fx *{animation:none!important}.ray,.bb{display:none}}
+@media (prefers-reduced-motion:reduce){.badges span,.badges .gl::before,.badges .st{animation:none!important}.fx,.fv-img,.bokeh{animation:none!important}.fx *{animation:none!important}.ray,.bb{display:none}}
+.badges span{animation:bob 6s ease-in-out infinite}
+.badges span:nth-child(2){animation-delay:-2s;animation-duration:7s}
+.badges span:nth-child(3){animation-delay:-4s;animation-duration:6.5s}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -9px}}
+.badges .gl{position:absolute;inset:0;border-radius:50%;overflow:hidden;pointer-events:none}
+.badges .gl::before{content:"";position:absolute;top:-30%;left:-80%;width:45%;height:160%;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.95),rgba(255,255,255,0));transform:rotate(25deg);animation:shine 5s ease-in-out infinite}
+.badges span:nth-child(2) .gl::before{animation-delay:1.6s}
+.badges span:nth-child(3) .gl::before{animation-delay:3.2s}
+@keyframes shine{0%,55%{left:-80%}85%,100%{left:140%}}
+.badges .st{position:absolute;top:8px;right:14px;width:16px;height:16px;animation:tw 3.2s ease-in-out infinite}
+.badges span:nth-child(2) .st{animation-delay:1.1s;top:auto;bottom:14px;right:6px}
+.badges span:nth-child(3) .st{animation-delay:2.2s}
+.badges .st::before,.badges .st::after{content:"";position:absolute;left:50%;top:50%;width:100%;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#fff,transparent);transform:translate(-50%,-50%);box-shadow:0 0 6px rgba(255,255,255,.9)}
+.badges .st::after{transform:translate(-50%,-50%) rotate(90deg)}
 /* section base */
 .sec{padding:72px 0;position:relative}
 .sec.white{background:#fff}
@@ -386,7 +400,7 @@ footer p{font-size:12px;opacity:.85;margin-top:6px}
   <div class="fx" aria-hidden="true">
     <span class="ray r1"></span><span class="ray r2"></span>
     <i class="sp" style="left:62%;top:9%;--d:0s;--s:1"></i><i class="sp" style="left:78%;top:20%;--d:1.2s;--s:.7"></i><i class="sp" style="left:90%;top:12%;--d:2.4s;--s:1.2"></i><i class="sp" style="left:70%;top:36%;--d:.6s;--s:.6"></i><i class="sp" style="left:95%;top:44%;--d:3s;--s:.9"></i><i class="sp" style="left:56%;top:26%;--d:1.8s;--s:.5"></i><i class="sp" style="left:12%;top:16%;--d:2.1s;--s:.6"></i><i class="sp" style="left:34%;top:6%;--d:.9s;--s:.8"></i><i class="sp" style="left:84%;top:58%;--d:1.5s;--s:.7"></i><i class="sp" style="left:48%;top:14%;--d:3.4s;--s:.6"></i>
-    <b class="bb" style="left:72%;--d:0s;--t:14s;--z:14px"></b><b class="bb" style="left:86%;--d:4s;--t:17s;--z:9px"></b><b class="bb" style="left:60%;--d:8s;--t:15s;--z:11px"></b><b class="bb" style="left:94%;--d:2s;--t:19s;--z:7px"></b><b class="bb" style="left:20%;--d:6s;--t:18s;--z:8px"></b>
+    <b class="bb" style="left:15%;--d:-5.6s;--t:9.7s;--z:18px"></b><b class="bb" style="left:56%;--d:-5.9s;--t:10.7s;--z:7px"></b><b class="bb" style="left:95%;--d:-9.0s;--t:15.6s;--z:22px"></b><b class="bb" style="left:18%;--d:-6.5s;--t:11.9s;--z:10px"></b><b class="bb" style="left:24%;--d:-2.4s;--t:13.0s;--z:22px"></b><b class="bb" style="left:77%;--d:-6.6s;--t:12.5s;--z:9px"></b><b class="bb" style="left:70%;--d:-1.9s;--t:10.7s;--z:10px"></b><b class="bb" style="left:49%;--d:-4.1s;--t:14.1s;--z:12px"></b><b class="bb" style="left:51%;--d:-6.6s;--t:15.5s;--z:8px"></b><b class="bb" style="left:49%;--d:-8.2s;--t:13.9s;--z:12px"></b><b class="bb" style="left:69%;--d:-0.9s;--t:13.9s;--z:16px"></b><b class="bb" style="left:78%;--d:-4.2s;--t:11.0s;--z:16px"></b><b class="bb" style="left:28%;--d:-0.6s;--t:9.8s;--z:22px"></b><b class="bb" style="left:52%;--d:-4.3s;--t:9.6s;--z:16px"></b><b class="bb" style="left:89%;--d:-13.8s;--t:13.9s;--z:10px"></b><b class="bb" style="left:28%;--d:-6.6s;--t:10.1s;--z:8px"></b><b class="bb" style="left:89%;--d:-5.4s;--t:10.0s;--z:6px"></b><b class="bb" style="left:56%;--d:-10.0s;--t:13.6s;--z:22px"></b><b class="bb" style="left:96%;--d:-4.7s;--t:11.7s;--z:18px"></b><b class="bb" style="left:7%;--d:-1.3s;--t:12.1s;--z:9px"></b><b class="bb" style="left:77%;--d:-9.6s;--t:15.6s;--z:7px"></b><b class="bb" style="left:68%;--d:-9.4s;--t:15.7s;--z:10px"></b><b class="bb" style="left:51%;--d:-1.1s;--t:12.4s;--z:16px"></b><b class="bb" style="left:63%;--d:-2.6s;--t:12.6s;--z:8px"></b>
     <svg class="wave w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60 C240 20 480 20 720 60 C960 100 1200 100 1440 60 C1680 20 1920 20 2160 60 C2400 100 2640 100 2880 60 V120 H0 Z"/></svg>
     <svg class="wave w2" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 70 C240 30 480 30 720 70 C960 110 1200 110 1440 70 C1680 30 1920 30 2160 70 C2400 110 2640 110 2880 70 V120 H0 Z"/></svg>
   </div>
@@ -399,7 +413,7 @@ footer p{font-size:12px;opacity:.85;margin-top:6px}
       <p class="fv-big">月<span class="num"><span>4,000</span><svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 50 2, 120 3, 197 8" fill="none" stroke="#8FD3D8" stroke-width="4.5" stroke-linecap="round"/></svg></span>円<span class="de">で</span></p>
       <p class="fv-big2">通い放題</p>
       <div class="fv-area" style="font-family:'Zen Kaku Gothic New',sans-serif"><b>長岡京市・向日市</b><p>親子やお友達とシェアできるペアプランも</p></div>
-      <div class="badges"><span>入会金<br>なし</span><span>個室で<br>ゆっくり</span><span>お子様<br>連れOK</span></div>
+      <div class="badges"><span><i class="gl"></i><i class="st"></i>入会金<br>なし</span><span><i class="gl"></i><i class="st"></i>個室で<br>ゆっくり</span><span><i class="gl"></i><i class="st"></i>お子様<br>連れOK</span></div>
       <div class="sp-cta">
       <div class="trial"><span class="l">初回お試し</span><span class="r">30分<em>2,000</em>円<small>（税込）</small></span></div>
       <a class="btn btn-line js-line" href="#"><span class="t"><b>公式LINEで相談</b><small>空き状況・ご質問もお気軽に</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
