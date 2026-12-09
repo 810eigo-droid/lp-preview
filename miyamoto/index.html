@@ -671,6 +671,8 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 @media(min-width:960px){.grate{padding:10px 26px}.grate b{font-size:48px}.grate .gl{font-size:17px}.gbtn b{font-size:19px}}
 /* スマホの固定バーを低く */
 @media(max-width:959px){.bar3{padding-top:4px;gap:4px}.bar3 a{min-height:44px;font-size:13.5px;line-height:1.2}.bar3 .r{font-size:14.5px}.bar3 a small{font-size:9.5px}}
+/* PC：エステへの帯を中央に、文字の長さに合わせる */
+@media(min-width:960px){.esthe-bar{max-width:1200px;margin:0 auto;padding:0 32px 44px}.esthe-link{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;padding:12px 22px 12px 14px;gap:12px;font-size:14px}.esthe-tx b{display:inline;margin-right:2px}.esthe-go{margin-left:18px}}
 </style>
 </head>
 <body>
@@ -1138,7 +1140,7 @@ var CHAT = {
     }
     var sd=soon?new Date(s.getTime()+9*3600e3):null;
     var flag=soon?(sd.getUTCMonth()+1)+'月'+sd.getUTCDate()+'日から':(usePeriod?'期間限定':'先着限定'), closed=useLimit && C.remaining<=0;
-    if(soon) $('#camp-btn').firstChild.textContent='ご予約はこちら';
+    if(soon){ $('#camp-btn').firstChild.textContent='ご予約はこちら'; var fw=document.querySelector('.camp-few'); if(fw) fw.hidden=true; }
     $('#camp-flag').textContent=flag;
     if(C.name){$('#camp-name').textContent=C.name;$('#camp-name').hidden=false}
     if(C.pop){$('.camp-box').classList.add('has-pop');$('#camp-pop-img').src=C.pop;$('#camp-pop-img').alt=C.name||'キャンペーンのお知らせ';$('#camp-pop').hidden=false}
