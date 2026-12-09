@@ -145,12 +145,17 @@ details.dz summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--s
 details.dz summary::-webkit-details-marker{display:none}
 details.dz summary::before{content:"＋ "}details.dz[open] summary::before{content:"－ "}
 .notice{background:color-mix(in srgb,var(--terra) 9%,#fff);border-radius:12px;padding:10px 14px;font-size:14px;margin:12px 0 0}
+/* お店の設定ボタン（ヘッダー右・お試し版のときだけ） */
+.hd-r{display:flex;align-items:center;gap:8px}
+.adm-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--sage);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px;text-decoration:none;white-space:nowrap}
+.adm-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.adm-btn.on{background:var(--sage);color:#fff;border-color:var(--sage)}
 </style>
 <style>/* 確認用だけ */.foot{bottom:21px}.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}@media (min-width:960px){.taf-mihon-band{font-size:12px!important;padding:7px 12px!important}.foot{bottom:33px}}</style></head>
 <body>
 <header><div class="in">
   <div class="brand maru"><small id="b-sub"></small><b id="b-name"></b></div>
-  <span class="demo-tag">お試し版</span>
+  <div class="hd-r"><a class="adm-btn" id="adm-btn" href="#admin" aria-label="お店の設定（送り先・受付時間）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>お店の設定</span></a><span class="demo-tag">お試し版</span></div>
 </div></header>
 
 <main class="wrap" id="app"></main>
@@ -661,5 +666,7 @@ function renderAdmin(){
 window.addEventListener('hashchange', render);
 boot();
 </script>
-<div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
+<div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div><script>(function(){var b=document.getElementById('adm-btn');if(!b)return;if(API){b.style.display='none';return}
+function u(){var on=location.hash==='#admin';b.classList.toggle('on',on);b.href=on?'#':'#admin';b.querySelector('span').textContent=on?'予約画面へ':'お店の設定'}u();addEventListener('hashchange',u)})();</script>
+</body>
 </html>
