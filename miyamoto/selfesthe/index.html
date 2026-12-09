@@ -515,8 +515,8 @@ br.pc{display:none}
 .room{display:none}
 @media(min-width:960px){
   .room{display:block;position:absolute;top:0;bottom:0;left:0;width:52%;background-size:cover;background-position:50% 50%;opacity:.5;pointer-events:none;z-index:0;
-    -webkit-mask-image:linear-gradient(to right,#000 0,#000 30%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 85%,transparent);-webkit-mask-composite:source-in;
-    mask-image:linear-gradient(to right,#000 0,#000 30%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 85%,transparent);mask-composite:intersect}
+    -webkit-mask-image:linear-gradient(to right,#000 0,rgba(0,0,0,.55) 22%,rgba(0,0,0,.18) 48%,transparent 75%),linear-gradient(to bottom,transparent 0,#000 12%,#000 85%,transparent);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(to right,#000 0,rgba(0,0,0,.55) 22%,rgba(0,0,0,.18) 48%,transparent 75%),linear-gradient(to bottom,transparent 0,#000 12%,#000 85%,transparent);mask-composite:intersect}
   .room.b{background-image:url(images/room-b.jpg)}
   .room.a{background-image:url(images/room-a.jpg)}
   .room~.in{position:relative;z-index:1}
