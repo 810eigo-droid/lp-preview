@@ -321,7 +321,7 @@ function render(){
 
 /* 1. メニュー */
 function renderMenu(){
-  var h = '<div class="trial"><b>これは予約のしくみのお試し版です。</b>お店の名前・料金・電話番号はすべて架空です。下の業種を押すと、その業種の見本に切りかわります。<div class="types">'+Object.keys(TYPES).map(function(k){ return '<a href="?type='+k+'"'+(k===TYPE?' class="on"':'')+'>'+TYPES[k].label+'</a>'; }).join('')+'</div>送った予約は、ホームページ制作の TAF に届きます（お名前は仮のものでかまいません）。</div>';
+  var h = '<div class="trial"><b>これは予約のしくみのお試し版です。</b>お店の名前・料金・電話番号はすべて架空です。下の業種を押すと、その業種の見本に切りかわります。<div class="types">'+Object.keys(TYPES).map(function(k){ return '<a href="?type='+k+'"'+(k===TYPE?' class="on"':'')+'>'+TYPES[k].label+'</a>'; }).join('')+'</div><b style="color:var(--terra)">ぜひ最後まで、実際に送ってみてください。</b><br>送った予約は、ホームページ制作の TAF に届きます。お試しとして受けとるだけなので、安心してどうぞ。お名前は仮のもの（例：山田 花子）で大丈夫です。</div>';
   h += bar()+'<h1 class="maru">メニューを選ぶ</h1><p class="lead">ご予約は1回に1つのメニューです。迷ったら公式LINEでご相談ください。</p>';
   MENUS.forEach(function(c){
     h += '<p class="cat">'+c.cat+'</p>';
