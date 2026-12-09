@@ -693,6 +693,14 @@ br.pc{display:none}
 .gbtn small{font-size:12px;color:var(--sub)}
 .gbtn b{font-family:var(--mi);font-weight:800;font-size:17px;letter-spacing:.04em}
 @media(min-width:960px){.gbtn{margin-top:30px}.gbtn b{font-size:19px}}
+/* スマホ：見出しの帯は流れる・メニューボタンだけ右上に追従 */
+@media(max-width:959px){
+  .hd{position:relative}
+  .hd .in{padding-right:76px}
+  .icbtn.menu{position:fixed;top:8px;right:12px;z-index:60;box-shadow:0 8px 20px -8px rgba(16,86,94,.6)}
+  .drawer{position:fixed;left:0;right:0;top:0;z-index:55;padding-top:64px;max-height:100vh;overflow:auto}
+  .drawer.open~*{}
+}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
