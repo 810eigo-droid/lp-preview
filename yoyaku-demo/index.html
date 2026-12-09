@@ -417,7 +417,7 @@ function renderMenu(){
   var h = API ? (cfg.note ? '<div class="notice">'+esc(cfg.note)+'</div>' : '')+(SERVER ? '<p style="text-align:right;margin:10px 0 0;font-size:13.5px"><a href="mypage.php">'+(ME ? esc(st.form.name)+' 様のマイページ' : 'マイページ（ご予約の確認・キャンセル）')+'</a></p>' : '') : '<div class="trial"><b>これは予約のしくみのお試し版です。</b>お店の名前・料金・電話番号はすべて架空です。'+(Object.keys(TYPES).length > 1 ? '下の業種を押すと、その業種の見本に切りかわります。<div class="types">'+Object.keys(TYPES).map(function(k){ return '<a href="?type='+k+'"'+(k===TYPE?' class="on"':'')+'>'+TYPES[k].label+'</a>'; }).join('')+'</div>' : '')+'<b style="color:var(--terra)">ぜひ最後まで、実際に送ってみてください。</b><br>送った予約は、ホームページ制作の TAF に届きます。お試しとして受けとるだけなので、安心してどうぞ。お名前は仮のもの（例：山田 花子）で大丈夫です。'+designPicker()+'</div>';
   h += bar();
   var qk = menuById('mq');
-  if(qk) h += '<button class="quick" data-m="mq"><span class="t">メニューを決めずに、日時だけ予約する</span><span class="m">約'+qk.min+'分の時間をお取りします。メニューはご来店のときにご相談ください</span></button>';
+  if(qk) h += '<button class="quick" data-m="mq"><span class="t">メニューを決めずに、日時だけ予約する</span><span class="m">メニューはご来店のときにご相談ください</span></button>';
   h += '<h1 class="maru">メニューを選ぶ</h1><p class="lead">ご予約は1回に1つのメニューです。迷ったら公式LINEでご相談ください。</p>';
   MENUS.forEach(function(c){
     if(c.cat === '__quick') return;
@@ -475,7 +475,7 @@ function renderDate(){
   if(!st.month) st.month = new Date(first);
   var y = st.month.getFullYear(), mo = st.month.getMonth();
   var sname = st.staff==='any' ? '指名なし' : staffById(st.staff).name;
-  var h = bar()+'<button class="back" id="bk">← もどる</button><h1 class="maru">日と時間を選ぶ</h1><p class="lead">'+esc(m.name)+'（約'+m.min+'分）・'+esc(sname)+'</p>';
+  var h = bar()+'<button class="back" id="bk">← もどる</button><h1 class="maru">日と時間を選ぶ</h1><p class="lead">'+esc(m.name)+(m.quick?'':'（約'+m.min+'分）')+'・'+esc(sname)+'</p>';
   h += '<div class="cal"><div class="hd"><button id="pm"'+(st.month<=first?' disabled':'')+'>‹ 前の月</button><b class="maru">'+y+'年'+(mo+1)+'月</b><button id="nm"'+(new Date(y,mo+1,1)>last?' disabled':'')+'>次の月 ›</button></div><div class="grid">';
   for(var i=0;i<7;i++) h += '<span class="w'+(i===0?' su':i===6?' sa':'')+'">'+WD[i]+'</span>';
   for(i=0;i<new Date(y,mo,1).getDay();i++) h += '<span></span>';
@@ -547,8 +547,8 @@ function message(){
   var m = menuById(st.menu), f = st.form;
   var sid = st.staff==='any' ? staffForSlot(st.date, st.time) : st.staff;
   var who = st.staff==='any' ? '指名なし' : staffById(st.staff).name;
-  var end = toT(toMin(st.time) + m.min);
-  var L = ['【ネット予約のお申し込み】'+'（お試し版・'+T.shopName+'）', '', 'メニュー：'+m.name+'（約'+m.min+'分）', '担当：'+who, '日時：'+jpDate(st.date)+' '+st.time+'〜'+end, '', 'お名前：'+f.name+(f.kana?'（'+f.kana+'）':''), '電話：'+f.tel];
+  var end = m.quick ? '' : toT(toMin(st.time) + m.min);
+  var L = ['【ネット予約のお申し込み】'+'（お試し版・'+T.shopName+'）', '', 'メニュー：'+m.name+(m.quick?'':'（約'+m.min+'分）'), '担当：'+who, '日時：'+jpDate(st.date)+' '+st.time+'〜'+end, '', 'お名前：'+f.name+(f.kana?'（'+f.kana+'）':''), '電話：'+f.tel];
   if(f.mail) L.push('メール：'+f.mail);
   L.push('はじめて：'+f.first);
   if(f.weeks) L.push(m.ask+'：'+f.weeks);
@@ -569,7 +569,7 @@ function renderConfirm(){
   var m = menuById(st.menu), f = st.form, x = message();
   var h = bar()+'<button class="back" id="bk">← 入力にもどる</button><h1 class="maru">ご予約の内容</h1><p class="lead">'+(API?'内容を確かめて、「この内容で予約する」を押してください。':'内容を確かめて、公式LINEかメールで送ってください。')+'</p>';
   h += '<div class="sum"><dl>'+
-    row('メニュー', m.name+'（約'+m.min+'分）')+row('担当', x.who)+row('日時', jpDate(st.date)+'<br>'+st.time+'〜'+x.end)+
+    row('メニュー', m.name+(m.quick?'':'（約'+m.min+'分）'))+row('担当', x.who)+row('日時', jpDate(st.date)+'<br>'+st.time+'〜'+x.end)+
     row('お名前', f.name+(f.kana?'<br><small style="font-weight:400">'+esc(f.kana)+'</small>':''))+row('お電話', f.tel)+(f.mail?row('メール', f.mail):'')+
     row('はじめて', f.first)+(f.weeks?row(m.ask||'聞いたこと', f.weeks):'')+(f.memo?row('ご相談', f.memo):'')+'</dl></div>';
   var lineUrl = 'https://line.me/R/oaMessage/'+encodeURIComponent(cfg.lineId)+'/?'+encodeURIComponent(x.text);
