@@ -674,6 +674,7 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 /* PC：エステへの帯を中央に、文字の長さに合わせる */
 @media(min-width:960px){.esthe-bar{max-width:1200px;margin:0 auto;padding:0 32px 44px}.esthe-link{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;padding:12px 22px 12px 14px;gap:12px;font-size:14px}.esthe-tx b{display:inline;margin-right:2px}.esthe-go{margin-left:18px}}
 @media(min-width:960px){.esthe-bar .esthe-link{margin-left:0}}
+.stat b.tt i{display:block;font-style:normal;line-height:1.3;white-space:nowrap}.stat b.tt .tt1{font-weight:700;font-size:14px}.stat.g b.tt .tt2{font-weight:500;font-size:17px}
 </style>
 </head>
 <body>
@@ -864,7 +865,7 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 <div class="stats">
 <div class="stat g"><b>平均7〜8回</b><span>で終了</span></div>
 <div class="stat g"><b>約2か月</b><span>で卒業</span></div>
-<div class="stat g"><b class="sm" data-v="totalText">合計約6万円</b><span>終了まで</span></div>
+<div class="stat g"><b class="tt"><i class="tt1">合計約</i><i class="tt2" data-v="totalYen">6万円</i></b><span>終了まで</span></div>
 </div>
 <p><span class="mk g">定額の通い放題の契約は不要です。</span>最初に回数と費用をご説明するので、安心して始められます。</p>
 </div>
@@ -1140,7 +1141,7 @@ var CHAT = {
     var num=function(s){return parseInt(String(s).replace(/[^0-9]/g,''),10)||0}, yen=function(n){return n.toLocaleString('en-US')};
     var t=num(SITE.total), v={first:yen(num(SITE.first)), regular:yen(num(SITE.regular)), ticket6:yen(num(SITE.ticket6)),
       per6:yen(Math.round(num(SITE.ticket6)/6)), total:yen(t), totalMan:(t%1000===0? (t/10000)+'万' : yen(t)),
-      totalText:'合計約'+(t%1000===0? (t/10000)+'万' : yen(t))+'円', newLimit:String(num(SITE.newLimit)), rating:SITE.rating, ratingAsOf:SITE.ratingAsOf};
+      totalText:'合計約'+(t%1000===0? (t/10000)+'万' : yen(t))+'円', totalYen:(t%1000===0? (t/10000)+'万' : yen(t))+'円', newLimit:String(num(SITE.newLimit)), rating:SITE.rating, ratingAsOf:SITE.ratingAsOf};
     $$('[data-v]').forEach(function(e){ var k=e.getAttribute('data-v'); if(v[k]!=null) e.textContent=v[k]; });
     var gs=$('#g-stars'); if(gs) gs.setAttribute('aria-label','5点中'+v.rating);
     if(CHAT.price) CHAT.price.a='初回お試しは'+v.first+'円（初診料込み）、2回目以降は1回'+v.regular+'円、6回券は'+v.ticket6+'円です。平均7〜8回・約2か月で終了し、終了までの合計は約'+v.total+'円です。';
