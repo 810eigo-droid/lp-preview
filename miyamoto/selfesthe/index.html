@@ -71,11 +71,10 @@ button{font:inherit;cursor:pointer}
 /* FV */
 .fv{position:relative;overflow:hidden;background:linear-gradient(170deg,#F4FBFC 0%,#E3F4F6 55%,#D3EEF1 100%)}
 .fv-img{position:absolute;top:0;right:-142px;width:350px;height:419px;object-fit:cover;object-position:50% 0;pointer-events:none;
-  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,#000 74%,transparent);-webkit-mask-composite:source-in;
-  mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,#000 74%,transparent);mask-composite:intersect}
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 10%),linear-gradient(to bottom,#000 80%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 10%),linear-gradient(to bottom,#000 80%,transparent);mask-composite:intersect}
 .bokeh{position:absolute;inset:0;pointer-events:none;background:
   radial-gradient(circle at 14% 30%,rgba(255,255,255,.7) 0 6px,transparent 12px),
-  radial-gradient(ellipse at 85% 10%,rgba(255,255,255,.7),transparent 45%),
   radial-gradient(ellipse at 10% 95%,rgba(255,255,255,.5),transparent 40%)}
 .fv .in{position:relative;padding-top:14px;padding-bottom:38px}
 .fv-t{font-family:var(--mi);max-width:560px}
@@ -144,6 +143,7 @@ button{font:inherit;cursor:pointer}
 .badges span:nth-child(3) .st{animation-delay:2.2s}
 .badges .st::before,.badges .st::after{content:"";position:absolute;left:50%;top:50%;width:100%;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#fff,transparent);transform:translate(-50%,-50%);box-shadow:0 0 6px rgba(255,255,255,.9)}
 .badges .st::after{transform:translate(-50%,-50%) rotate(90deg)}
+@media (max-width:959px){.fv h1{letter-spacing:.05em}.fv h1 .pn{letter-spacing:0;margin-right:-.4em}.fv-img{filter:contrast(1.06) saturate(1.08)}}
 /* section base */
 .sec{padding:72px 0;position:relative}
 .sec.white{background:#fff}
@@ -403,7 +403,7 @@ footer p{font-size:12px;opacity:.85;margin-top:6px}
   <div class="in">
     <div class="fv-t">
       <p class="fv-en">Self Esthe &amp; Hair Removal</p>
-      <h1>業務用の美容機器を、<br>個室で、自分のペースで。</h1>
+      <h1>業務用の美容機器を<span class="pn">、</span><br>個室で<span class="pn">、</span>自分のペースで<span class="pn">。</span></h1>
       <div class="fv-rule"></div>
       <p class="fv-sub">セルフエステ・脱毛が</p>
       <p class="fv-big">月<span class="num"><span>4,000</span><svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 50 2, 120 3, 197 8" fill="none" stroke="#8FD3D8" stroke-width="4.5" stroke-linecap="round"/></svg></span>円<span class="de">で</span></p>
