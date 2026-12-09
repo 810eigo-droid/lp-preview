@@ -738,7 +738,7 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 <div class="pt"><img class="pt-ill" src="images/illust-stroller.png" alt="" width="116" height="120"><b>子連れOK</b><span><span style="display:inline-block">ベビーカーのまま</span><span style="display:inline-block">入れて</span><br>同じお部屋で施術</span></div>
 <div class="pt"><img class="pt-ill" src="images/illust-calendar.png" alt="" width="174" height="120"><b>平均7〜8回</b><span>通い放題の契約は不要<br>約2か月で終了</span></div>
 <div class="pt g"><img class="pt-ill" src="images/illust-tape.png" alt="" width="216" height="120"><b>骨盤を締める</b><span>平均3.71cm<br>締まっています</span></div>
-<div class="pt g"><img class="pt-ill" src="images/illust-bill.png" alt="" width="146" height="120"><b>合計約<span data-v="totalMan">6万</span>円</b><span>終了までの費用<br>最初にご説明します</span></div>
+<div class="pt g"><img class="pt-ill" src="images/illust-bill.png" alt="" width="146" height="120"><b data-v="totalText">合計約6万円</b><span>終了までの費用<br>最初にご説明します</span></div>
 </div>
 <p class="note" style="margin-top:12px">※3.71cmは当院で計測した骨盤周りの平均です。変化には個人差があります。</p>
 <div class="fv-cta">
@@ -864,7 +864,7 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 <div class="stats">
 <div class="stat g"><b>平均7〜8回</b><span>で終了</span></div>
 <div class="stat g"><b>約2か月</b><span>で卒業</span></div>
-<div class="stat g"><b class="sm">合計約<span data-v="totalMan">6万</span>円</b><span>終了まで</span></div>
+<div class="stat g"><b class="sm" data-v="totalText">合計約6万円</b><span>終了まで</span></div>
 </div>
 <p><span class="mk g">定額の通い放題の契約は不要です。</span>最初に回数と費用をご説明するので、安心して始められます。</p>
 </div>
@@ -1140,7 +1140,7 @@ var CHAT = {
     var num=function(s){return parseInt(String(s).replace(/[^0-9]/g,''),10)||0}, yen=function(n){return n.toLocaleString('en-US')};
     var t=num(SITE.total), v={first:yen(num(SITE.first)), regular:yen(num(SITE.regular)), ticket6:yen(num(SITE.ticket6)),
       per6:yen(Math.round(num(SITE.ticket6)/6)), total:yen(t), totalMan:(t%1000===0? (t/10000)+'万' : yen(t)),
-      newLimit:String(num(SITE.newLimit)), rating:SITE.rating, ratingAsOf:SITE.ratingAsOf};
+      totalText:'合計約'+(t%1000===0? (t/10000)+'万' : yen(t))+'円', newLimit:String(num(SITE.newLimit)), rating:SITE.rating, ratingAsOf:SITE.ratingAsOf};
     $$('[data-v]').forEach(function(e){ var k=e.getAttribute('data-v'); if(v[k]!=null) e.textContent=v[k]; });
     var gs=$('#g-stars'); if(gs) gs.setAttribute('aria-label','5点中'+v.rating);
     if(CHAT.price) CHAT.price.a='初回お試しは'+v.first+'円（初診料込み）、2回目以降は1回'+v.regular+'円、6回券は'+v.ticket6+'円です。平均7〜8回・約2か月で終了し、終了までの合計は約'+v.total+'円です。';
