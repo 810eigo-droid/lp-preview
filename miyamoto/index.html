@@ -1077,6 +1077,7 @@ var CAMPAIGN = {
   start: '2026-12-19',            // 開始日（期間のとき）
   end: '2027-01-11',              // 終了日（この日の23:59まで表示。期間のとき）
   endLabel: '1月11日（月・祝）',   // 祝日など表記を変えたいとき（空なら自動）
+  announce: '',                   // 予告を出しはじめる日（空なら開始日の14日前から。開始前は「〇月〇日から」と出す）
   remaining: 10,                  // 先着の残り人数（0で「受付は終了しました」。先着のとき）
   preview: true                   // 確認用：期間前でも表示する。本番は false
 };
@@ -1123,15 +1124,21 @@ var CHAT = {
   // キャンペーン
   (function(){
     var C=CAMPAIGN; if(C.show===false) return;
-    var type=C.type||'both', usePeriod=type!=='limit', useLimit=type!=='period', period='';
+    var type=C.type||'both', usePeriod=type!=='limit', useLimit=type!=='period', period='', soon=false, s;
     var fmt=function(d){d=new Date(d.getTime()+9*3600e3);return (d.getUTCMonth()+1)+'月'+d.getUTCDate()+'日（'+'日月火水木金土'[d.getUTCDay()]+'）'}; // 日本時間で表示
     if(usePeriod){
-      var s=new Date(C.start+'T00:00:00+09:00'), e=new Date(C.end+'T23:59:59+09:00'), now=new Date();
+      s=new Date(C.start+'T00:00:00+09:00'); var e=new Date(C.end+'T23:59:59+09:00'), now=new Date();
       if(now>e) return;
-      if(now<s && !C.preview) return;
+      if(now<s){
+        var an=C.announce?new Date(C.announce+'T00:00:00+09:00'):new Date(s.getTime()-14*864e5);
+        if(now<an && !C.preview) return;
+        soon=true;
+      }
       period=fmt(s)+'〜'+(C.endLabel||fmt(e));
     }
-    var flag=usePeriod?'期間限定':'先着限定', closed=useLimit && C.remaining<=0;
+    var sd=soon?new Date(s.getTime()+9*3600e3):null;
+    var flag=soon?(sd.getUTCMonth()+1)+'月'+sd.getUTCDate()+'日から':(usePeriod?'期間限定':'先着限定'), closed=useLimit && C.remaining<=0;
+    if(soon) $('#camp-btn').firstChild.textContent='ご予約はこちら';
     $('#camp-flag').textContent=flag;
     if(C.name){$('#camp-name').textContent=C.name;$('#camp-name').hidden=false}
     if(C.pop){$('.camp-box').classList.add('has-pop');$('#camp-pop-img').src=C.pop;$('#camp-pop-img').alt=C.name||'キャンペーンのお知らせ';$('#camp-pop').hidden=false}
