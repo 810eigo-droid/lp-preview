@@ -673,6 +673,13 @@ br.pc{display:none}
   .itl-s{font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){.itl .mq{animation:none}}
+/* 下の固定バーを低く・すき間なく */
+.fix{padding:6px 10px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 16px -12px rgba(16,86,94,.45)}
+.fix .row{gap:6px;grid-template-columns:1.55fr 1fr 42px}
+.fix .b1,.fix .b2{min-height:42px;font-size:14px}
+.fix .b3{width:42px;height:42px}
+.fix .b3 svg{width:18px;height:18px}
+@media(max-width:959px){.fix{bottom:var(--bandh,33px)!important}.totop{bottom:calc(var(--bandh,33px) + 64px)!important}}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -963,5 +970,6 @@ var LINKS = {
   } else { document.querySelectorAll('.fu').forEach(function(el){ el.classList.add('in-view'); }); }
 })();
 </script>
-<div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
+<div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div><script>(function(){var b=document.querySelector(".taf-mihon-band");if(!b)return;function s(){document.documentElement.style.setProperty("--bandh",b.offsetHeight+"px")}s();addEventListener("resize",s)})();</script>
+</body>
 </html>
