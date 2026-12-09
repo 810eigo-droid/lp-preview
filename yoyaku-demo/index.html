@@ -380,9 +380,35 @@ function setFoot(show, label, enabled, txt){
   foot.classList.toggle('hide', !show); nextB.textContent = label || '次へ'; nextB.disabled = !enabled; pick.textContent = txt || '';
 }
 
+/* スマホやブラウザの「戻る」で、1つ前の段階にもどる（ページから出ない） */
+var HS = [0], HP = 0, onLeave = null;
+function syncHist(){
+  if(st.step === HS[HP]) return;
+  if(st.step > HS[HP]){ HS = HS.slice(0, HP+1); HS.push(st.step); HP++; history.pushState({yk:st.step, n:HP}, ''); }
+  else { HS[HP] = st.step; history.replaceState({yk:st.step, n:HP}, ''); }
+}
+function goBack(x){ // ページの「← もどる」も、ブラウザの「戻る」と同じ動きにする
+  if(HP > 0 && HS[HP-1] === x) history.back(); else { st.step = x; render(); }
+}
+window.addEventListener('popstate', function(e){
+  var s = e.state; if(!s || s.yk == null || (location.hash === '#admin' && !API)) return;
+  if(onLeave){ onLeave(); onLeave = null; }
+  HP = s.n; HS[HP] = s.yk;
+  if(st.step === 5 && API){ // 予約が終わったあとに戻ったら、はじめから（同じ予約を2回送らない）
+    var f = st.form; f.memo = ''; f.weeks = ''; st = {step:0, menu:null, staff:null, date:null, time:null, month:null, form:f, remember:st.remember};
+    HS = [0]; HP = 0; history.replaceState({yk:0, n:0}, ''); return render();
+  }
+  st.step = s.yk;
+  if(st.step >= 1 && !st.menu) st.step = 0;
+  if(st.step >= 3 && !st.time) st.step = st.menu ? 2 : 0;
+  render();
+});
+history.replaceState({yk:0, n:0}, '');
+
 function render(){
   window.scrollTo(0,0);
   if(location.hash === '#admin' && !API) return renderAdmin();
+  onLeave = null; syncHist();
   [renderMenu, renderStaff, renderDate, renderForm, renderConfirm, renderDone][st.step]();
 }
 
@@ -437,7 +463,7 @@ function renderStaff(){
     h += '<button class="card staff'+(st.staff===id?' sel':'')+'" data-s="'+id+'"><span class="av '+s.cls+'">'+esc(s.av)+'</span><span><span class="t">'+esc(s.name)+'</span><span class="m" style="display:block">'+esc(s.role)+'</span></span></button>';
   });
   app.innerHTML = h;
-  document.getElementById('bk').onclick = function(){ st.step = 0; render(); };
+  document.getElementById('bk').onclick = function(){ goBack(0); };
   app.querySelectorAll('[data-s]').forEach(function(b){ b.onclick = function(){ st.staff = b.dataset.s; st.date = null; st.time = null; st.step = 2; render(); }; });
   setFoot(false);
 }
@@ -471,7 +497,7 @@ function renderDate(){
   }
   app.innerHTML = h;
   function tb(t){ return '<button data-t="'+t+'" class="'+(st.time===t?'sel':'')+'">'+t+'</button>'; }
-  document.getElementById('bk').onclick = function(){ st.step = staffList().length === 1 ? 0 : 1; render(); };
+  document.getElementById('bk').onclick = function(){ goBack(staffList().length === 1 ? 0 : 1); };
   document.getElementById('pm').onclick = function(){ st.month = new Date(y,mo-1,1); render(); };
   document.getElementById('nm').onclick = function(){ st.month = new Date(y,mo+1,1); render(); };
   app.querySelectorAll('[data-d]').forEach(function(b){ b.onclick = function(){ st.date = b.dataset.d; st.time = null; render(); setTimeout(function(){ var t = app.querySelector('.times'); if(t) t.scrollIntoView({behavior:'smooth',block:'center'}); }, 30); }; });
@@ -496,7 +522,8 @@ function renderForm(){
   h += '<label style="display:flex;gap:8px;align-items:flex-start;margin-top:16px;font-size:14px"><input type="checkbox" id="rm" style="width:20px;height:20px;margin-top:3px;accent-color:var(--sage)"'+(st.remember?' checked':'')+'><span>次からお名前・ご連絡先を入れなくてよいように、この端末に覚えておく<br><small style="color:#7A706A">ご家族と共用の端末では、チェックを外してください</small></span></label>';
   app.innerHTML = h;
   var fg = document.getElementById('forget'); if(fg) fg.onclick = function(){ localStorage.removeItem(KEY_ME); f.name = f.kana = f.tel = f.mail = ''; f.first = 'はい'; render(); };
-  document.getElementById('bk').onclick = function(){ keep(); st.step = 2; render(); };
+  document.getElementById('bk').onclick = function(){ keep(); goBack(2); };
+  onLeave = keep;
   function keep(){
     f.name = document.getElementById('nm').value.trim(); f.kana = document.getElementById('kn').value.trim();
     f.tel = document.getElementById('tl').value.trim(); f.mail = document.getElementById('ml').value.trim();
@@ -551,7 +578,7 @@ function renderConfirm(){
     h += '<button class="btn btn-main" id="go-book">この内容で予約する</button><p class="err" id="e-book" style="text-align:center"></p>';
     h += '<div class="howto">'+(cfg.confirm==='shop' ? '<b>予約のあと</b>：'+T.place+'からのご連絡で、ご予約が確定します。' : '<b>予約のあと</b>：ボタンを押すと、ご予約が確定します。')+(f.mail?'確認のメールをお送りします。':'')+(cfg.tel?'変更・キャンセルはお電話で <a href="tel:'+cfg.tel.replace(/-/g,'')+'">'+esc(cfg.tel)+'</a>':'')+'</div>';
     app.innerHTML = h;
-    document.getElementById('bk').onclick = function(){ st.step = 3; render(); };
+    document.getElementById('bk').onclick = function(){ goBack(3); };
     document.getElementById('go-book').onclick = function(){ book(this); };
     setFoot(false); return;
   }
@@ -560,7 +587,7 @@ function renderConfirm(){
   h += '<div class="howto"><b>送ったあと</b>：'+T.place+'からのお返事（LINE・メール・お電話）で、ご予約が確定します。お急ぎのときはお電話で <a href="tel:'+cfg.tel.replace(/-/g,'')+'">'+cfg.tel+'</a></div>';
   app.innerHTML = h;
   function row(a,b){ return '<div><dt>'+a+'</dt><dd>'+(/<br>|<small/.test(b)?b:esc(b))+'</dd></div>'; }
-  document.getElementById('bk').onclick = function(){ st.step = 3; render(); };
+  document.getElementById('bk').onclick = function(){ goBack(3); };
   var UA = navigator.userAgent, mobile = /iPhone|iPad|iPod|Android/i.test(UA) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(UA));
   document.getElementById('go-line').onclick = function(e){
     if(!mobile){ // パソコン：QRを出す（スマホで読むと文入りで LINE が開く）
