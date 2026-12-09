@@ -177,14 +177,16 @@ var MENUS = [
   ]}
 ];
 var WD = '日月火水木金土';
-var KEY = 'miyamoto-yoyaku-demo-v1', KEY_SENT = 'miyamoto-yoyaku-demo-sent-v1';
+var KEY = 'miyamoto-yoyaku-demo-v1', KEY_SENT = 'miyamoto-yoyaku-demo-sent-v1', KEY_ME = 'miyamoto-yoyaku-demo-me-v1';
+function me(){ try{ return JSON.parse(localStorage.getItem(KEY_ME)); }catch(e){ return null; } }
 
 function load(){ try{ var s = JSON.parse(localStorage.getItem(KEY)); if(s && s.staff) return s; }catch(e){} return JSON.parse(JSON.stringify(DEFAULTS)); }
 function save(){ localStorage.setItem(KEY, JSON.stringify(cfg)); }
 function sent(){ try{ return JSON.parse(localStorage.getItem(KEY_SENT)) || []; }catch(e){ return []; } }
 var cfg = load();
 
-var st = {step:0, menu:null, staff:null, date:null, time:null, month:null, form:{name:'',kana:'',tel:'',mail:'',first:'はい',weeks:'',memo:''}};
+var st = {step:0, menu:null, staff:null, date:null, time:null, month:null, form:{name:'',kana:'',tel:'',mail:'',first:'はい',weeks:'',memo:''}, remember:true};
+(function(){ var m = me(); if(m){ st.form.name = m.name||''; st.form.kana = m.kana||''; st.form.tel = m.tel||''; st.form.mail = m.mail||''; st.form.first = 'いいえ'; } })();
 var app = document.getElementById('app'), foot = document.getElementById('foot'), nextB = document.getElementById('next'), pick = document.getElementById('pick');
 
 function $(h){ var d = document.createElement('div'); d.innerHTML = h; return d; }
@@ -311,6 +313,8 @@ function renderDate(){
 function renderForm(){
   var m = menuById(st.menu), f = st.form;
   var h = bar()+'<button class="back" id="bk">← 日と時間にもどる</button><h1 class="maru">お名前とご連絡先</h1><p class="lead">'+jpDate(st.date)+' '+st.time+'〜・'+esc(m.name)+'</p>';
+  var saved = me();
+  if(saved) h += '<div class="howto" style="margin:4px 0 0;background:#EAF0EB"><b style="color:#3F5E4B">'+esc(saved.name)+' 様、おかえりなさい。</b><br>前回のお名前・ご連絡先を入れています。そのまま次へ進めます。<br><button class="back" id="forget" style="padding:4px 0 0;text-decoration:underline">別の方のご予約・この端末から消す</button></div>';
   h += '<label class="f" for="nm">お名前<em>必須</em></label><input type="text" id="nm" autocomplete="name" placeholder="宮本 花子" value="'+esc(f.name)+'"><p class="err" id="e-nm">お名前を入れてください</p>';
   h += '<label class="f" for="kn">ふりがな<span>任意</span></label><input type="text" id="kn" placeholder="みやもと はなこ" value="'+esc(f.kana)+'">';
   h += '<label class="f" for="tl">お電話番号<em>必須</em></label><input type="tel" id="tl" autocomplete="tel" inputmode="tel" placeholder="090-1234-5678" value="'+esc(f.tel)+'"><p class="err" id="e-tl">お電話番号を入れてください</p>';
@@ -318,7 +322,9 @@ function renderForm(){
   h += '<label class="f">当院ははじめてですか</label><div class="radios"><label><input type="radio" name="fs" value="はい"'+(f.first==='はい'?' checked':'')+'>はじめて</label><label><input type="radio" name="fs" value="いいえ"'+(f.first==='いいえ'?' checked':'')+'>2回目以降</label></div>';
   if(m.ask === '週数') h += '<label class="f" for="wk">妊娠週数<span>任意</span></label><input type="text" id="wk" inputmode="numeric" placeholder="例：30週" value="'+esc(f.weeks)+'">';
   h += '<label class="f" for="mm">気になること・ご相談<span>任意</span></label><textarea id="mm" rows="3" placeholder="例：上の子（3歳）を連れて行きます">'+esc(f.memo)+'</textarea>';
+  h += '<label style="display:flex;gap:8px;align-items:flex-start;margin-top:16px;font-size:14px"><input type="checkbox" id="rm" style="width:20px;height:20px;margin-top:3px;accent-color:#3F5E4B"'+(st.remember?' checked':'')+'><span>次からお名前・ご連絡先を入れなくてよいように、この端末に覚えておく<br><small style="color:#7A706A">ご家族と共用の端末では、チェックを外してください</small></span></label>';
   app.innerHTML = h;
+  var fg = document.getElementById('forget'); if(fg) fg.onclick = function(){ localStorage.removeItem(KEY_ME); f.name = f.kana = f.tel = f.mail = ''; f.first = 'はい'; render(); };
   document.getElementById('bk').onclick = function(){ keep(); st.step = 2; render(); };
   function keep(){
     f.name = document.getElementById('nm').value.trim(); f.kana = document.getElementById('kn').value.trim();
@@ -326,6 +332,7 @@ function renderForm(){
     var r = app.querySelector('input[name=fs]:checked'); f.first = r ? r.value : 'はい';
     var w = document.getElementById('wk'); f.weeks = w ? w.value.trim() : '';
     f.memo = document.getElementById('mm').value.trim();
+    st.remember = document.getElementById('rm').checked;
   }
   setFoot(true, '入力内容を確かめる', true, '');
   nextB.onclick = function(){
@@ -355,6 +362,9 @@ function remember(via){
   var m = menuById(st.menu), x = message(), list = sent();
   list.push({date:st.date, time:st.time, min:m.min, staff:x.sid, menu:m.name, name:st.form.name, via:via, at:new Date().toISOString()});
   localStorage.setItem(KEY_SENT, JSON.stringify(list));
+  var f = st.form;
+  if(st.remember) localStorage.setItem(KEY_ME, JSON.stringify({name:f.name, kana:f.kana, tel:f.tel, mail:f.mail}));
+  else localStorage.removeItem(KEY_ME);
 }
 function renderConfirm(){
   var m = menuById(st.menu), f = st.form, x = message();
@@ -384,7 +394,7 @@ function renderDone(){
     '<div class="sum"><dl><div><dt>メニュー</dt><dd>'+esc(m.name)+'</dd></div><div><dt>日時</dt><dd>'+jpDate(st.date)+' '+st.time+'〜'+x.end+'</dd></div></dl></div>'+
     '<button class="btn btn-mail" id="again">もう一度、送る画面へ</button><button class="btn btn-main" id="top">はじめにもどる</button>';
   document.getElementById('again').onclick = function(){ st.step = 4; render(); };
-  document.getElementById('top').onclick = function(){ st = {step:0, menu:null, staff:null, date:null, time:null, month:null, form:st.form}; render(); };
+  document.getElementById('top').onclick = function(){ var f = st.form; f.memo = ''; f.weeks = ''; if(me()) f.first = 'いいえ'; st = {step:0, menu:null, staff:null, date:null, time:null, month:null, form:f, remember:st.remember}; render(); };
   setFoot(false);
 }
 
