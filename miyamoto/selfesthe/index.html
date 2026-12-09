@@ -638,6 +638,41 @@ br.pc{display:none}
 .voice-il{-webkit-mask-image:none;mask-image:none;background:radial-gradient(ellipse 50% 50% at 50% 52%,#fff 0,#fff 97%,rgba(255,255,255,0) 100%);padding:8% 9% 7%;box-sizing:border-box;filter:drop-shadow(0 14px 22px rgba(16,86,94,.08))}
 @media(min-width:960px){.voice-il{width:380px;justify-self:end}}
 @media(max-width:959px){.last-img.cs{margin:24px auto 0}}
+/* スマホの本文を1段大きく */
+@media(max-width:959px){
+  .lead,.hdg .lead,.selfx .for-hd .lead,.last-t .lead{font-size:15px;line-height:1.9}
+  .foryou .card p{font-size:13.5px;line-height:1.8}
+  .selfx .card p,.self-list p{font-size:14.5px;line-height:1.85}
+  .st p{font-size:14px;line-height:1.8}
+  .rule dd small{font-size:13.5px}
+  .fn b{font-size:15.5px}.fn small{font-size:13.5px}
+  .tip p,.memo p{font-size:14px}
+  .vc p{font-size:14.5px}
+  .faq summary{font-size:15.5px}.faq .a{font-size:14.5px;line-height:1.85}
+  .plist .k small{font-size:13px}
+  .kids dt{font-size:14.5px}.kids dd{font-size:15px}
+  .mc .catch{font-size:16px}
+  .plan .who{font-size:14px}
+}
+/* メリハリ：大事なところにマーカー */
+.mk{background:linear-gradient(transparent 58%,#FCE1D6 58%);font-weight:700;color:var(--ink);padding:0 1px}
+/* 間奏：流れる英字＋大きなひと言 */
+.itl{position:relative;overflow:hidden;padding:46px 0 54px;text-align:center}
+.itl .mq{display:flex;width:max-content;font-family:var(--en);font-style:italic;font-weight:500;font-size:62px;line-height:1;color:transparent;-webkit-text-stroke:1px #A9DCE0;white-space:nowrap;animation:mq 38s linear infinite;opacity:.9}
+.itl .mq span{padding-right:.6em}
+@keyframes mq{to{transform:translateX(-50%)}}
+.itl-t{position:relative;margin-top:-30px;font-family:var(--mi);font-weight:800;font-size:27px;line-height:1.6;letter-spacing:.08em;color:var(--d)}
+.itl-t .pn{margin-right:-.4em}
+.itl-t em{font-style:normal;background:linear-gradient(transparent 62%,#CDEBEE 62%);padding:0 2px}
+.itl-s{margin-top:10px;font-size:13px;letter-spacing:.2em;color:var(--m)}
+.itl-s::before,.itl-s::after{content:"";display:inline-block;width:28px;height:1px;background:var(--ln);vertical-align:middle;margin:0 12px}
+@media(min-width:960px){
+  .itl{padding:70px 0 84px}
+  .itl .mq{font-size:120px}
+  .itl-t{margin-top:-56px;font-size:46px}
+  .itl-s{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){.itl .mq{animation:none}}
 </style>
 <style>/* 確認用だけ：下の帯を1行にして、その上に固定ボタンを出す */@media (max-width:959px){.taf-mihon-band{font-size:10px!important;padding:3px 6px!important;line-height:1.4!important;white-space:nowrap;overflow:hidden}.fix{bottom:20px}.totop{bottom:108px}footer{padding-bottom:140px}}@media (min-width:960px){.totop{bottom:50px}}</style>
 </head>
@@ -696,10 +731,10 @@ br.pc{display:none}
   <div class="in">
     <div class="for-hd fu"><p class="en">For you</p><h2>こんな方に<span class="hl">選ばれています</span></h2></div>
     <div class="for-list">
-      <div class="card fu"><div class="no"><b>01</b><i>Private</i></div><img class="il" src="images/for1.png" alt="" width="274" height="214" loading="lazy"><h3>人目を気にせず通いたい</h3><p>お部屋は個室。スタッフの目も気にせず、ご自身のペースでケアできます。</p></div>
+      <div class="card fu"><div class="no"><b>01</b><i>Private</i></div><img class="il" src="images/for1.png" alt="" width="274" height="214" loading="lazy"><h3>人目を気にせず通いたい</h3><p>お部屋は<span class="mk">個室</span>。スタッフの目も気にせず、ご自身のペースでケアできます。</p></div>
       <div class="card fu"><div class="no"><b>02</b><i>My pace</i></div><img class="il" src="images/for2.png" alt="" width="270" height="214" loading="lazy"><h3>自分のペースで続けたい</h3><p>月額制の通い放題。お仕事や家事のすきま時間に、1日1回<strong>45分</strong>まで。</p></div>
       <div class="card fu"><div class="no"><b>03</b><i>Pair</i></div><img class="il" src="images/for3.png" alt="" width="342" height="214" loading="lazy"><h3>親子・お友達と一緒に</h3><p>2人でシェアできるペアプラン（月<strong>7,000円</strong>）。小学生からのキッズ脱毛も。</p></div>
-      <div class="card fu"><div class="no"><b>04</b><i>With kids</i></div><img class="il" src="images/for4.png" alt="" width="305" height="214" loading="lazy"><h3>お子様連れで通いたい</h3><p>子連れで行ける整骨院だから、お子様とご一緒にお越しいただけます。</p></div>
+      <div class="card fu"><div class="no"><b>04</b><i>With kids</i></div><img class="il" src="images/for4.png" alt="" width="305" height="214" loading="lazy"><h3>お子様連れで通いたい</h3><p>子連れで行ける整骨院だから、<span class="mk">お子様とご一緒に</span>お越しいただけます。</p></div>
     </div>
   </div>
   <div class="wv arc" style="--c:#EEF6F6" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -712,13 +747,19 @@ br.pc{display:none}
   <div class="in">
     <div class="for-hd fu"><p class="en">About self</p><h2>「セルフ」だから<span class="pn">、</span><br><span class="hl">本格的なケアをお手頃に</span></h2><p class="lead">エステや脱毛で使っている業務用の美容機器を、<br class="sp">ご自身で使っていただくスタイルです。</p></div>
     <div class="for-list">
-      <div class="card fu"><div class="no"><b>01</b><i>Machine</i></div><img class="il" src="images/self1.png" alt="" width="320" height="200" loading="lazy"><h3>業務用の美容機器</h3><p>サロンと同じ業務用の機械を、ご自身の手で。施術の時間をご自身で使うので、お手頃な料金でご利用いただけます。</p></div>
+      <div class="card fu"><div class="no"><b>01</b><i>Machine</i></div><img class="il" src="images/self1.png" alt="" width="320" height="200" loading="lazy"><h3>業務用の美容機器</h3><p>サロンと同じ業務用の機械を、ご自身の手で。施術の時間をご自身で使うので、<span class="mk">お手頃な料金</span>でご利用いただけます。</p></div>
       <div class="card fu"><div class="no"><b>02</b><i>Private room</i></div><img class="il" src="images/self2.png" alt="" width="390" height="196" loading="lazy"><h3>個室でご自身のペースで</h3><p>お部屋は個室です。気になるところに、気になるだけ。周りを気にせずゆっくり過ごせます。</p></div>
-      <div class="card fu"><div class="no"><b>03</b><i>Support</i></div><img class="il" src="images/self3.png" alt="" width="410" height="184" loading="lazy"><h3>はじめにスタッフがご説明</h3><p>初回は機械の操作をスタッフがご説明します。セルフ脱毛は約6分の説明動画もご用意しています。</p></div>
+      <div class="card fu"><div class="no"><b>03</b><i>Support</i></div><img class="il" src="images/self3.png" alt="" width="410" height="184" loading="lazy"><h3>はじめにスタッフがご説明</h3><p>初回は機械の操作を<span class="mk">スタッフがご説明</span>します。セルフ脱毛は約6分の説明動画もご用意しています。</p></div>
     </div>
   </div>
   <div class="wv " style="--c:#FFFFFF" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
+<div class="itl" style="background:#fff" aria-hidden="false">
+  <div class="mq" aria-hidden="true"><span>Private room</span><span>My pace</span><span>Self Esthe</span><span>Hair Removal</span><span>Private room</span><span>My pace</span><span>Self Esthe</span><span>Hair Removal</span></div>
+  <p class="itl-t fu">気になるところに<span class="pn">、</span><br><em>気になるだけ。</em></p>
+  <p class="itl-s fu">個室で、ご自身のペースで</p>
+</div>
+
 
 <!-- 3-4 machines -->
 <section class="sec white" id="machines">
@@ -815,6 +856,12 @@ br.pc{display:none}
   </div>
   <div class="wv " style="--c:#EEF8F9" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
+<div class="itl" style="background:#EEF8F9" aria-hidden="false">
+  <div class="mq" aria-hidden="true"><span>First time</span><span>30 min trial</span><span>Welcome</span><span>First time</span><span>30 min trial</span><span>Welcome</span></div>
+  <p class="itl-t fu">はじめての方も<span class="pn">、</span><br><em>スタッフがご説明</em>します</p>
+  <p class="itl-s fu">まずは30分のお試しから</p>
+</div>
+
 
 <!-- 7 flow -->
 <section class="sec aq" id="flow">
@@ -822,9 +869,9 @@ br.pc{display:none}
     <div class="hdg fu"><p class="en">Flow</p><h2>初めての方の流れ</h2><p class="lead">初回お試しは30分。はじめに使い方をご説明します。</p></div>
     <ol class="flow">
       <li class="st card fu"><img class="ph-img" src="images/flow1.jpg" alt="受付で同意書を記入するお客様と、説明するスタッフ" width="1200" height="900" loading="lazy"><div><p class="stp">STEP<b>1</b></p><h3>同意書の記入</h3><p>受付で同意書をご記入いただきます。</p></div></li>
-      <li class="st card fu"><img class="ph-img" src="images/flow2.jpg" alt="タブレットで説明動画を見るお客様と、機械を手で示して説明するスタッフ" width="1200" height="900" loading="lazy"><div><p class="stp">STEP<b>2</b></p><h3>使い方のご説明</h3><p>セルフ脱毛は約6分の説明動画をご覧いただき、スタッフが機械の操作をご説明します。</p></div></li>
-      <li class="st card fu"><img class="ph-img" src="images/flow3.jpg" alt="個室で脱毛の機械を自分の腕に当てるお客様" width="1200" height="900" loading="lazy"><div><p class="stp">STEP<b>3</b></p><h3>30分のお試し</h3><p>個室で、ご自身のペースでお試しください。</p></div></li>
-      <li class="st card fu"><img class="ph-img" src="images/flow4.jpg" alt="受付でスタッフからカードを受け取るお客様" width="1200" height="900" loading="lazy"><div><p class="stp">STEP<b>4</b></p><h3>お会計</h3><p>月額プランのご案内は、ご希望の方にだけ。</p></div></li>
+      <li class="st card fu"><img class="ph-img" src="images/flow2.jpg" alt="タブレットで説明動画を見るお客様と、機械を手で示して説明するスタッフ" width="1200" height="900" loading="lazy"><div><p class="stp">STEP<b>2</b></p><h3>使い方のご説明</h3><p>セルフ脱毛は<span class="mk">約6分の説明動画</span>をご覧いただき、スタッフが機械の操作をご説明します。</p></div></li>
+      <li class="st card fu"><img class="ph-img" src="images/flow3.jpg" alt="個室で脱毛の機械を自分の腕に当てるお客様" width="1200" height="900" loading="lazy"><div><p class="stp">STEP<b>3</b></p><h3>30分のお試し</h3><p>個室で、<span class="mk">ご自身のペース</span>でお試しください。</p></div></li>
+      <li class="st card fu"><img class="ph-img" src="images/flow4.jpg" alt="受付でスタッフからカードを受け取るお客様" width="1200" height="900" loading="lazy"><div><p class="stp">STEP<b>4</b></p><h3>お会計</h3><p>月額プランのご案内は、<span class="mk">ご希望の方にだけ</span>。</p></div></li>
     </ol>
     <div class="memo fu">
       <p><b>セルフ脱毛の方へ</b><br>事前に毛の処理をお願いします。当日、剃ったあとの状態でお越しください。</p>
