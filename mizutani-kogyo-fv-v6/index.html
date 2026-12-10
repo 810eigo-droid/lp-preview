@@ -279,7 +279,7 @@ html { scroll-padding-bottom: var(--bar-space); }
 
 .hero .copy .spaced-drops { display:flex; justify-content:space-between; gap:0; width:min(var(--action-span,100%),100%); aspect-ratio:auto; }
 .spaced-drops > span { width:min(31%,clamp(100px,8vw,142px)); aspect-ratio: .87; background:url("../mizutani-kogyo-fv-v5/service-drops.svg") no-repeat; background-size:355% auto; background-position:calc(6.5% + var(--part)*43.5%) center; }
-@media(max-width:760px){.hero .copy .spaced-drops{margin:12px 4vw 18px; max-width:92vw;grid-row:6;} .spaced-drops > span{width:min(31%,99px);}}
+@media(max-width:760px){.hero .copy .spaced-drops{margin:12px auto 18px; justify-self:center; max-width:92vw;grid-row:6;} .spaced-drops > span{width:min(31%,99px);}}
 @media(prefers-reduced-motion:no-preference){.spaced-drops > span{animation:drop-in .65s both; animation-delay:calc(var(--part)*.13s);}}
 
 @media (max-width:760px) {
