@@ -192,22 +192,7 @@ html { scroll-padding-bottom: var(--bar-space); }
   .hero .copy > .label { top:-3px; font-size:14px; }
 }
 
-/* Horizontal accent between the hero and service-area band. */
-#area.band {
-  border-top: 10px solid transparent;
-  position: relative;
-  --trim-height: 10px;
-}
-#area.band::before {
-  content: "";
-  position: absolute;
-  inset: auto 0 100%;
-  height: var(--trim-height);
-  background: linear-gradient(to bottom, #00999e 0% 40%, #fff 40% 60%, #b9e9ef 60% 100%);
-}
-@media (max-width: 760px) {
-  #area.band { border-top-width: 7px; --trim-height: 7px; }
-}
+
 
 .hero h1 .title-line:last-child::before {
   content: "";
