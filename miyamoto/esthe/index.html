@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-A3D201" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-DDEC85" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-A3D201 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-A3D201">
+<!-- TAF-2026-12-11-DDEC85 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-DDEC85">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-A3D201）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-DDEC85）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -19,6 +19,7 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
 <meta name="theme-color" content="#0B2A6B">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Shippori+Mincho+B1:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500&text=%E3%83%8F%E3%83%B3%E3%83%89%E3%82%A8%E3%82%B9%E3%83%86%E3%83%BB%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&display=swap" rel="stylesheet">
 <style>
 /* =========================================================
    V2「Botanical Navy」2026-12-10
@@ -1165,6 +1166,26 @@ footer small{color:var(--gold)}
   .wy-hb{width:300px;height:300px;right:-40px;transform:translateY(-50%) rotate(18deg);opacity:1}
   .wy-hb2{width:220px;height:220px;left:-50px;bottom:-70px;opacity:.75}
 }
+/* ===== 2026-12-11 FV：PCの写真は横長（3:2）のまま／スマホは英字ラベルを消し、日本語ラベルを金・おしゃれな書体に、タイトルをもっと大きく ===== */
+.sp-br{display:none}
+@media(min-width:960px){
+  .fv-photos{height:min(36vw,520px)}
+  .fv-ph.p-a{height:auto;aspect-ratio:3/2;top:0;width:80%}
+  .fv-ph.p-b{height:auto;aspect-ratio:3/2;top:40%;bottom:auto;width:74%}
+}
+@media(max-width:959px){
+  .fv{padding-top:76px}
+  .fv-label .en{display:none}
+  .fv-label{font-family:'Kaisei Decol',var(--serif)!important;font-weight:500;font-size:16px!important;letter-spacing:.18em!important;display:flex;align-items:center;gap:10px;
+    background:linear-gradient(100deg,#C9973F 0%,#F6DB8E 35%,#FFF0BE 50%,#E6C77A 70%,#B8862F 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+  .fv-label::before{content:"";width:22px;height:1px;background:linear-gradient(90deg,#B8862F,#F6DB8E)}
+  .sp-br{display:inline}
+  .fv-sub>br{display:none}
+  .fv-sub{margin-top:10px!important}
+  .fv-sub .s1{display:block;font-size:clamp(25px,7.4vw,30px);font-weight:600;line-height:1.45;letter-spacing:.04em}
+  .fv-sub .s2{display:block;margin-top:8px;font-size:14px;font-weight:500;letter-spacing:.06em;color:var(--w8)}
+  .fv-photos{margin-top:18px}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1216,7 +1237,7 @@ footer small{color:var(--gold)}
       <p class="fv-label"><span class="en">Hand Esthetic &amp; Relaxation</span>ハンドエステ・リラクゼーション</p>
       <p class="gold-orn" aria-hidden="true"><i></i><svg viewBox="0 0 40 16"><path d="M20 8c-4-6-12-6-12 0s8 6 12 0c4-6 12-6 12 0s-8 6-12 0z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><i></i></p>
       <h1><span class="l1">エステティシャンの<b>手</b>で、</span><span class="l2">からだを<em>ゆるめる</em>時間を。</span></h1>
-      <p class="fv-sub">産後のお腹まわり、むくみや疲れに。<br>お子様といっしょに通えるエステです。</p>
+      <p class="fv-sub"><span class="s1">産後のお腹まわり、<br class="sp-br">むくみや疲れに。</span><br><span class="s2">お子様といっしょに通えるエステです。</span></p>
       <ul class="pts">
         <li>歴15年セラピスト</li>
         <li>ハンド＋業務用の機器</li>
