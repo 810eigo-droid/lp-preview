@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-0B45A0" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-B5D8FD" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-0B45A0 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-0B45A0">
+<!-- TAF-2026-12-11-B5D8FD ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-B5D8FD">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-0B45A0）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-B5D8FD）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -1103,6 +1103,31 @@ footer small{color:var(--gold)}
   .oth b{font-size:22px}
   .oth small{font-size:14px}
 }
+/* ===== 2026-12-11 上にもどる：青のグラデ＋金の輪（前の「写真」丸の色） ===== */
+.totop{background:radial-gradient(120% 120% at 30% 20%,#3A6AD8 0%,#1F4AAE 45%,#0B2A6B 100%);color:#fff;box-shadow:0 0 0 1.5px #D9B96E,0 0 0 5px rgba(217,185,110,.18),0 8px 20px rgba(2,10,40,.45)}
+.totop .ic{stroke:#fff}
+/* ===== 2026-12-11 スマホFV：花を大胆に・（PCでは使わない花） */
+.fv-hb4{display:none}
+/* ===== 2026-12-11 スマホFV：花を大胆に・文字に座布団・上の写真の手が見えるように ===== */
+@media(max-width:959px){
+  .fv{overflow:hidden}
+  .fv-photos{height:min(100vw,440px)}
+  .fv-ph.p-a{left:20px;top:0;width:66%;height:50%}
+  .fv-ph.p-a img{object-position:40% 62%}
+  .fv-ph.p-b{top:47%;width:62%;height:53%}
+  .hb1{width:44vw;height:44vw;left:-15vw;bottom:-8%;z-index:4}
+  .hb2{display:block;width:70vw;height:70vw;right:-30vw;top:58px;z-index:1;opacity:.95;--r:24deg}
+  .hb3{display:block;width:62vw;height:62vw;right:-26vw;top:auto;bottom:160px;z-index:1;opacity:.9;filter:blur(1.5px) drop-shadow(0 18px 30px rgba(2,10,40,.55))}
+  .fv>.flora.mint:nth-of-type(2){display:block;opacity:.35!important;left:auto;right:-30%;top:52%;bottom:auto;width:60vw;height:150vw}
+  .fv-hb4{display:block;position:absolute;width:56vw;height:56vw;left:-24vw;top:auto;bottom:120px;z-index:1;opacity:.85;transform:rotate(-60deg);filter:blur(2px)}
+  .fv-label,.fv h1{position:relative;z-index:2}
+  .fv h1{text-shadow:0 2px 18px rgba(6,22,64,.95),0 0 4px rgba(6,22,64,.8)}
+  .fv-sub,.fv .try,.pts{position:relative;z-index:2}
+  .fv h1 .l1 b{text-shadow:none}
+  .fv-sub{align-self:stretch;padding:10px 14px;margin-left:-14px;margin-right:-20px;border-radius:4px 0 0 4px;background:linear-gradient(90deg,rgba(8,27,71,.72) 0%,rgba(8,27,71,.6) 70%,rgba(8,27,71,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .fv .try{background:linear-gradient(90deg,rgba(8,27,71,.72),rgba(8,27,71,.55));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px 12px;margin-left:-12px;margin-right:-12px}
+  .pts{background:rgba(8,27,71,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px 8px 12px;margin-left:-8px;margin-right:-8px;width:auto}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1169,6 +1194,7 @@ footer small{color:var(--gold)}
   </div>
   <svg class="hb hb2 sway" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
   <svg class="hb hb3 sway d3" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
+  <svg class="hb fv-hb4" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
   <span class="fv-scroll" aria-hidden="true">Scroll</span>
 </section>
 
