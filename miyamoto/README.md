@@ -36,7 +36,7 @@
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
 - エステ／リラクゼーション **V3（2026-12-10）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
   - FV を大村さんの ChatGPT 画像に寄せた：写真2枚をわざとずらして重ね（奥の写真に金の細い枠）、青いハイビスカス（SVG・金のしべ）、横組みの見出し「エステティシャンの手で、からだをゆるめる時間を。」、ラベルの下に金の飾り線、3つのポイントを金の枠、価格は金のグラデーション、ボタンは金のふち。FV より下は V2 と同じ
-  - 写真：images/fv.jpg（奥）・images/fv-sub.jpg（手前）を置くと切りかわる（どちらも横1500×縦1000px）。いまは flow3・flow2 で仮
+  - 写真：images/fv.jpg（奥・引きの施術風景）・images/fv-sub.jpg（手前・背中の手元）＝大村さんが 12/10 にアップした本番の写真（salon-treatment-scene／hands から名前を変えた・横1500×縦1000px）
   - 金を足した（#D9B96E）。元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v2/`（src.html・hibiscus.py）
   - 2026-12-10 修正：FVより下も同じトンマナに（全セクションをネイビー系の交互の面に、セクションの間に金の細線、見出しの英字・番号・枠・価格を金、植物を青いハイビスカスと暗い葉に）。FVの文字に緩急（「手」を大きく金、「ゆるめる」を大きく淡い青、1行目は小さく細く、「初回お試し」は小さな金の枠・「45分」中・価格がいちばん大きい）
   - 目印：TAF-2026-12-10-602739（前の V3 は 1124BE）
