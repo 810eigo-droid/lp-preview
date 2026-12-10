@@ -34,16 +34,16 @@
   - 2026-12-10 修正（宮本様の回答）：契約の期間「お支払いの日から1か月」・持ち物「特になし」を入れた。お客様の声（Googleの口コミ）はメンズの口コミしかないため、セクションごと外した（評価4.9・口コミへのボタンも）
   - 目印：TAF-2026-12-09-AC8796
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
-- エステ／リラクゼーション（ページ名の案「ハンドエステ・リラクゼーション」）V1（2026-12-10）：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
-  - 2026-12-10 トンマナを「ネイビー×ボタニカル」に変更（大村さんの参考画像から）：ネイビー #002866・セージ #A9C58A・ミント #CFE3C0・白文字。正本は taf-client `clients/miyamoto-esthe/drafts/esthe/tonmana-navy-botanical.md`（ChatGPT 用の画像の指示文つき）。植物の枠（leaf1〜3）・FV（fv.jpg）は大村さんの ChatGPT 画像待ち
+- エステ／リラクゼーション（ページ名の案「ハンドエステ・リラクゼーション」）**V2「Botanical Navy」（2026-12-10）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
+  - 大村さん「劇的に美しく・斬新に」「いつも右に写真・左に文章で飽きた」→ 全面的に作り直し。FVは真ん中にアーチの写真、前後に大きな英字「Quiet／Bloom.」が重なり、和文の見出し「手のひらで、ほどける時間を。」は縦書き（雑誌の表紙のような構図）
+  - 色：ネイビー #0B2A6B（主役）・セージ #A9C58A・ミント #CFE3C0・コバルト #2E5BC9（LINEボタン）・白文字。割合はネイビー6：グリーン3：白1。英字は Cormorant Garamond（セリフ）と Jost（大文字・字間広め）、和文は Shippori Mincho B1／Zen Kaku Gothic New
+  - 植物（ヤシの葉・バナナリーフ・ユーカリの小枝）は SVG で描いた（画像なし・ゆっくり揺れる・FVはスクロールで奥行き）。ガラスのようなすりガラスの札・コバルトの光
+  - 本番の写真：`miyamoto/esthe/images/` に次の名前で置くと自動で切りかわる（なければ仮の写真）：fv.jpg（縦1500×横1200）・fv-sub.jpg（正方形1000）・staff.jpg（縦1200×横900）・flow1〜3.jpg（横1200×縦800。いまは仮の同名ファイル）・peel.jpg（横1200×縦675）
+  - 文章・料金・声・FAQ・キャンペーンの枠（CAMPAIGN）・脱毛の料金表・動画とせせらぎ音は V1 のまま
+  - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v2/`
+  - 目印：TAF-2026-12-10-624FB4
+  - V1（ネイビーに色替えした版・2026-12-10）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/esthe-v1/ （目印 TAF-2026-12-10-732811）
   - 前の案（A 温もりのスパ・モカ×シャンパンゴールド）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/esthe-a-mocha/
-  - 確認シートの回答（12/10・エステスタッフ記入）を反映：モニター募集は外した・予約は公式LINE→電話（ネット予約なし）・紹介はあさみさんだけ・お声とビフォーアフターはそのまま
-  - キャンペーンの枠：産後と同じ CAMPAIGN（見本を表示中・sample: true で「見本・中身は要確認」の札）
-  - 下の方に「女性スタッフによる脱毛（女性専用）」の料金表を控えめに
-  - images/：いまのページ（/onaka/）の画像から写真だけ切り抜いたもの（asami・flow1〜3・machine・cream・ba1〜3）。FVは仮の写真（本番：横1200×縦900px）
-  - images/hand-calf-4x5.mp4：大村さんの動画（ふくらはぎのハンドエステ）を H.264・手ぶれ補正・0.5倍（ゆっくり・大村さん 12/10）・最後の約2秒を切って、「ハンドエステとは」に。最初は音なし・「音を出す」ボタンで大村さんのせせらぎ音（ごく小さく・平均 −42dB）
-  - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v1/`
-  - 目印：TAF-2026-12-10-732811
 - ネット予約（お試し版）：https://810eigo-droid.github.io/lp-preview/miyamoto/yoyaku/
   - 2026-12-09：設定画面（#admin）への入口を、ページいちばん下の小さな文字だけでなく、上の帯の右に「お店の設定」ボタンとしても出した（お試し版のときだけ。本番のサーバーつなぎ込み時は出ない）。設定画面ではボタンが「予約画面へ」に変わる
 - 設定画面の使い方（宮本様向け・印刷用・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/manual/ （WordPress のプラグイン「みやもと 産後骨盤矯正LP」1.1.0 の「設定 > 産後LP」「設定 > 産後LPの中身」の説明。プラグインの欄を変えたらここも直す）
