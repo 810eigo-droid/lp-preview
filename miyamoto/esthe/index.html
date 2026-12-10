@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-A07543" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-0B45A0" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-A07543 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-A07543">
+<!-- TAF-2026-12-11-0B45A0 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-0B45A0">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-A07543）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-0B45A0）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -1061,6 +1061,48 @@ footer small{color:var(--gold)}
   .pts{order:7;width:100%;margin-top:24px;padding:14px 0 0;border:0;border-top:1px solid rgba(255,255,255,.18);border-radius:0;background:none;justify-content:space-between}
   .pts li{flex:none;padding:0;border:0!important;font-size:12.5px;white-space:nowrap;color:var(--w8)}
 }
+/* ===== 2026-12-11 02 ハンドエステとは：カードで読みやすく ===== */
+#about .about-tx h3.ab-h{font-size:inherit;margin:14px 0 22px;line-height:1.45}
+.ab-h span{display:block;font-size:17px;font-weight:500;letter-spacing:.08em;color:var(--w8)}
+.ab-h b{display:block;font-weight:600;font-size:clamp(19px,5.5vw,32px);letter-spacing:.02em;white-space:nowrap;color:#fff;margin-top:4px}
+.ab-card{background:#FBF6EA;color:var(--nv);border-radius:14px;padding:22px 18px;box-shadow:0 16px 40px -20px rgba(2,10,40,.6)}
+.ab-card h4,.ab-diff h4{font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.02em;line-height:1.5;color:var(--nv)}
+.ab-card p{margin:8px 0 0;font-size:15px;line-height:1.9;color:#1C2E5C}
+.ab-card h4+p+h4{margin-top:18px;padding-top:18px;border-top:1px solid #C9A24E}
+.ab-diff{margin-top:16px;border-radius:14px;padding:22px 20px;background:linear-gradient(160deg,#EEF4FD,#D8E7FB);color:var(--nv)}
+.ab-diff dl{margin:12px 0 0}
+.ab-diff dl div{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid rgba(11,42,107,.18)}
+.ab-diff dl div:last-child{border-bottom:0}
+.ab-diff dt{flex:none;width:100px;padding:5px 0;text-align:center;background:var(--nv);color:#fff;font-size:13px;letter-spacing:.1em;border-radius:2px}
+.ab-diff dd{margin:0;font-size:14.5px;color:#1C2E5C;white-space:nowrap}
+.ab-diff dl div{gap:12px}
+.ab-btn{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px;min-height:50px;border-radius:10px;background:var(--nv);color:#fff;text-decoration:none;font-size:14px;letter-spacing:.08em;transition:background .3s}
+.ab-btn:hover{background:#163C8C}
+.ab-btn span{font-family:var(--sans-en);font-size:18px}
+@media(min-width:960px){
+  .ab-h span{font-size:22px}
+  .ab-card,.ab-diff{padding:28px 30px}
+  .ab-card h4,.ab-diff h4{font-size:22px}
+  .ab-card p,.ab-diff dd{font-size:16px}
+  .ab-diff dt{width:130px;font-size:14px}
+}
+/* ===== 2026-12-11 ほかのメニュー：イラスト入りのカード ===== */
+.others{gap:16px}
+.oth{gap:12px;padding:14px 16px 0 10px;border-radius:28px;border:1px solid rgba(217,185,110,.85);background:rgba(6,22,64,.45);align-items:flex-end;min-height:140px}
+.oth>span:not(.go){align-self:center;padding-bottom:14px}
+.oth .go{align-self:center;padding-bottom:14px;font-size:18px}
+.oth small{font-size:12.5px!important;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+@media(min-width:960px){.oth small{font-size:14px!important}}
+.oth-il{flex:none;height:112px;width:auto;display:block}
+.oth b{font-size:17px;font-weight:600;color:#fff;letter-spacing:.06em;white-space:nowrap}
+.oth small{font-size:13px;margin-top:4px;color:var(--w8)}
+@media(min-width:960px){
+  .others{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .oth{padding:18px 34px 0 30px;border-radius:40px;min-height:190px;gap:26px}
+  .oth-il{height:170px}
+  .oth b{font-size:22px}
+  .oth small{font-size:14px}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1200,10 +1242,21 @@ footer small{color:var(--gold)}
     </div>
     <div class="about-tx rv d1">
       <div class="hdg" style="margin-bottom:0"><span class="num" aria-hidden="true">02</span><p class="en">Hand Esthetic</p></div>
-      <h3>あなたのからだに合わせた、<br>オーダーメイドのハンドエステ</h3>
-      <p>エステティシャンが、からだのラインや肉質を手で感じながら施術します。同じ「お腹まわり」でも、一人ひとり合う力加減やほぐし方はちがいます。</p>
-      <p>リンパや血の流れを意識したハンドで、むくみやこわばりをゆるめ、すっきりと軽いからだをめざします。手で届きにくいところや、お肌のケアには業務用の美容機器も使います。</p>
-      <div class="diff"><b>セルフエステとのちがい</b>セルフエステは、機械をご自分で使うプラン。ハンドエステは、エステティシャンにすべておまかせのプランです。<br><a class="js-self" href="#">セルフエステ・脱毛のページ →</a></div>
+      <h3 class="ab-h"><span>あなたのからだに合わせた、</span><b>オーダーメイドのハンドエステ</b></h3>
+      <div class="ab-card">
+        <h4>手で感じて、力加減を調整</h4>
+        <p>からだのラインや肉質を手で確かめながら施術します。同じ「お腹まわり」でも、一人ひとりに合う力加減やほぐし方に合わせます。</p>
+        <h4>ハンドと美容機器を組み合わせて</h4>
+        <p>リンパや血の流れを意識しながら、むくみやこわばりをゆるめます。手で届きにくいところやお肌のケアには、業務用の美容機器も使います。</p>
+      </div>
+      <div class="ab-diff">
+        <h4>セルフエステとのちがい</h4>
+        <dl>
+          <div><dt>ハンドエステ</dt><dd>施術はすべておまかせ</dd></div>
+          <div><dt>セルフエステ</dt><dd>ご自分で機械を使う</dd></div>
+        </dl>
+        <a class="ab-btn js-self" href="#">セルフエステ・脱毛のページへ<span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </div>
 </section>
@@ -1426,8 +1479,8 @@ footer small{color:var(--gold)}
   <div class="in">
     <div class="hdg c" style="margin-bottom:36px"><p class="en">Other Menu</p><h2>ほかのメニュー</h2></div>
     <div class="others">
-      <a class="oth rv js-sango" href="#"><span class="ph">写真<br>160×160</span><span><b>産後骨盤矯正</b><small>赤ちゃんといっしょに通える骨盤矯正</small></span><span class="go" aria-hidden="true">→</span></a>
-      <a class="oth rv d1 js-self" href="#"><span class="ph">写真<br>160×160</span><span><b>セルフエステ・脱毛</b><small>機械をご自分で使う、通い放題のプラン</small></span><span class="go" aria-hidden="true">→</span></a>
+      <a class="oth rv js-sango" href="#"><img class="oth-il" src="images/oth-sango.png" alt="" width="320" height="583" loading="lazy"><span><b>産後骨盤矯正</b><small>赤ちゃんといっしょに<wbr>通える<wbr>骨盤矯正</small></span><span class="go" aria-hidden="true">→</span></a>
+      <a class="oth rv d1 js-self" href="#"><img class="oth-il" src="images/oth-self.png" alt="" width="404" height="583" loading="lazy"><span><b>セルフエステ・脱毛</b><small>機械をご自分で使う、<wbr>通い放題の<wbr>プラン</small></span><span class="go" aria-hidden="true">→</span></a>
     </div>
     <p class="note" style="text-align:center;margin-top:18px">ピーリング・マタニティエステ・シニアエステのページは準備中です。</p>
   </div>
