@@ -19,7 +19,7 @@ h1 .company-name{color:#075564;font-size:1.27em;white-space:nowrap}
 @media(max-width:760px){.copy p{font-size:16px;font-feature-settings:"palt"}.sp-break{display:inline}}
 @media(max-width:390px){.copy p{margin-inline:-3vw;letter-spacing:-.025em}}
 h1 .title-line{position:relative;display:inline-block;isolation:isolate}
-.title-line::before{content:"";position:absolute;z-index:-1;inset:auto .03em .06em -.06em;height:.48em;background:linear-gradient(90deg,rgba(136,208,214,.44),rgba(187,229,227,.48));transform-origin:left center;pointer-events:none}
+.title-line:last-child::before{content:"";position:absolute;z-index:-1;inset:auto .03em .06em -.06em;height:.48em;background:linear-gradient(90deg,rgba(136,208,214,.44),rgba(187,229,227,.48));transform-origin:left center;pointer-events:none}
 @media(prefers-reduced-motion:no-preference){
 .title-line::before{animation:title-band-in .9s cubic-bezier(.25,.65,.3,1) .12s both}
 .title-line:nth-of-type(2)::before{animation-delay:.36s}
