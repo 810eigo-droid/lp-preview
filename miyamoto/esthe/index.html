@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-C23C63" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-726F4D" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-C23C63 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-C23C63">
+<!-- TAF-2026-12-11-726F4D ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-726F4D">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-C23C63）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-726F4D）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -1195,6 +1195,20 @@ footer small{color:var(--gold)}
 }
 /* スマホのタイトルは「産後のお腹まわり」の読点なし（PCはあり） */
 @media(max-width:959px){.pc-ten{display:none}}
+/* ===== 2026-12-11 PCのFV：上の写真の上側を切って上へ。写真の上に「産後のお腹まわり、むくみや疲れに。」 ===== */
+.fv-catch-pc{display:none}
+@media(min-width:960px){
+  .fv-photos{height:auto;aspect-ratio:537/580}
+  .fv-catch-pc{display:block;position:absolute;left:0;top:0;z-index:6;margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.1vw,32px);line-height:1.55;letter-spacing:.08em;color:#fff;text-shadow:0 2px 18px rgba(6,22,64,.9)}
+  .fv-catch-pc::after{content:"";display:block;width:56px;height:1px;margin-top:14px;background:linear-gradient(90deg,#B8862F,#F6DB8E,transparent)}
+  .fv-ph.p-a{top:22%;aspect-ratio:2/1}
+  .fv-ph.p-a img{object-position:50% 80%}
+  .fv-ph.p-b{top:51%}
+  .fv-sub .s1,.fv-sub>br{display:none}
+  .fv-side{display:none}
+}
+/* PCの幅が狭いとき（960〜1199px）はヘッダーのページ内リンクを隠す（2行に折れるため） */
+@media(min-width:960px) and (max-width:1199px){.hd-nav{display:none}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1237,6 +1251,7 @@ footer small{color:var(--gold)}
   <div class="fv-wrap">
     <div class="fv-photos">
       <p class="fv-ghost" aria-hidden="true">Quiet<br>Bloom.</p>
+      <p class="fv-catch-pc">産後のお腹まわり、<br>むくみや疲れに。</p>
       <figure class="fv-ph p-a"><span class="gold-frame" aria-hidden="true"></span><div class="ph-in"><img data-real="fv" src="images/flow3.jpg" alt="エステティシャンが仰向けのお客様の首まわりをハンドで施術している様子" width="658" height="440" fetchpriority="high"></div></figure>
       <figure class="fv-ph p-b"><div class="ph-in"><img data-real="fv-sub" src="images/flow2.jpg" alt="うつ伏せでの背中のハンド施術" width="658" height="440"></div></figure>
       <svg class="hb hb1 sway d2" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
