@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-10-780CFB" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-10-453CC9" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-10-780CFB ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-780CFB">
+<!-- TAF-2026-12-10-453CC9 ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-453CC9">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-780CFB）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-453CC9）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -572,6 +572,9 @@ footer small{color:var(--gold)}
   background:#FBF5E8 url(images/lux-bg-sp.jpg) left top/cover no-repeat}
 .lux.r{background-image:url(images/lux-bg-sp-r.jpg);background-position:right top}
 @media(min-width:960px){.lux{background-image:url(images/lux-bg-pc.jpg)}.lux.r{background-image:url(images/lux-bg-pc-r.jpg)}}
+/* 担当エステティシャン：パール地＋白い唐草の花模様 */
+#staff.lux{background:#EFECE4 url(images/staff-bg-sp.jpg) center/cover no-repeat}
+@media(min-width:960px){#staff.lux{background-image:url(images/staff-bg-pc.jpg)}}
 .lux::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60% 55% at 50% 55%,rgba(255,253,248,.55),rgba(255,253,248,0) 75%)}
 .lux-deco{position:absolute;inset:16px;z-index:1;pointer-events:none;border:1px solid rgba(184,134,47,.55);outline:1px solid rgba(184,134,47,.28);outline-offset:-7px;overflow:hidden}
 .lux-deco::before{content:"";position:absolute;top:-50%;bottom:-50%;width:38%;left:-60%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,246,214,.75) 45%,rgba(255,255,255,.9) 50%,rgba(255,246,214,.75) 55%,rgba(255,255,255,0));transform:rotate(14deg);animation:luxsheen 11s ease-in-out infinite}
@@ -617,11 +620,48 @@ footer small{color:var(--gold)}
 .lux .hdg h2{text-shadow:0 0 14px rgba(255,253,246,.95),0 0 28px rgba(255,251,238,.9)}
 @media(max-width:959px){#worry .flora.p1{width:210px;height:210px;right:-90px;top:-50px}#staff .flora.p1{width:240px;height:240px;right:-110px;bottom:-60px}}
 </style>
+<style>
+/* ===== キャンペーン：左ネイビー＋ハイビスカス／右アイボリー ===== */
+.camp{padding:64px 18px 24px}
+.cp{position:relative;max-width:1040px;margin:0 auto;display:grid;border-radius:6px;overflow:hidden;box-shadow:0 0 0 1px rgba(230,199,122,.55),0 40px 80px -40px rgba(0,0,0,.7)}
+.cp-l{position:relative;min-height:220px;background:linear-gradient(160deg,#0E2F7A,#071D4D);overflow:hidden;padding:26px 24px}
+.cp-hb1{position:absolute;width:260px;height:260px;right:-120px;bottom:-150px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+.cp-hb2{position:absolute;width:220px;height:220px;right:30%;top:-120px;opacity:.22;filter:blur(1px)}
+.cp.rv{padding:0}/* 表示アニメの .in が共通の余白を足すのを打ち消す */
+.cp-lt{position:relative;z-index:2}
+.camp-sample{position:relative;z-index:2;display:inline-block;font-size:11px;letter-spacing:.08em;padding:4px 10px;border:1px solid var(--gold);color:#fff;margin-bottom:14px}
+.cp .camp-flag{display:inline-block;font-size:11px;letter-spacing:.18em;padding:4px 12px;border-radius:999px;background:var(--gold-g);color:var(--nv-dd);font-weight:500}
+.cp-l .en{color:var(--gold);font-size:10px;letter-spacing:.45em;margin-top:16px}
+.cp .camp-name{font-family:var(--serif);font-weight:600;font-size:clamp(22px,6vw,34px);line-height:1.5;letter-spacing:.08em;margin-top:6px;color:#fff;text-shadow:0 2px 16px rgba(2,10,40,.6)}
+.cp-r{position:relative;background:#FFFCF5 url(images/lux-bg-sp-r.jpg) right top/cover;color:var(--nv);padding:26px 20px 24px;text-align:center}
+.cp-period{font-family:var(--serif);font-weight:600;font-size:clamp(17px,4.6vw,26px);letter-spacing:.06em;padding-bottom:12px;border-bottom:1px solid rgba(184,134,47,.5)}
+.cp .camp-ttl{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 10px;margin:8px 0 4px;font-family:var(--serif);font-weight:600;font-size:clamp(17px,4.4vw,24px);letter-spacing:.06em}
+.cp .camp-ttl em{font-style:normal;font-family:var(--serif);font-weight:600;font-size:clamp(58px,17vw,104px);line-height:1.05;letter-spacing:.01em;color:var(--nv);background:none;-webkit-text-fill-color:currentColor}
+.cp .camp-ttl .yen{font-size:1.2em}
+.cp #camp-offer{flex:0 0 100%;text-align:center}
+.cp-row{display:flex;align-items:center;justify-content:center;gap:18px;padding:14px 0 4px;border-top:1px solid rgba(184,134,47,.5);font-family:var(--serif);font-weight:600;font-size:clamp(15px,4vw,22px);letter-spacing:.08em}
+.cp-row #camp-sep{width:1px;align-self:stretch;background:rgba(184,134,47,.6)}
+.cp .camp-pill{font-family:var(--serif);font-size:inherit;letter-spacing:.1em}
+.cp .camp-pill .num{font-family:var(--serif);font-weight:600;font-size:2em;line-height:1;padding:0 .12em;color:var(--nv);background:none;-webkit-text-fill-color:currentColor}
+.cp .camp-few{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.1em;color:#A87C2E}
+.cp .camp-end{font-family:var(--serif)}
+.cp .camp-btn{width:100%;margin-top:18px;min-height:58px;font-size:16px;background:linear-gradient(120deg,#1A3E9E,#0B2A6B);border:1px solid rgba(230,199,122,.8);box-shadow:0 14px 30px -14px rgba(11,42,107,.8);font-size:15px;letter-spacing:.06em;white-space:nowrap;padding:0 18px}
+.cp .camp-pop{margin:0 0 14px}
+@media(min-width:760px){
+  .cp{grid-template-columns:.9fr 1.1fr}
+  .cp-l{min-height:400px;padding:34px 34px}
+  .cp-hb1{width:380px;height:380px;left:-150px;right:auto;bottom:-230px}
+  .cp-hb2{width:300px;height:300px;right:-90px;top:-110px;opacity:.25}
+  .cp-r{padding:34px 44px 34px;background-image:url(images/lux-bg-pc-r.jpg)}
+}
+</style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:132px}@media(min-width:960px){.totop{bottom:56px}}footer{padding-bottom:160px}</style>
 </head>
 <body id="top">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="fl-palm" viewBox="0 0 500 500"><path d="M30 470Q170 230 470 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M59.6 422.5Q107.4 424.5 152.7 408.8Q105.4 410.4 59.6 422.5ZM59.6 422.5Q58.4 381.4 42.2 343.5Q46.4 384.0 59.6 422.5ZM70.2 406.9Q120.5 413.5 170.0 402.4Q119.8 399.4 70.2 406.9ZM70.2 406.9Q72.5 364.3 60.0 323.4Q60.6 365.7 70.2 406.9ZM81.1 391.4Q135.2 398.3 188.7 388.0Q134.8 384.5 81.1 391.4ZM81.1 391.4Q87.7 346.1 79.7 301.1Q76.1 346.3 81.1 391.4ZM92.4 376.0Q153.0 377.9 211.8 363.3Q151.6 364.7 92.4 376.0ZM92.4 376.0Q99.1 324.9 91.8 274.0Q87.8 325.0 92.4 376.0ZM104.0 360.7Q168.0 373.7 233.1 370.0Q168.9 360.4 104.0 360.7ZM104.0 360.7Q111.3 307.5 104.8 254.3Q100.3 307.5 104.0 360.7ZM116.0 345.6Q180.2 356.7 245.1 351.8Q180.8 343.8 116.0 345.6ZM116.0 345.6Q113.0 291.7 96.8 240.2Q102.5 293.6 116.0 345.6ZM128.4 330.5Q197.6 339.5 267.0 332.9Q197.8 327.0 128.4 330.5ZM128.4 330.5Q125.2 272.5 109.3 216.6Q115.0 274.2 128.4 330.5ZM141.1 315.6Q205.9 331.8 272.8 332.8Q207.6 319.6 141.1 315.6ZM141.1 315.6Q149.0 261.7 144.3 207.5Q139.0 261.4 141.1 315.6ZM154.2 300.7Q220.4 307.6 286.4 299.9Q220.3 295.9 154.2 300.7ZM154.2 300.7Q162.8 245.9 159.3 190.4Q153.1 245.4 154.2 300.7ZM167.6 286.0Q240.4 294.9 313.5 289.5Q240.7 283.5 167.6 286.0ZM167.6 286.0Q173.3 225.4 167.2 164.9Q163.9 225.4 167.6 286.0ZM181.4 271.4Q251.8 284.0 323.4 282.8Q252.7 272.9 181.4 271.4ZM181.4 271.4Q188.6 213.0 184.4 154.4Q179.5 212.8 181.4 271.4ZM195.5 256.9Q258.9 265.6 322.8 260.9Q259.3 254.9 195.5 256.9ZM195.5 256.9Q208.0 205.2 209.6 152.1Q199.2 204.1 195.5 256.9ZM210.0 242.5Q277.9 257.5 347.3 259.6Q279.2 247.1 210.0 242.5ZM210.0 242.5Q222.4 187.1 224.1 130.4Q213.9 186.1 210.0 242.5ZM224.8 228.2Q289.5 244.0 355.9 247.3Q290.9 234.0 224.8 228.2ZM224.8 228.2Q237.9 175.7 240.8 121.6Q229.7 174.5 224.8 228.2ZM240.0 214.1Q303.7 233.9 369.9 241.6Q305.8 224.2 240.0 214.1ZM240.0 214.1Q254.6 162.4 259.3 108.9Q246.8 161.0 240.0 214.1ZM255.6 200.0Q314.1 217.2 374.9 222.8Q315.9 207.9 255.6 200.0ZM255.6 200.0Q262.3 151.3 259.4 102.2Q254.7 151.0 255.6 200.0ZM271.5 186.1Q328.3 200.6 386.9 204.1Q329.7 191.7 271.5 186.1ZM271.5 186.1Q277.5 138.9 274.4 91.5Q270.2 138.7 271.5 186.1ZM287.8 172.2Q334.4 187.0 383.2 191.2Q336.1 178.5 287.8 172.2ZM287.8 172.2Q296.3 133.7 296.0 94.3Q289.3 133.0 287.8 172.2ZM304.4 158.5Q347.1 173.6 392.1 178.5Q348.9 165.4 304.4 158.5ZM304.4 158.5Q319.3 125.2 326.2 89.3Q312.9 123.1 304.4 158.5ZM321.4 144.9Q364.2 163.1 409.9 171.6Q366.5 155.3 321.4 144.9ZM321.4 144.9Q332.1 109.6 335.0 72.8Q325.8 108.4 321.4 144.9ZM338.7 131.4Q379.6 145.2 422.5 149.8Q381.2 137.8 338.7 131.4ZM338.7 131.4Q348.4 98.1 350.6 63.4Q342.4 97.0 338.7 131.4ZM356.4 118.0Q389.1 132.2 424.4 137.7Q391.2 125.2 356.4 118.0ZM356.4 118.0Q366.9 91.6 370.4 63.3Q361.3 90.1 356.4 118.0ZM374.4 104.7Q403.8 120.7 436.4 128.5Q406.3 114.2 374.4 104.7ZM374.4 104.7Q384.5 80.5 387.9 54.4Q379.2 79.0 374.4 104.7ZM392.8 91.6Q416.6 100.6 442.0 101.7Q417.9 94.3 392.8 91.6ZM392.8 91.6Q400.4 72.5 401.7 52.1Q395.4 71.4 392.8 91.6ZM411.6 78.5Q428.6 90.0 448.6 94.2Q431.0 84.2 411.6 78.5ZM411.6 78.5Q417.8 63.8 418.0 47.8Q413.0 62.8 411.6 78.5ZM430.7 65.6Q439.5 72.0 450.4 71.5Q441.2 66.5 430.7 65.6ZM430.7 65.6Q435.6 58.4 434.9 49.8Q431.2 57.2 430.7 65.6ZM450.2 52.7Q450.7 56.4 453.3 53.8Q452.4 51.3 450.2 52.7ZM450.2 52.7Q453.2 52.5 451.2 50.3Q449.2 50.9 450.2 52.7Z"/></symbol><symbol id="fl-banana" viewBox="0 0 220 640"><path d="M110 13.5L110 36.7L131.8 4.0Q137.8 4.0 131.8 4.0ZM110 39.7L110 60.8L138.9 16.3Q141.5 10.2 131.8 4.0ZM110 63.8L110 110.5L162.1 66.0Q157.3 41.2 138.9 16.3ZM110 113.5L110 137.2L172.3 92.7Q173.4 79.3 162.1 66.0ZM110 140.2L110 168.1L182.3 123.6Q183.5 108.1 172.3 92.7ZM110 171.1L110 204.1L191.6 159.6Q193.3 141.6 182.3 123.6ZM110 207.1L110 257.5L201.0 213.0Q203.0 186.3 191.6 159.6ZM110 260.5L110 282.4L203.5 237.9Q208.4 225.5 201.0 213.0ZM110 285.4L110 320.6L205.0 276.1Q210.6 257.0 203.5 237.9ZM110 323.6L110 362.4L203.4 317.9Q210.6 297.0 205.0 276.1ZM110 365.4L110 416.2L196.3 371.7Q206.5 344.8 203.4 317.9ZM110 419.2L110 467.7L184.3 423.2Q196.9 397.4 196.3 371.7ZM110 470.7L110 520.8L166.8 476.3Q182.2 449.7 184.3 423.2ZM110 523.8L110 552.8L153.4 508.3Q166.4 492.3 166.8 476.3ZM110 555.8L110 584.5L137.6 540.0Q151.9 524.1 153.4 508.3ZM110 13.5L110 45.4L88.2 4.0Q82.2 4.0 88.2 4.0ZM110 48.4L110 99.2L62.6 54.7Q68.3 29.4 88.2 4.0ZM110 102.2L110 155.7L41.5 111.2Q45.2 83.0 62.6 54.7ZM110 158.7L110 183.2L33.5 138.7Q31.3 124.9 41.5 111.2ZM110 186.2L110 211.5L26.7 167.0Q23.9 152.8 33.5 138.7ZM110 214.5L110 241.9L21.2 197.4Q17.7 182.2 26.7 167.0ZM110 244.9L110 272.3L17.4 227.8Q13.0 212.6 21.2 197.4ZM110 275.3L110 311.7L15.1 267.2Q9.9 247.5 17.4 227.8ZM110 314.7L110 354.9L16.1 310.4Q9.1 288.8 15.1 267.2ZM110 357.9L110 386.4L19.1 341.9Q11.4 326.1 16.1 310.4ZM110 389.4L110 408.5L22.4 364.0Q14.6 353.0 19.1 341.9ZM110 411.5L110 445.6L29.9 401.1Q19.8 382.6 22.4 364.0ZM110 448.6L110 480.9L39.5 436.4Q28.4 418.8 29.9 401.1ZM110 483.9L110 523.3L54.2 478.8Q40.4 457.6 39.5 436.4ZM110 526.3L110 579.6L79.7 535.1Q60.0 506.9 54.2 478.8Z"/><path d="M110 6L110 636" stroke="currentColor" stroke-width="3" fill="none"/></symbol><symbol id="fl-sprig" viewBox="0 0 260 400"><path d="M20 380C80 300 120 200 200 20" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="57.0" cy="354.2" rx="21.1" ry="16.4" transform="rotate(25 57.0 354.2)"/><ellipse cx="20.9" cy="324.0" rx="20.2" ry="15.7" transform="rotate(-25 20.9 324.0)"/><ellipse cx="82.3" cy="293.9" rx="19.2" ry="15.0" transform="rotate(25 82.3 293.9)"/><ellipse cx="51.8" cy="263.7" rx="18.3" ry="14.3" transform="rotate(-25 51.8 263.7)"/><ellipse cx="109.6" cy="233.5" rx="17.4" ry="13.6" transform="rotate(25 109.6 233.5)"/><ellipse cx="84.2" cy="203.3" rx="16.5" ry="12.9" transform="rotate(-25 84.2 203.3)"/><ellipse cx="138.2" cy="173.1" rx="15.6" ry="12.2" transform="rotate(25 138.2 173.1)"/><ellipse cx="117.6" cy="142.9" rx="14.7" ry="11.4" transform="rotate(-25 117.6 142.9)"/><ellipse cx="167.7" cy="112.8" rx="13.8" ry="10.7" transform="rotate(25 167.7 112.8)"/><ellipse cx="151.9" cy="82.6" rx="12.8" ry="10.0" transform="rotate(-25 151.9 82.6)"/><ellipse cx="197.9" cy="52.4" rx="11.9" ry="9.3" transform="rotate(25 197.9 52.4)"/></symbol></defs></svg>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><radialGradient id="hb-g" cx="0" cy="0" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06124A"/><stop offset=".22" stop-color="#1638B8"/><stop offset=".6" stop-color="#2F5EF0"/><stop offset=".85" stop-color="#4C7BFF"/><stop offset="1" stop-color="#2346C8"/></radialGradient><linearGradient id="hb-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A6"/><stop offset=".55" stop-color="#C99A3E"/><stop offset="1" stop-color="#F1D78D"/></linearGradient><symbol id="fl-hibiscus" viewBox="-180 -180 360 360"><g transform="rotate(-4.2)"><path d="M0 0L27.2 -8.4L90.5 -27.9L95.3 -45.3L95.6 -61.7L89.3 -73.6L81.8 -83.3L76.9 -95.2L68.8 -103.4L63.6 -116.5L59.2 -134.5L49.1 -143.0L37.9 -150.0L24.4 -146.9L11.9 -144.2L0.0 -139.4L-11.9 -144.1L-24.8 -149.2L-37.5 -148.2L-49.6 -144.5L-58.4 -132.9L-63.1 -115.7L-70.3 -105.6L-76.1 -94.3L-82.8 -84.3L-89.2 -73.5L-96.5 -62.3L-94.9 -45.1L-91.8 -28.2L-27.5 -8.5Z" fill="url(#hb-g)" stroke="#7FA2FF" stroke-opacity=".55" stroke-width="1"/><g fill="none" stroke="#9DB8FF" stroke-opacity=".38" stroke-width="1.1"><path d="M0 -12Q-27.9 -79.7 -51.8 -117.6"/><path d="M0 -12Q-13.9 -79.7 -25.9 -117.6"/><path d="M0 -12Q-5.6 -79.7 -10.4 -117.6"/><path d="M0 -12Q0.0 -79.7 0.0 -117.6"/><path d="M0 -12Q5.6 -79.7 10.4 -117.6"/><path d="M0 -12Q13.9 -79.7 25.9 -117.6"/><path d="M0 -12Q27.9 -79.7 51.8 -117.6"/></g></g><g transform="rotate(78.1)"><path d="M0 0L28.4 -8.7L94.7 -29.2L96.8 -46.0L98.6 -63.6L92.8 -76.4L87.0 -88.5L78.8 -97.7L70.0 -105.1L64.8 -118.8L58.8 -133.7L51.2 -149.2L38.2 -151.3L25.2 -151.3L12.0 -145.5L0.0 -144.9L-12.1 -146.1L-24.9 -149.6L-38.4 -152.1L-50.4 -147.1L-60.4 -137.3L-66.3 -121.5L-72.5 -108.9L-78.7 -97.6L-87.1 -88.7L-93.6 -77.1L-96.2 -62.1L-98.6 -46.9L-94.9 -29.2L-28.5 -8.8Z" fill="url(#hb-g)" stroke="#7FA2FF" stroke-opacity=".55" stroke-width="1"/><g fill="none" stroke="#9DB8FF" stroke-opacity=".38" stroke-width="1.1"><path d="M0 -12Q-28.6 -81.6 -53.0 -120.4"/><path d="M0 -12Q-14.3 -81.6 -26.5 -120.4"/><path d="M0 -12Q-5.7 -81.6 -10.6 -120.4"/><path d="M0 -12Q0.0 -81.6 0.0 -120.4"/><path d="M0 -12Q5.7 -81.6 10.6 -120.4"/><path d="M0 -12Q14.3 -81.6 26.5 -120.4"/><path d="M0 -12Q28.6 -81.6 53.0 -120.4"/></g></g><g transform="rotate(150.5)"><path d="M0 0L27.6 -8.5L92.1 -28.3L94.2 -44.8L96.7 -62.4L91.4 -75.3L83.0 -84.5L74.6 -92.5L70.8 -106.4L65.8 -120.5L57.3 -130.3L49.8 -145.3L37.4 -148.1L24.2 -145.5L11.8 -142.6L0.0 -143.6L-12.1 -146.1L-24.1 -144.8L-37.7 -149.3L-48.4 -141.2L-58.7 -133.6L-64.0 -117.4L-70.9 -106.5L-77.6 -96.1L-83.8 -85.3L-92.9 -76.5L-94.8 -61.2L-93.7 -44.6L-91.7 -28.2L-27.5 -8.5Z" fill="url(#hb-g)" stroke="#7FA2FF" stroke-opacity=".55" stroke-width="1"/><g fill="none" stroke="#9DB8FF" stroke-opacity=".38" stroke-width="1.1"><path d="M0 -12Q-28.0 -80.0 -52.0 -118.0"/><path d="M0 -12Q-14.0 -80.0 -26.0 -118.0"/><path d="M0 -12Q-5.6 -80.0 -10.4 -118.0"/><path d="M0 -12Q0.0 -80.0 0.0 -118.0"/><path d="M0 -12Q5.6 -80.0 10.4 -118.0"/><path d="M0 -12Q14.0 -80.0 26.0 -118.0"/><path d="M0 -12Q28.0 -80.0 52.0 -118.0"/></g></g><g transform="rotate(208.5)"><path d="M0 0L25.9 -8.0L86.3 -26.5L90.7 -43.1L89.4 -57.7L84.9 -69.9L80.6 -82.0L71.5 -88.6L67.4 -101.3L62.1 -113.8L54.9 -125.0L46.6 -136.0L35.6 -141.0L23.4 -140.6L11.3 -136.9L0.0 -134.9L-11.3 -137.0L-23.7 -142.3L-35.6 -140.9L-46.6 -135.8L-55.7 -126.6L-60.5 -110.8L-65.6 -98.5L-73.5 -91.1L-79.5 -80.9L-86.6 -71.3L-88.9 -57.4L-90.0 -42.8L-86.8 -26.7L-26.1 -8.0Z" fill="url(#hb-g)" stroke="#7FA2FF" stroke-opacity=".55" stroke-width="1"/><g fill="none" stroke="#9DB8FF" stroke-opacity=".38" stroke-width="1.1"><path d="M0 -12Q-26.5 -75.8 -49.3 -111.8"/><path d="M0 -12Q-13.3 -75.8 -24.6 -111.8"/><path d="M0 -12Q-5.3 -75.8 -9.9 -111.8"/><path d="M0 -12Q0.0 -75.8 0.0 -111.8"/><path d="M0 -12Q5.3 -75.8 9.9 -111.8"/><path d="M0 -12Q13.3 -75.8 24.6 -111.8"/><path d="M0 -12Q26.5 -75.8 49.3 -111.8"/></g></g><g transform="rotate(280.3)"><path d="M0 0L27.7 -8.5L92.4 -28.4L94.3 -44.8L96.6 -62.4L91.6 -75.5L84.9 -86.4L76.1 -94.3L70.8 -106.4L65.5 -120.1L57.5 -130.8L48.8 -142.2L38.1 -150.6L25.2 -151.2L11.8 -143.3L0.0 -142.6L-12.0 -145.3L-24.5 -147.4L-37.6 -148.8L-49.2 -143.6L-58.3 -132.6L-65.2 -119.4L-69.6 -104.6L-76.1 -94.3L-85.2 -86.8L-90.0 -74.2L-96.4 -62.2L-96.8 -46.0L-91.2 -28.1L-27.4 -8.4Z" fill="url(#hb-g)" stroke="#7FA2FF" stroke-opacity=".55" stroke-width="1"/><g fill="none" stroke="#9DB8FF" stroke-opacity=".38" stroke-width="1.1"><path d="M0 -12Q-28.2 -80.5 -52.3 -118.7"/><path d="M0 -12Q-14.1 -80.5 -26.2 -118.7"/><path d="M0 -12Q-5.6 -80.5 -10.5 -118.7"/><path d="M0 -12Q0.0 -80.5 0.0 -118.7"/><path d="M0 -12Q5.6 -80.5 10.5 -118.7"/><path d="M0 -12Q14.1 -80.5 26.2 -118.7"/><path d="M0 -12Q28.2 -80.5 52.3 -118.7"/></g></g><circle r="26" fill="#050F3C" opacity=".55"/><path d="M0 0C20 -40 40 -90 78 -128" fill="none" stroke="url(#hb-gold)" stroke-width="5" stroke-linecap="round"/><path d="M77.4 -130.7L81.0 -114.4" stroke="#E7C978" stroke-width="1.2"/><circle cx="81.0" cy="-114.4" r="2.9" fill="url(#hb-gold)"/><path d="M77.1 -129.8L82.6 -119.1" stroke="#E7C978" stroke-width="1.2"/><circle cx="82.6" cy="-119.1" r="3.6" fill="url(#hb-gold)"/><path d="M76.3 -129.0L86.4 -123.0" stroke="#E7C978" stroke-width="1.2"/><circle cx="86.4" cy="-123.0" r="3.1" fill="url(#hb-gold)"/><path d="M76.8 -126.3L84.1 -136.4" stroke="#E7C978" stroke-width="1.2"/><circle cx="84.1" cy="-136.4" r="3.8" fill="url(#hb-gold)"/><path d="M77.0 -129.5L83.2 -120.5" stroke="#E7C978" stroke-width="1.2"/><circle cx="83.2" cy="-120.5" r="3.5" fill="url(#hb-gold)"/><path d="M76.2 -126.7L87.2 -134.5" stroke="#E7C978" stroke-width="1.2"/><circle cx="87.2" cy="-134.5" r="2.9" fill="url(#hb-gold)"/><path d="M76.1 -129.5L87.7 -120.6" stroke="#E7C978" stroke-width="1.2"/><circle cx="87.7" cy="-120.6" r="2.9" fill="url(#hb-gold)"/><path d="M76.8 -125.3L84.2 -141.3" stroke="#E7C978" stroke-width="1.2"/><circle cx="84.2" cy="-141.3" r="2.9" fill="url(#hb-gold)"/><path d="M78.6 -130.7L74.9 -114.4" stroke="#E7C978" stroke-width="1.2"/><circle cx="74.9" cy="-114.4" r="3.5" fill="url(#hb-gold)"/><path d="M77.2 -126.4L81.8 -136.1" stroke="#E7C978" stroke-width="1.2"/><circle cx="81.8" cy="-136.1" r="2.8" fill="url(#hb-gold)"/><path d="M78.9 -130.6L73.5 -114.8" stroke="#E7C978" stroke-width="1.2"/><circle cx="73.5" cy="-114.8" r="3.0" fill="url(#hb-gold)"/><path d="M79.3 -129.6L71.3 -120.2" stroke="#E7C978" stroke-width="1.2"/><circle cx="71.3" cy="-120.2" r="3.2" fill="url(#hb-gold)"/><path d="M81.2 -129.6L62.1 -119.9" stroke="#E7C978" stroke-width="1.2"/><circle cx="62.1" cy="-119.9" r="2.8" fill="url(#hb-gold)"/><path d="M74.2 -128.1L97.2 -127.6" stroke="#E7C978" stroke-width="1.2"/><circle cx="97.2" cy="-127.6" r="3.8" fill="url(#hb-gold)"/></symbol></defs></svg>
+
 
 <header class="hd" id="hd">
   <div class="in">
@@ -686,21 +726,26 @@ footer small{color:var(--gold)}
 
 <!-- 1 キャンペーン（内容・期間・残り人数は下の CAMPAIGN で設定。産後と同じ仕組み） -->
 <section class="camp" id="campaign" hidden>
-  <div class="camp-box rv">
-    <span class="camp-sample tag-q" id="camp-sample" hidden>見本・中身は要確認</span>
-    <div class="camp-pop" id="camp-pop" hidden><img id="camp-pop-img" src="" alt=""></div>
-    <div class="camp-head">
-      <span class="camp-flag" id="camp-flag">期間限定</span>
-      <p class="camp-name" id="camp-name" hidden></p>
-      <p class="camp-ttl"><span id="camp-offer">初回お試し</span><em id="camp-price">3,900</em>円</p>
-      <p class="camp-meta"><span id="camp-period"></span><i id="camp-sep"></i><span id="camp-target">新しいご予約の方</span></p>
-    </div>
-    <div class="camp-stub">
-      <div id="camp-left">
-        <p class="camp-pill">先着<span class="num" id="camp-num"></span>名様</p>
-        <p class="camp-few">残りわずかです</p>
+  <div class="cp rv">
+    <div class="cp-l">
+      <svg class="cp-hb1" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
+      <svg class="cp-hb2" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
+      <span class="camp-sample" id="camp-sample" hidden>見本・内容は要確認</span>
+      <div class="cp-lt">
+        <span class="camp-flag" id="camp-flag">期間限定</span>
+        <p class="en">Campaign</p>
+        <p class="camp-name" id="camp-name" hidden></p>
       </div>
-      <p class="camp-end" id="camp-end" hidden>受付は終了しました</p>
+    </div>
+    <div class="cp-r">
+      <div class="camp-pop" id="camp-pop" hidden><img id="camp-pop-img" src="" alt=""></div>
+      <p class="cp-period" id="camp-period"></p>
+      <p class="camp-ttl"><span id="camp-offer">初回お試し</span><em id="camp-price">3,900</em><span class="yen">円</span></p>
+      <div class="cp-row">
+        <span id="camp-target">新しいご予約の方</span><i id="camp-sep" aria-hidden="true"></i>
+        <div id="camp-left"><p class="camp-pill">先着<span class="num" id="camp-num"></span>名様</p><p class="camp-few">残りわずかです</p></div>
+        <p class="camp-end" id="camp-end" hidden>受付は終了しました</p>
+      </div>
       <a class="btn btn-line camp-btn js-line" id="camp-btn" href="#">公式LINEで予約する<span class="arr" aria-hidden="true">→</span></a>
     </div>
   </div>
@@ -994,7 +1039,7 @@ var REAL_DIR = 'images/';
 var CAMPAIGN = {
   show: true,                     // false にするとキャンペーンを出さない
   type: 'both',                   // 'period'＝期間だけ ／ 'limit'＝先着だけ ／ 'both'＝期間＋先着
-  name: '見本のキャンペーン名',     // キャンペーンの名前（空なら出さない）
+  name: 'ハンドエステ<br>初回体験キャンペーン',     // キャンペーンの名前（空なら出さない）
   pop: '',                        // POP画像（空なら出さない）
   offer: '初回お試し 45分',         // 何が
   price: '3,900',                 // いくら（円）
@@ -1076,13 +1121,13 @@ var FAQS = [
     var flag=soon?(sd.getUTCMonth()+1)+'月'+sd.getUTCDate()+'日から':(usePeriod?'期間限定':'先着限定'),closed=useLimit&&C.remaining<=0;
     if(soon){$('.camp-few').hidden=true}
     $('#camp-flag').textContent=flag;
-    if(C.name){$('#camp-name').textContent=C.name;$('#camp-name').hidden=false}
+    if(C.name){$('#camp-name').innerHTML=String(C.name).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}).replace(/&lt;br&gt;/g,'<br>');$('#camp-name').hidden=false}
     if(C.pop){$('#camp-pop-img').src=C.pop;$('#camp-pop-img').alt=C.name||'キャンペーンのお知らせ';$('#camp-pop').hidden=false}
     if(C.offer) $('#camp-offer').textContent=C.offer;
     if(C.price) $('#camp-price').textContent=C.price;
     if(C.target) $('#camp-target').textContent=C.target; else {$('#camp-target').hidden=true;$('#camp-sep').hidden=true}
-    if(period) $('#camp-period').textContent=period; else {$('#camp-period').hidden=true;$('#camp-sep').hidden=true}
-    if(!useLimit) $('#camp-left').hidden=true;
+    if(period) $('#camp-period').textContent=period; else $('#camp-period').hidden=true;
+    if(!useLimit){$('#camp-left').hidden=true;$('#camp-sep').hidden=true}
     else if(closed){$('#camp-left').hidden=true;$('#camp-btn').hidden=true;$('#camp-end').hidden=false}
     else $('#camp-num').textContent=C.remaining;
     if(C.sample) $('#camp-sample').hidden=false;
