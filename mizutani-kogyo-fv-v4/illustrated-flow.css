@@ -6,5 +6,14 @@
 #flow li:nth-child(2){--slice:33.333333%}#flow li:nth-child(3){--slice:66.666667%}#flow li:nth-child(4){--slice:100%}
 #flow .flow-number{display:flex;gap:9px;align-items:center;margin:12px 0 4px;color:#087883;font:600 22px Georgia,serif}#flow .flow-number::after{content:"";width:44px;height:1px;background:#65bfc1}
 #flow h4{margin:0 0 6px;font:700 clamp(17px,1.7vw,25px)/1.45 "Yu Mincho",serif}#flow li p{font-size:15px;line-height:1.75;padding-right:16px}
-@media(max-width:760px){#flow .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}#flow li p{padding-right:0;font-size:14px}#flow .flow-number{font-size:18px}}
-@media(max-width:359px){#flow .steps{grid-template-columns:1fr}#flow .steps li::before{width:min(100%,250px)}}
+@media(max-width:760px){
+#flow .steps{--step-offset:clamp(5px,1.8vw,11px);grid-template-columns:minmax(0,1fr);gap:24px}
+#flow .steps li{box-sizing:border-box;width:calc(100% - 3 * var(--step-offset));max-width:510px;margin-left:calc(var(--step-index,0) * var(--step-offset));padding:12px 14px 18px;border:1px solid #d4e6e4;border-radius:12px;background:white;box-shadow:0 4px 16px #19495609}
+#flow .steps li:nth-child(2){--step-index:1}
+#flow .steps li:nth-child(3){--step-index:2}
+#flow .steps li:nth-child(4){--step-index:3}
+#flow .steps li::before{width:100%}
+#flow .flow-number{font-size:19px}
+#flow h4{font-size:21px}
+#flow li p{padding-right:0;font-size:16px;line-height:1.75}
+}
