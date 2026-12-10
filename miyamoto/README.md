@@ -35,7 +35,8 @@
   - 目印：TAF-2026-12-09-AC8796
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
 - エステ／リラクゼーション（ページ名の案「ハンドエステ・リラクゼーション」）V1（2026-12-10）：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
-  - デザインA「温もりのスパ」：モカ #6E5544・シャンパンゴールド #B8955A・サンド #F3ECE3・明朝（Shippori Mincho B1）。大村さんの選択待ちの間、おすすめのAで仮に進めた
+  - 2026-12-10 トンマナを「ネイビー×ボタニカル」に変更（大村さんの参考画像から）：ネイビー #002866・セージ #A9C58A・ミント #CFE3C0・白文字。正本は taf-client `clients/miyamoto-esthe/drafts/esthe/tonmana-navy-botanical.md`（ChatGPT 用の画像の指示文つき）。植物の枠（leaf1〜3）・FV（fv.jpg）は大村さんの ChatGPT 画像待ち
+  - 前の案（A 温もりのスパ・モカ×シャンパンゴールド）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/esthe-a-mocha/
   - 確認シートの回答（12/10・エステスタッフ記入）を反映：モニター募集は外した・予約は公式LINE→電話（ネット予約なし）・紹介はあさみさんだけ・お声とビフォーアフターはそのまま
   - キャンペーンの枠：産後と同じ CAMPAIGN（見本を表示中・sample: true で「見本・中身は要確認」の札）
   - 下の方に「女性スタッフによる脱毛（女性専用）」の料金表を控えめに
