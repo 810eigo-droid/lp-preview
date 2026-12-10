@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-726F4D" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-77875E" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-726F4D ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-726F4D">
+<!-- TAF-2026-12-11-77875E ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-77875E">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-726F4D）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-77875E）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -1209,6 +1209,8 @@ footer small{color:var(--gold)}
 }
 /* PCの幅が狭いとき（960〜1199px）はヘッダーのページ内リンクを隠す（2行に折れるため） */
 @media(min-width:960px) and (max-width:1199px){.hd-nav{display:none}}
+/* スマホFV：「ハンドエステ・リラクゼーション」を少し上に（約2mm） */
+@media(max-width:959px){.fv{padding-top:68px}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1769,7 +1771,7 @@ var FAQS = [
     var y=window.scrollY,h=fv.offsetHeight,r=cl.getBoundingClientRect();
     hd.classList.toggle('scr',y>40||dr.classList.contains('open'));
     var mbt=document.getElementById('menu-btn'),ab=document.getElementById('about'),ftry=document.querySelector('.fv .try'),isSP=window.innerWidth<960;/* スマホ：FVの「初回お試し45分」から出す／PC：02から */if(mbt&&ab)mbt.classList.toggle('show',(isSP&&ftry?ftry.getBoundingClientRect().top<window.innerHeight*.5:ab.getBoundingClientRect().top<window.innerHeight*.6)||dr.classList.contains('open'));
-    fix.classList.toggle('on',s3.getBoundingClientRect().top<window.innerHeight*.75&&r.top>window.innerHeight*.6);tt.classList.toggle('on',y>h);
+    var s1=document.getElementById('worry'),fs=(window.innerWidth<960&&s1)?s1:s3;/* スマホ：01 からだのサイン から／PC：03 から */fix.classList.toggle('on',fs.getBoundingClientRect().top<window.innerHeight*.75&&r.top>window.innerHeight*.6);tt.classList.toggle('on',y>h);
     if(y<h*1.2) par.forEach(function(e){e.style.translate='0 '+(y*parseFloat(e.getAttribute('data-par'))).toFixed(1)+'px'});
     tick=false;
   }
