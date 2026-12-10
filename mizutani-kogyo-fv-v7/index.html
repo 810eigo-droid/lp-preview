@@ -294,7 +294,8 @@ html { scroll-padding-bottom: var(--bar-space); }
  .hero .water-badges li::before { background:linear-gradient(145deg,#f5fcff,#bde7fc); border-color:#80b7d3; }
  .hero .water-badges li:nth-child(2)::before { background:linear-gradient(145deg,#f4faff,#c4defb); }
  .hero .water-badges li:nth-child(3)::before { background:linear-gradient(145deg,#f6fdff,#b9e8f1); }
- .hero.v5 .scene::before { content:""; position:absolute; z-index:1; inset:auto 0 0; height:23%; background:linear-gradient(174deg,transparent 47%,#088b93 48% 55%,#fff 56% 60%,#bdebf0 61% 68%,transparent 69%); }
+ .hero.v5 .scene::before { content:none; }
+ .hero.v5 .scene .front-ribbon, .hero.v5 .scene .rear-paper { display:none; }
  .hero.v5 .copy > .label { font-size:14px; }
  .hero.v5 .label .trade { padding:.13em .45em; border-radius:3px; background:#d9efeb; }
 }
