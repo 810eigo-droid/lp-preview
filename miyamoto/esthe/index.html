@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-33AD2E" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-50B323" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-33AD2E ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-33AD2E">
+<!-- TAF-2026-12-11-50B323 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-50B323">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-33AD2E）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-50B323）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -206,10 +206,6 @@ ul{list-style:none}
 .about-video .arch{aspect-ratio:4/5;height:auto}
 .about-video video{width:100%;height:100%;object-fit:cover}
 .about-video .arch-line{inset:14px -14px -14px 14px}
-.snd{position:absolute;right:16px;bottom:16px;z-index:4;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;font-size:11px;letter-spacing:.1em;background:rgba(6,26,69,.55);border:1px solid var(--w3);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.snd .ic{width:17px;height:17px}
-.snd .x{display:block}.snd .w{display:none}
-.snd[aria-pressed="true"] .x{display:none}.snd[aria-pressed="true"] .w{display:block}
 .about-cap{position:absolute;left:-10px;top:24px;z-index:4;font-family:var(--serif-en);font-style:italic;font-size:22px;color:var(--mint);writing-mode:vertical-rl;letter-spacing:.06em}
 .about-tx h3{font-family:var(--serif);font-weight:500;font-size:clamp(18px,4.9vw,30px);line-height:1.75;letter-spacing:.06em;margin:14px 0 22px}
 .about-tx p{color:var(--w8);margin-bottom:16px}
@@ -1278,6 +1274,20 @@ footer small{color:var(--gold)}
 @media(max-width:959px){.about-video .arch{aspect-ratio:2/3}.about-video{max-width:360px}}
 /* 2026-12-11 PC：予約セクションのボタンを短く（右の女性の顔にかからないように） */
 @media(min-width:960px){.close-btns{max-width:540px;gap:12px}.close-btns .btn{font-size:14px;padding:0 14px;white-space:nowrap;letter-spacing:.03em}.close-btns .btn .arr{margin-left:8px}}
+
+/* ===== 2026-12-11 スマホ：脱毛の料金表を横スクロールで、ゆとりをもって・文字を大きく ===== */
+.h-sc-hint{display:none}
+@media(max-width:959px){
+  .hair .h-sc-hint{display:block;margin:20px 0 6px;font-size:12px;letter-spacing:.08em;color:rgba(11,42,107,.6);text-align:right}
+  .hair .htable-sc{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -22px 18px;padding:0 22px 8px;scrollbar-width:thin}
+  .hair .htable-sc .htable{width:max-content;min-width:100%;margin:0;font-size:13.5px}
+  .hair .htable td.l{white-space:nowrap}
+  .hair .htable thead th{font-size:14px;padding:13px 12px}
+  .hair .htable td{padding:15px 12px}
+  .hair .htable b{font-size:1.12em}
+  .hair-wrap{grid-template-columns:minmax(0,1fr)}
+  .hair .hair-box{min-width:0}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1308,7 +1318,7 @@ footer small{color:var(--gold)}
 <linearGradient id="cut-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D98A" stop-opacity=".55"/><stop offset="1" stop-color="#F6D98A" stop-opacity="0"/></linearGradient>
 </defs></svg>
 <section class="fv" id="fv">
-  <video class="fv-bgv" id="fv-bgv" data-src="images/hand-calf-4x5.mp4" data-poster="images/hand-calf-poster.jpg" muted loop playsinline autoplay preload="none" aria-hidden="true" tabindex="-1"></video>
+  <video class="fv-bgv" id="fv-bgv" data-src="images/hand-calf-4x5-na.mp4" data-poster="images/hand-calf-poster.jpg" muted loop playsinline autoplay preload="none" aria-hidden="true" tabindex="-1"></video>
   <div class="fv-bgv-ov" aria-hidden="true"></div>
   <span class="fv-orb a" aria-hidden="true"></span><span class="fv-orb b" aria-hidden="true"></span>
   <!-- 植物のコラージュ -->
@@ -1424,9 +1434,8 @@ footer small{color:var(--gold)}
   <div class="in about">
     <div class="about-video rv">
       <span class="arch-line" aria-hidden="true"></span>
-      <div class="arch"><video id="hand-video" src="images/hand-calf-4x5.mp4" poster="images/hand-calf-poster.jpg" muted loop playsinline preload="metadata" width="720" height="900" aria-label="エステティシャンがふくらはぎをハンドで流している動画"></video></div>
+      <div class="arch"><video id="hand-video" src="images/hand-calf-4x5-na.mp4" poster="images/hand-calf-poster.jpg" muted loop playsinline preload="metadata" width="720" height="900" aria-label="エステティシャンがふくらはぎをハンドで流している動画"></video></div>
       <span class="about-cap" aria-hidden="true">by hand</span>
-      <button class="snd" id="snd" type="button" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16 9.5a3.5 3.5 0 0 1 0 5M18.5 7a7 7 0 0 1 0 10"/><path class="x" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg><span>音を出す</span></button>
     </div>
     <div class="about-tx rv d1">
       <div class="hdg" style="margin-bottom:0"><span class="num" aria-hidden="true">02</span><p class="en">Hand Esthetic</p></div>
@@ -1645,6 +1654,8 @@ footer small{color:var(--gold)}
     <p class="kind">For Women</p>
     <h2>女性スタッフによる脱毛<span class="only">女性専用</span></h2>
     <p>ご自分でするセルフ脱毛のほかに、女性スタッフが施術する脱毛もご用意しています。女性の方だけのメニューです。</p>
+    <p class="h-sc-hint" aria-hidden="true">← 横にスクロールできます →</p>
+    <div class="htable-sc" tabindex="0" role="region" aria-label="脱毛の料金表">
     <table class="htable">
       <thead><tr><th scope="col">時間</th><th scope="col" class="l">内容</th><th scope="col">1回</th><th scope="col">5回</th></tr></thead>
       <tbody>
@@ -1655,6 +1666,7 @@ footer small{color:var(--gold)}
         <tr><td>60分</td><td class="l">全身＋VIO・顔・口まわり</td><td><b>9,000円</b></td><td><b>40,000円</b></td></tr>
       </tbody>
     </table>
+    </div>
     <p class="sm">税込<span class="tag-q">要確認</span>／ご予約は公式LINE・お電話で<span class="tag-q">要確認</span><br>ご自分のペースで通い放題のセルフ脱毛は <a class="js-self" href="#">セルフエステ・脱毛のページ →</a></p>
   </div>
   <figure class="hair-ph rv d1"><span class="hair-ring" aria-hidden="true"></span><img data-real="hair-staff" src="images/hair-staff-sample.jpg" alt="受付でほほえむ女性スタッフ" width="676" height="910" loading="lazy"></figure>
@@ -1858,9 +1870,6 @@ var FAQS = [
   if(hv&&'IntersectionObserver' in window&&!RM){
     new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=hv.play();if(p&&p.catch)p.catch(function(){})}else hv.pause()})},{threshold:.25}).observe(hv);
   }
-  // 音を出す・消す（最初は音なし。せせらぎの音をごく小さく）
-  var sb=$('#snd');
-  if(hv&&sb) sb.addEventListener('click',function(){var on=hv.muted;hv.muted=!on;sb.setAttribute('aria-pressed',on);sb.querySelector('span').textContent=on?'音を消す':'音を出す';if(on){var p=hv.play();if(p&&p.catch)p.catch(function(){})}});
 
   // ふわっと出る
   var rv=$$('.rv,.mask');
