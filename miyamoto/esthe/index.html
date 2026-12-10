@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-10-82075F" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-C69640" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-10-82075F ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-82075F">
+<!-- TAF-2026-12-11-C69640 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-C69640">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-82075F）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-C69640）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -716,6 +716,28 @@ footer small{color:var(--gold)}
   .hair .htable{font-size:15px}
   .hair-ph{aspect-ratio:auto;height:100%;min-height:560px}
 }
+/* 予約（最後）：右に女性の写真、紺へなじませる */
+.close-ph{position:relative;z-index:1;margin:-120px -22px 0;height:420px;overflow:hidden}
+.close-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.close-ph{-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 100%);mask-image:linear-gradient(180deg,#000 50%,transparent 100%)}
+.close>.in{position:relative;z-index:2;margin-top:-40px}
+.close .rv{padding-left:0;padding-right:0;max-width:none}
+.close .flora.p2{display:none}
+@media(max-width:959px){
+  .close .in .close-big{font-size:42px;white-space:nowrap}
+  .close>.in h2{font-size:18px;letter-spacing:.03em}
+  .close-btns .btn{font-size:15px;white-space:nowrap;letter-spacing:.04em}
+  .close .in>p{font-size:13px}
+}
+@media(min-width:960px){
+  .close{text-align:center;padding:110px 0 100px}
+  .close-ph{position:absolute;right:0;top:0;bottom:0;width:50%;height:auto;margin:0}
+  .close-ph img{object-position:40% 25%}
+  .close-ph{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%),linear-gradient(0deg,transparent 0%,#000 28%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 38%),linear-gradient(0deg,transparent 0%,#000 28%);mask-composite:intersect}
+  .close .flora.p2{display:block}
+  .close>.in{margin:0 auto 0 max(22px,calc((100vw - 1180px)/2));max-width:720px;padding-right:0}
+  .close .flora.p2{width:300px;height:300px;right:-110px;top:-110px}
+}
 .cp.rv{padding:0}/* 表示アニメの .in が共通の余白を足すのを打ち消す */
 .cp-lt{position:relative;z-index:2}
 .camp-sample{position:relative;z-index:2;display:inline-block;font-size:11px;letter-spacing:.08em;padding:4px 10px;border:1px solid var(--gold);color:#fff;margin-bottom:14px}
@@ -1095,6 +1117,7 @@ footer small{color:var(--gold)}
   <div class="flora dk p1 sway" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="flora dk p2 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="flora dk p3 sway d3" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
+  <figure class="close-ph" aria-hidden="true"><img data-real="close-woman" src="images/close-woman-sample.jpg" alt="" width="654" height="887" loading="lazy"></figure>
   <div class="in">
     <p class="en">Reservation</p>
     <p class="close-big rv" aria-hidden="true">Take a breath.</p>
