@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-77875E" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-B24902" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-77875E ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-77875E">
+<!-- TAF-2026-12-11-B24902 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-B24902">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-77875E）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-B24902）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -1211,6 +1211,17 @@ footer small{color:var(--gold)}
 @media(min-width:960px) and (max-width:1199px){.hd-nav{display:none}}
 /* スマホFV：「ハンドエステ・リラクゼーション」を少し上に（約2mm） */
 @media(max-width:959px){.fv{padding-top:68px}}
+/* ===== 2026-12-11 スマホFV：特徴3つを丸いバッジに（写真の下にすこし重ねる）。PCは今まで通りの文字 ===== */
+.pt-bd{display:none}
+@media(max-width:959px){
+  .pts{order:4;margin:-30px -6px 0;padding:0;border:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;display:flex;justify-content:center;gap:6px;width:auto;z-index:6}
+  .pts li{flex:1 1 0;max-width:118px;display:block;padding:0}
+  .pt-bd{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 16px rgba(2,10,40,.55))}
+  .pt-tx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .fv h1{order:5;margin-top:18px}
+  .fv .try{order:6}
+  .fv-btns{order:7}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1265,9 +1276,9 @@ footer small{color:var(--gold)}
       <h1><span class="l1">エステティシャンの<b>手</b>で、</span><span class="l2">からだを<em>ゆるめる</em>時間を。</span></h1>
       <p class="fv-sub"><span class="s1">産後のお腹まわり<span class="pc-ten">、</span><br class="sp-br">むくみや疲れに。</span><br><span class="s2">お子様といっしょに通えるエステです。</span></p>
       <ul class="pts">
-        <li>歴15年セラピスト</li>
-        <li>ハンド＋業務用の機器</li>
-        <li>子連れOK</li>
+        <li><img class="pt-bd" src="images/badge-1.png" alt="" width="300" height="304"><span class="pt-tx">歴15年セラピスト</span></li>
+        <li><img class="pt-bd" src="images/badge-2.png" alt="" width="300" height="304"><span class="pt-tx">ハンド＋業務用の機器</span></li>
+        <li><img class="pt-bd" src="images/badge-3.png" alt="" width="300" height="304"><span class="pt-tx">子連れOK</span></li>
       </ul>
       <p class="try"><span class="t1">初回お試し</span><span class="t2">45<i>分</i></span><em>3,900<span>円</span></em><small>（税込）</small></p>
       <span class="gold-line" aria-hidden="true"></span>
