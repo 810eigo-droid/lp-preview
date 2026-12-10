@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-B24902" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-142B0A" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-B24902 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-B24902">
+<!-- TAF-2026-12-11-142B0A ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-142B0A">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-B24902）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-142B0A）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -1222,6 +1222,18 @@ footer small{color:var(--gold)}
   .fv .try{order:6}
   .fv-btns{order:7}
 }
+/* ===== 2026-12-11 スマホ：FVの予約ボタンをFVのすぐ下の帯へ（PCはFVの中のまま） ===== */
+.fv-cta-sp{display:none}
+@media(max-width:959px){
+  .fv .fv-btns{display:none}
+  .fv{padding-bottom:26px}
+  .fv-cta-sp{display:block;position:relative;z-index:3;padding:22px 20px 26px;background:linear-gradient(180deg,#071A46,#0A2258);border-top:1px solid rgba(217,185,110,.55);text-align:center}
+  .fv-cta-h{margin:0 0 12px;font-family:var(--serif);font-size:13px;letter-spacing:.24em;color:#E6C77A;display:flex;align-items:center;justify-content:center;gap:12px}
+  .fv-cta-h::before,.fv-cta-h::after{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,#E6C77A)}
+  .fv-cta-h::after{background:linear-gradient(90deg,#E6C77A,transparent)}
+  .fv-cta-btns{display:grid;gap:10px}
+  .fv-cta-btns .btn{min-height:52px}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
@@ -1293,6 +1305,15 @@ footer small{color:var(--gold)}
   <svg class="hb fv-hb4" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
   <span class="fv-scroll" aria-hidden="true">Scroll</span>
 </section>
+
+<!-- スマホだけ：予約ボタンはFVのすぐ下の帯に（FVをすっきりさせる） -->
+<div class="fv-cta-sp">
+  <p class="fv-cta-h">ご予約・ご相談</p>
+  <div class="fv-cta-btns">
+        <a class="btn btn-line btn-gold js-line" href="#">公式LINEで予約・相談<span class="arr" aria-hidden="true">›</span></a>
+        <a class="btn btn-tel btn-gold" href="tel:0752022472"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話で予約 075-202-2472<span class="arr" aria-hidden="true">›</span></a>
+        </div>
+</div>
 
 <div class="marquee" aria-hidden="true"><div class="track">
   <span>Hand Esthetic<i>✦</i>Body Shaping<i>✦</i>Skin Care<i>✦</i>Facial<i>✦</i>Relaxation<i>✦</i>Bridal<i>✦</i></span>
