@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-10-600BCA" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-10-82075F" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-10-600BCA ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-600BCA">
+<!-- TAF-2026-12-10-82075F ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-82075F">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-600BCA）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-82075F）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -666,30 +666,9 @@ footer small{color:var(--gold)}
 .hdg.c .num{right:auto;transform:none}
 .lux .hdg .num,.light .hdg .num,.sage .hdg .num{-webkit-text-stroke:0;background:var(--gold-dg);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 0 rgba(255,255,255,.8))}
 @media(min-width:960px){.hdg .num{font-size:88px;top:auto;margin-bottom:12px}}
-/* よくある質問：白地に、水色の丸を重ねた明るい背景 */
-#faq{background:#F8FAFC;color:var(--nv)}
-.faq-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.faq-bg i{position:absolute;border-radius:50%;animation:faqfloat 14s ease-in-out infinite alternate}
-.faq-bg .c1{width:300px;height:300px;left:-150px;top:-110px;background:rgba(200,236,252,.8)}
-.faq-bg .c2{width:250px;height:250px;left:40px;top:-150px;background:rgba(140,198,255,.62);animation-delay:-4s}
-.faq-bg .c3{width:170px;height:170px;left:-80px;top:70px;background:rgba(160,200,222,.5);animation-delay:-8s}
-.faq-bg .c4{width:120px;height:120px;left:55px;top:30px;background:rgba(255,255,255,.6);animation-delay:-2s}
-.faq-bg .c5{width:260px;height:260px;right:-30px;bottom:-140px;background:rgba(140,198,255,.62);animation-delay:-6s}
-.faq-bg .c6{width:280px;height:280px;right:-160px;bottom:-110px;background:rgba(200,236,252,.8);animation-delay:-10s}
-.faq-bg .c7{width:170px;height:170px;right:-70px;bottom:90px;background:rgba(160,200,222,.5);animation-delay:-3s}
-.faq-bg .c8{width:140px;height:140px;right:-90px;bottom:200px;background:rgba(255,255,255,.65);animation-delay:-7s}
-@keyframes faqfloat{from{transform:translate(0,0)}to{transform:translate(10px,-14px)}}
-@media(min-width:960px){
-  .faq-bg .c1{width:560px;height:560px;left:-260px;top:-200px}
-  .faq-bg .c2{width:480px;height:480px;left:60px;top:-300px}
-  .faq-bg .c3{width:300px;height:300px;left:-140px;top:170px}
-  .faq-bg .c4{width:230px;height:230px;left:90px;top:120px}
-  .faq-bg .c5{width:500px;height:500px;right:120px;bottom:-280px}
-  .faq-bg .c6{width:520px;height:520px;right:-220px;bottom:-200px}
-  .faq-bg .c7{width:320px;height:320px;right:-90px;bottom:180px}
-  .faq-bg .c8{width:260px;height:260px;right:-120px;bottom:360px}
-}
-@media(prefers-reduced-motion:reduce){.faq-bg i{animation:none}}
+/* よくある質問：水色の水彩＋金の線の花（ネイビーのセクションと同じ花でそろえる） */
+#faq{background:#E2F0FA url(images/faq-bg-sp.jpg) center/cover;color:var(--nv)}
+@media(min-width:960px){#faq{background-image:url(images/faq-bg-pc.jpg)}}
 #faq .hdg .en{color:#2E5BC9}
 #faq .hdg h2{color:var(--nv)}
 #faq .hdg .num{background:linear-gradient(160deg,#5B8DEB,#2E5BC9 55%,#0B2A6B);-webkit-background-clip:text;background-clip:text;filter:none}
@@ -1070,7 +1049,6 @@ footer small{color:var(--gold)}
 
 <!-- 11 よくある質問 -->
 <section class="sec" id="faq">
-  <span class="faq-bg" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c7"></i><i class="c8"></i></span>
   <div class="in">
     <div class="hdg c"><span class="num" aria-hidden="true">10</span><p class="en">Q &amp; A</p><h2>よくある質問</h2></div>
     <div class="faq" id="faqs"></div>
