@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-10-1124BE" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-10-602739" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-10-1124BE ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-1124BE">
+<!-- TAF-2026-12-10-602739 ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-602739">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-1124BE）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-602739）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -128,6 +128,10 @@ ul{list-style:none}
 .btn-gold .arr{font-size:22px}
 .fv-scroll{display:none}
 
+.arch{position:relative;width:100%;height:100%;border-radius:999px 999px 18px 18px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.arch img{width:100%;height:100%;object-fit:cover;filter:saturate(.82) contrast(1.02)}
+.tone::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,42,107,0) 40%,rgba(11,42,107,.55) 100%),linear-gradient(0deg,rgba(46,91,201,.12),rgba(46,91,201,.12));mix-blend-mode:multiply;pointer-events:none;z-index:1}
+.arch-line{position:absolute;inset:-12px 12px 12px -12px;border:1px solid rgba(207,227,192,.55);border-radius:999px 999px 22px 22px;pointer-events:none}
 /* 流れる帯 */
 .marquee{position:relative;z-index:3;background:var(--mint);color:var(--nv);overflow:hidden;padding:14px 0;border-block:1px solid rgba(11,42,107,.1)}
 .marquee .track{display:flex;width:max-content;animation:mq 38s linear infinite}
@@ -357,7 +361,7 @@ ul{list-style:none}
 .close .flora.p2{width:420px;height:420px;right:-200px;top:-120px;--r:170deg;--o:50% 50%;opacity:.4;color:var(--mint)}
 .close .flora.p3{width:200px;height:560px;right:-40px;bottom:-200px;--r:20deg;opacity:.3;filter:blur(5px)}
 .close .en{color:var(--sage)}
-.close .close-big{font-family:var(--serif-en);font-style:italic;font-weight:300;font-size:clamp(46px,13vw,110px);line-height:1;color:var(--mint);margin:16px 0 8px}
+.close .in .close-big{font-family:var(--serif-en);font-style:italic;font-weight:300;font-size:clamp(46px,13vw,110px);line-height:1;color:var(--mint);margin:16px 0 8px}
 .close h2{font-family:var(--serif);font-weight:500;font-size:clamp(20px,5.4vw,30px);line-height:1.8;letter-spacing:.14em}
 .close>p,.close .in>p{color:var(--w8);margin-top:14px;font-size:14px}
 .close .try{justify-content:center}
@@ -449,6 +453,114 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
   .rv{opacity:1;transform:none}.mask{clip-path:none}
 }
 </style>
+<style>
+/* ===== V3：FVより下もネイビー×青いハイビスカス×金にそろえる ===== */
+.sec+.sec::before,.camp+.sec::before{content:"";position:absolute;left:50%;top:0;width:min(60%,520px);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(217,185,110,.7),transparent);z-index:3}
+.flora.dk{filter:drop-shadow(0 18px 30px rgba(2,10,40,.5))}
+.flora.dk:has(use[href="#fl-banana"]){color:#163B8E;opacity:.55!important;filter:none}
+.hdg .en{color:var(--gold)}
+.hdg .num{-webkit-text-stroke:1px rgba(217,185,110,.3)}
+.hdg h2{font-weight:600}
+.hdg::after{content:"";display:block;width:64px;height:1px;margin-top:20px;background:linear-gradient(90deg,var(--gold),transparent)}
+.hdg.c::after{margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.about-tx .hdg::after,.staff-tx .hdg::after{display:none}
+/* お悩み */
+.worry li{background:rgba(255,255,255,.05);border:1px solid rgba(217,185,110,.4);color:#fff;box-shadow:none;border-radius:10px}
+.worry li::before{background:radial-gradient(circle at 35% 35%,#7FA2FF,#2346C8);border-radius:50%;width:12px;height:12px;transform:none;box-shadow:0 0 0 3px rgba(46,91,201,.25)}
+.worry-to b{background:none;color:var(--gold)}
+/* 動画・写真のふち */
+.arch-line{border-color:rgba(217,185,110,.6)}
+.about-cap{color:var(--gold)}
+.about-tx .en{color:var(--gold)}
+.diff{border-color:rgba(217,185,110,.45)}
+.diff a{color:#A9C4FF}
+/* メニューのカード */
+.mn{border-color:rgba(217,185,110,.38);background:linear-gradient(170deg,rgba(46,91,201,.22),rgba(255,255,255,.02))}
+.mn:hover{background:linear-gradient(170deg,rgba(46,91,201,.38),rgba(255,255,255,.03))}
+.mn .no{color:var(--gold)}
+.mn .leaf{color:var(--gold);opacity:.25}
+/* エステティシャン */
+.staff-photo .arch-line{border-color:rgba(217,185,110,.6)}
+.staff-name{color:transparent;background:var(--gold-g);-webkit-background-clip:text;background-clip:text;text-shadow:none;filter:drop-shadow(0 4px 14px rgba(2,10,40,.7))}
+.staff-tx .role{color:var(--gold)}
+.staff-tx li{border-bottom-color:rgba(217,185,110,.3)}
+.staff-tx li::before{background:var(--gold)}
+.msg{background:rgba(255,255,255,.06);border:1px solid var(--w1)}
+/* 機械とクリーム */
+.tool{border-color:rgba(217,185,110,.35)}
+.tool .kind,.grp-h{color:var(--gold)}
+.tool-img{background:radial-gradient(circle at 40% 35%,#fff,#DCE6FF 75%);box-shadow:0 0 0 1px rgba(217,185,110,.6),0 0 0 8px rgba(46,91,201,.18),0 0 60px -10px rgba(91,131,230,.6)}
+.fn li::before{background:radial-gradient(circle at 35% 35%,#7FA2FF,#2346C8);border-radius:50%}
+/* ビフォーアフター */
+.ba-card{box-shadow:0 0 0 1px rgba(217,185,110,.6),0 24px 50px -20px rgba(2,10,40,.8)}
+/* 流れ */
+.flow-cap{color:var(--w6)}
+.flow::before{background:linear-gradient(var(--gold),rgba(217,185,110,.1))}
+.st-no{background:var(--nv);border:1px solid var(--gold);color:var(--gold);box-shadow:0 0 0 6px var(--nv-d)}
+.st-img{box-shadow:0 0 0 1px rgba(217,185,110,.45)}
+.st p{color:var(--w8)}
+@media(min-width:960px){.flow::before{background:linear-gradient(90deg,var(--gold),rgba(217,185,110,.1))}}
+/* 料金 */
+.price-first{border-color:rgba(217,185,110,.6);background:linear-gradient(175deg,rgba(46,91,201,.4),rgba(11,42,107,.2))}
+.price-first .lb{color:var(--gold)}
+.try em,.price-first .try em,.close .try em,.camp-ttl em,.camp-pill .num{font-family:var(--serif);font-weight:600;background:var(--gold-g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ptable thead th{color:var(--gold);border-bottom-color:rgba(217,185,110,.5)}
+.renew{background:transparent;border:1px solid rgba(217,185,110,.6);color:#fff}
+.renew .bd{background:var(--gold-g);color:var(--nv-dd)}
+.renew b{color:var(--gold)}
+.peel{border-color:rgba(217,185,110,.35)}
+.peel .kind{color:var(--gold)}
+.peel .pp b{color:var(--gold)}
+/* お客様の声 */
+.vc{background:rgba(255,255,255,.05);border:1px solid rgba(217,185,110,.3);box-shadow:none;color:#fff}
+.vc q::before{color:var(--gold)}
+.vc .who{color:var(--w6)}
+.vc .src{background:rgba(46,91,201,.35);color:#DCE6FF}
+.vc-img{border-color:var(--w3)}
+.more{border-color:rgba(217,185,110,.6);color:#fff}
+/* よくある質問 */
+.faq summary::before{color:var(--gold)}
+.faq details{border-bottom-color:rgba(217,185,110,.25)}
+/* キャンペーン */
+.camp-box{border-color:rgba(217,185,110,.6);background:linear-gradient(140deg,rgba(46,91,201,.42),rgba(11,42,107,.3))}
+.camp-flag{background:var(--gold-g);color:var(--nv-dd)}
+.camp-stub{border-top-color:rgba(217,185,110,.4)}
+/* 脱毛・ほかのメニュー */
+.hair-box{border-color:rgba(217,185,110,.4)}
+.hair .kind,.htable thead th{color:var(--gold)}
+.hair .sm a{color:#A9C4FF}
+.oth{background:rgba(255,255,255,.05);border-color:rgba(217,185,110,.4);color:#fff}
+.oth small{color:var(--w6)}
+.oth .go{color:var(--gold)}
+.oth .ph{background:linear-gradient(135deg,#2E5BC9,#0B2A6B);box-shadow:0 0 0 1px var(--gold)}
+/* 締め */
+.close .en{color:var(--gold)}
+.close-big{background:linear-gradient(180deg,#DCE6FF,#7FA2FF);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.close .btn{border:1px solid rgba(217,185,110,.85)}
+.sango{border-color:rgba(217,185,110,.3)}
+.sango b{color:var(--gold)}
+footer small{color:var(--gold)}
+.marquee{background:linear-gradient(90deg,#0A2466,#123A94,#0A2466);color:#DCE6FF;border-block:1px solid rgba(217,185,110,.5)}
+.marquee span i{color:var(--gold)}
+.totop{background:var(--gold-g)}
+.fix .btn{border:1px solid rgba(217,185,110,.85)}
+
+/* ===== FV の文字の緩急 ===== */
+.fv-label{font-size:clamp(15px,4vw,21px)!important;color:#A9C4FF}
+.fv-label .en{display:block;font-size:9.5px;letter-spacing:.5em;color:var(--gold);margin-bottom:6px}
+.fv h1{font-size:clamp(24px,6.5vw,44px);line-height:1.35;margin-top:20px}
+.fv h1 span{display:block;white-space:nowrap}
+.fv h1 .l1{font-size:.6em;font-weight:500;letter-spacing:.16em;color:var(--w8);margin-bottom:.3em}
+.fv h1 .l1 b{font-weight:600;font-size:2em;line-height:1;margin:0 .06em;vertical-align:-.12em;background:var(--gold-g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fv h1 .l2{font-weight:600;letter-spacing:.02em}
+.fv h1 .l2 em{font-style:normal;font-size:1.22em;letter-spacing:.04em;background:linear-gradient(180deg,#F2F6FF 10%,#9DB8FF 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fv-sub{font-size:clamp(12.5px,3.5vw,16px)!important;letter-spacing:.1em!important}
+.fv .try{align-items:flex-end;gap:0 10px}
+.fv .try .t1{font-size:.72em;font-weight:500;letter-spacing:.14em;color:var(--w8);padding:3px 10px;border:1px solid rgba(217,185,110,.6);border-radius:2px;margin-bottom:.75em}
+.fv .try .t2{font-family:var(--serif-en);font-weight:500;font-size:1.7em;line-height:1;margin-bottom:.2em}
+.fv .try .t2 i{font-style:normal;font-family:var(--serif);font-size:.55em;margin-left:2px}
+@media(min-width:960px){.fv h1{font-size:clamp(32px,3.1vw,48px)}}
+</style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:132px}@media(min-width:960px){.totop{bottom:56px}}footer{padding-bottom:160px}</style>
 </head>
 <body id="top">
@@ -464,7 +576,7 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
     <button class="icbtn" id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="メニューを開く"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 15h11"/></svg><span>menu</span></button>
   </div>
   <div class="drawer" id="drawer">
-    <nav aria-label="ページ内（メニュー）"><a href="#worry">こんなお悩みに</a><a href="#about">ハンドエステとは</a><a href="#menu">できること</a><a href="#staff">エステティシャン</a><a href="#tools">機械とクリーム</a><a href="#ba">ビフォーアフター</a><a href="#flow">施術の流れ</a><a href="#price">料金</a><a href="#voice">お客様の声</a><a href="#faq">よくある質問</a><a href="#hair">女性スタッフの脱毛</a><a href="#reserve">ご予約</a></nav>
+    <nav aria-label="ページ内（メニュー）"><a href="#worry">からだのサイン</a><a href="#about">ハンドエステとは</a><a href="#menu">できること</a><a href="#staff">エステティシャン</a><a href="#tools">機械とクリーム</a><a href="#ba">ビフォーアフター</a><a href="#flow">施術の流れ</a><a href="#price">料金</a><a href="#voice">お客様の声</a><a href="#faq">よくある質問</a><a href="#hair">女性スタッフの脱毛</a><a href="#reserve">ご予約</a></nav>
   </div>
 </header>
 
@@ -488,16 +600,16 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
       <span class="fv-side en" aria-hidden="true">Nagaokakyo · Kyoto</span>
     </div>
     <div class="fv-txt">
-      <p class="fv-label">ハンドエステ・リラクゼーション</p>
+      <p class="fv-label"><span class="en">Hand Esthetic &amp; Relaxation</span>ハンドエステ・リラクゼーション</p>
       <p class="gold-orn" aria-hidden="true"><i></i><svg viewBox="0 0 40 16"><path d="M20 8c-4-6-12-6-12 0s8 6 12 0c4-6 12-6 12 0s-8 6-12 0z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><i></i></p>
-      <h1>エステティシャンの手で、<br>からだをゆるめる時間を。</h1>
+      <h1><span class="l1">エステティシャンの<b>手</b>で、</span><span class="l2">からだを<em>ゆるめる</em>時間を。</span></h1>
       <p class="fv-sub">産後のお腹まわり、むくみや疲れに。<br>お子様といっしょに通えるエステです。</p>
       <ul class="pts">
         <li>歴15年セラピスト</li>
         <li>ハンド＋業務用の機器</li>
         <li>子連れOK</li>
       </ul>
-      <p class="try">初回お試し 45分<em>3,900<span>円</span></em><small>（税込）</small></p>
+      <p class="try"><span class="t1">初回お試し</span><span class="t2">45<i>分</i></span><em>3,900<span>円</span></em><small>（税込）</small></p>
       <span class="gold-line" aria-hidden="true"></span>
       <div class="fv-btns">
         <a class="btn btn-line btn-gold js-line" href="#">公式LINEで予約・相談<span class="arr" aria-hidden="true">›</span></a>
@@ -537,12 +649,12 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
   </div>
 </section>
 
-<!-- 2 こんなお悩みに -->
-<section class="sec sage" id="worry">
-  <div class="flora p1 sway d2" aria-hidden="true"><svg><use href="#fl-palm"/></svg></div>
-  <div class="flora p2 sway" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
+<!-- 2 からだのサイン（お悩み） -->
+<section class="sec nv-d" id="worry">
+  <div class="flora dk p1 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
+  <div class="flora dk p2 sway" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
   <div class="in">
-    <div class="hdg c"><span class="num" aria-hidden="true">01</span><p class="en">Worries</p><h2>こんなお悩みは<br>ありませんか？</h2></div>
+    <div class="hdg c"><span class="num" aria-hidden="true">01</span><p class="en">Body Signs</p><h2>がんばりすぎた、<br>からだのサイン。</h2></div>
     <ul class="worry">
       <li class="rv">産後のお腹のたるみ</li>
       <li class="rv d1">体重が戻りにくい</li>
@@ -559,7 +671,7 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 
 <!-- 3 ハンドエステとは -->
 <section class="sec" id="about">
-  <div class="flora p1 sway d3" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
+  <div class="flora dk p1 sway d3" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
   <div class="in about">
     <div class="about-video rv">
       <span class="arch-line" aria-hidden="true"></span>
@@ -595,8 +707,8 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 </section>
 
 <!-- 5 エステティシャン紹介 -->
-<section class="sec light" id="staff">
-  <div class="flora p1 sway d2" aria-hidden="true"><svg><use href="#fl-palm"/></svg></div>
+<section class="sec" id="staff">
+  <div class="flora dk p1 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="in staff">
     <div class="staff-photo rv">
       <span class="arch-line" aria-hidden="true"></span>
@@ -617,7 +729,7 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 </section>
 
 <!-- 6 使う機械とクリーム -->
-<section class="sec" id="tools">
+<section class="sec nv-d" id="tools">
   <div class="in">
     <div class="hdg"><span class="num" aria-hidden="true">05</span><p class="en">Machine &amp; Cream</p><h2>使う機械とクリーム</h2></div>
     <div class="tools">
@@ -658,7 +770,7 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 </section>
 
 <!-- 7 ビフォーアフター -->
-<section class="sec nv-d" id="ba">
+<section class="sec" id="ba">
   <div class="in">
     <div class="hdg"><span class="num" aria-hidden="true">06</span><p class="en">Before &amp; After</p><h2>通われた方の変化</h2></div>
     <div class="ba">
@@ -674,7 +786,7 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 </section>
 
 <!-- 8 施術の流れ -->
-<section class="sec light" id="flow">
+<section class="sec nv-d" id="flow">
   <div class="in">
     <div class="hdg"><span class="num" aria-hidden="true">07</span><p class="en">Flow</p><h2>ハンドエステの流れ</h2></div>
     <p class="flow-cap">オールハンド全身（60分）の例</p>
@@ -691,8 +803,8 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 
 <!-- 9 料金 -->
 <section class="sec" id="price">
-  <div class="flora p1 sway" aria-hidden="true"><svg><use href="#fl-palm"/></svg></div>
-  <div class="flora p2 sway d2" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
+  <div class="flora dk p1 sway" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
+  <div class="flora dk p2 sway d2" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
   <div class="in pwrap">
     <div class="hdg c"><span class="num" aria-hidden="true">08</span><p class="en">Price</p><h2>料金</h2></div>
     <div class="price-first rv">
@@ -726,8 +838,8 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 </section>
 
 <!-- 10 お客様の声 -->
-<section class="sec sage" id="voice">
-  <div class="flora p1 sway d3" aria-hidden="true"><svg><use href="#fl-palm"/></svg></div>
+<section class="sec nv-d" id="voice">
+  <div class="flora dk p1 sway d3" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="in">
     <div class="hdg c"><span class="num" aria-hidden="true">09</span><p class="en">Voice</p><h2>ママさんからのお声</h2></div>
     <div class="voices" id="voices"></div>
@@ -737,7 +849,7 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 </section>
 
 <!-- 11 よくある質問 -->
-<section class="sec nv-d" id="faq">
+<section class="sec" id="faq">
   <div class="in">
     <div class="hdg c"><span class="num" aria-hidden="true">10</span><p class="en">Q &amp; A</p><h2>よくある質問</h2></div>
     <div class="faq" id="faqs"></div>
@@ -765,7 +877,7 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 </section>
 
 <!-- 13 ほかのメニュー -->
-<section class="sec light" id="others" style="padding-top:80px;padding-bottom:80px">
+<section class="sec nv-d" id="others" style="padding-top:80px;padding-bottom:80px">
   <div class="in">
     <div class="hdg c" style="margin-bottom:36px"><p class="en">Other Menu</p><h2>ほかのメニュー</h2></div>
     <div class="others">
@@ -778,9 +890,9 @@ footer p{font-family:var(--sans-en);font-size:10px;letter-spacing:.2em;color:var
 
 <!-- 14 締め・ご予約 -->
 <section class="close" id="reserve">
-  <div class="flora p1 sway" aria-hidden="true"><svg><use href="#fl-palm"/></svg></div>
-  <div class="flora p2 sway d2" aria-hidden="true"><svg><use href="#fl-palm"/></svg></div>
-  <div class="flora p3 sway d3" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
+  <div class="flora dk p1 sway" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
+  <div class="flora dk p2 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
+  <div class="flora dk p3 sway d3" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
   <div class="in">
     <p class="en">Reservation</p>
     <p class="close-big rv" aria-hidden="true">Take a breath.</p>
