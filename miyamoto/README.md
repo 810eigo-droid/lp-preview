@@ -34,7 +34,13 @@
   - 2026-12-10 修正（宮本様の回答）：契約の期間「お支払いの日から1か月」・持ち物「特になし」を入れた。お客様の声（Googleの口コミ）はメンズの口コミしかないため、セクションごと外した（評価4.9・口コミへのボタンも）
   - 目印：TAF-2026-12-09-AC8796
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
-- エステ／リラクゼーション（ページ名の案「ハンドエステ・リラクゼーション」）**V2「Botanical Navy」（2026-12-10）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
+- エステ／リラクゼーション **V3（2026-12-10）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
+  - FV を大村さんの ChatGPT 画像に寄せた：写真2枚をわざとずらして重ね（奥の写真に金の細い枠）、青いハイビスカス（SVG・金のしべ）、横組みの見出し「エステティシャンの手で、からだをゆるめる時間を。」、ラベルの下に金の飾り線、3つのポイントを金の枠、価格は金のグラデーション、ボタンは金のふち。FV より下は V2 と同じ
+  - 写真：images/fv.jpg（奥）・images/fv-sub.jpg（手前）を置くと切りかわる（どちらも横1500×縦1000px）。いまは flow3・flow2 で仮
+  - 金を足した（#D9B96E）。元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v2/`（src.html・hibiscus.py）
+  - 目印：TAF-2026-12-10-1124BE
+- エステ V2「Botanical Navy」（FV＝中央アーチ＋縦書き）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/esthe-v2/ （目印 TAF-2026-12-10-624FB4）。くわしくは下
+  - V2 の中身（2026-12-10・いまは zz-boto/esthe-v2/）
   - 大村さん「劇的に美しく・斬新に」「いつも右に写真・左に文章で飽きた」→ 全面的に作り直し。FVは真ん中にアーチの写真、前後に大きな英字「Quiet／Bloom.」が重なり、和文の見出し「手のひらで、ほどける時間を。」は縦書き（雑誌の表紙のような構図）
   - 色：ネイビー #0B2A6B（主役）・セージ #A9C58A・ミント #CFE3C0・コバルト #2E5BC9（LINEボタン）・白文字。割合はネイビー6：グリーン3：白1。英字は Cormorant Garamond（セリフ）と Jost（大文字・字間広め）、和文は Shippori Mincho B1／Zen Kaku Gothic New
   - 植物（ヤシの葉・バナナリーフ・ユーカリの小枝）は SVG で描いた（画像なし・ゆっくり揺れる・FVはスクロールで奥行き）。ガラスのようなすりガラスの札・コバルトの光
