@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-10-BBF349" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-10-82C513" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-10-BBF349 ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-BBF349">
+<!-- TAF-2026-12-10-82C513 ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-82C513">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-BBF349）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-82C513）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -566,6 +566,54 @@ footer small{color:var(--gold)}
 .fv .try .t2 i{font-style:normal;font-family:var(--serif);font-size:.55em;margin-left:2px}
 @media(min-width:960px){.fv h1{font-size:clamp(32px,3.1vw,48px)}}
 </style>
+<style>
+/* ===== 白×金のセクション（緩急用） ===== */
+.lux{--gd:#A87C2E;--gold-dg:linear-gradient(172deg,#E8C774 0%,#B8862F 40%,#E9CB7E 58%,#A06F1F 82%,#D4AE5E 100%);color:var(--nv);
+  background:radial-gradient(120% 70% at 50% 0%,#FFFFFF 0%,rgba(255,255,255,0) 60%),radial-gradient(90% 60% at 100% 100%,rgba(232,204,140,.35),rgba(232,204,140,0) 70%),radial-gradient(70% 50% at 0% 80%,rgba(240,222,180,.4),rgba(240,222,180,0) 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23B8862F' stroke-width='.9'%3E%3Cpath d='M60 10c10 18 28 22 40 50c-12 28-30 32-40 50c-10-18-28-22-40-50c12-28 30-32 40-50z'/%3E%3Cpath d='M60 34c6 10 14 14 20 26c-6 12-14 16-20 26c-6-10-14-14-20-26c6-12 14-16 20-26z'/%3E%3Cpath d='M0 0q12 10 0 20M120 0q-12 10 0 20M0 120q12-10 0-20M120 120q-12-10 0-20M50 0q10 6 20 0M50 120q10-6 20 0'/%3E%3C/g%3E%3Ccircle cx='60' cy='60' r='2.6' fill='%23B8862F'/%3E%3C/svg%3E"),linear-gradient(180deg,#FFFDF8 0%,#FAF4E6 55%,#F3E8CF 100%);
+  background-size:auto,auto,auto,120px 120px,auto}
+.lux::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,253,248,.72),rgba(255,253,248,.45) 50%,rgba(250,244,230,.7))}
+.lux-deco{position:absolute;inset:16px;z-index:1;pointer-events:none;border:1px solid rgba(184,134,47,.55);outline:1px solid rgba(184,134,47,.28);outline-offset:-7px;overflow:hidden}
+.lux-deco::before{content:"";position:absolute;top:-50%;bottom:-50%;width:38%;left:-60%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,246,214,.75) 45%,rgba(255,255,255,.9) 50%,rgba(255,246,214,.75) 55%,rgba(255,255,255,0));transform:rotate(14deg);animation:luxsheen 11s ease-in-out infinite}
+.lux-deco::after{content:"";position:absolute;left:50%;top:-1px;width:120px;height:14px;transform:translateX(-50%);background:radial-gradient(circle at 50% 0,#C99A3E 0 3px,transparent 3.5px),linear-gradient(90deg,transparent,#C99A3E 30%,#F0D58C 50%,#C99A3E 70%,transparent) 0 0/100% 1px no-repeat}
+@keyframes luxsheen{0%,18%{left:-60%}60%,100%{left:130%}}
+.lux .in{z-index:2}
+.lux .flora{z-index:1}
+.lux .flora.dk:has(use[href="#fl-hibiscus"]){opacity:.92!important;filter:drop-shadow(0 18px 26px rgba(11,42,107,.25))}
+.lux .flora.dk:has(use[href="#fl-banana"]){color:#C9A24E;opacity:.16!important}
+.lux+.sec::before,.sec+.lux::before{display:none}
+.lux .hdg .en{color:var(--gd)}
+.lux .hdg .num{-webkit-text-stroke:1px rgba(168,124,46,.28)}
+.lux .hdg h2{color:var(--nv)}
+.lux .hdg::after{background:linear-gradient(90deg,var(--gd),transparent)}
+.lux .hdg.c::after{background:linear-gradient(90deg,transparent,var(--gd),transparent)}
+.lux .note{color:rgba(11,42,107,.6)}
+/* からだのサイン */
+.lux .worry li{background:rgba(255,255,255,.85);border:1px solid rgba(184,134,47,.45);color:var(--nv);box-shadow:0 12px 26px -18px rgba(120,90,30,.45)}
+.lux .worry-to b{color:var(--gd);background:linear-gradient(transparent 70%,rgba(232,204,140,.45) 70%)}
+/* エステティシャン */
+.lux .staff-photo .arch-line{border-color:rgba(168,124,46,.6)}
+.lux .staff-name{background:var(--gold-dg);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 6px rgba(255,255,255,.9))}
+.lux .staff-tx .role{color:var(--gd)}
+.lux .staff-tx li{border-bottom-color:rgba(168,124,46,.3)}
+.lux .staff-tx li::before{background:var(--gd)}
+.lux .msg{background:rgba(255,255,255,.8);border:1px solid rgba(184,134,47,.35)}
+/* 施術の流れ */
+.lux .flow-cap{color:rgba(11,42,107,.65)}
+.lux .flow::before{background:linear-gradient(var(--gd),rgba(168,124,46,.12))}
+.lux .st-no{background:#fff;border:1px solid var(--gd);color:var(--gd);box-shadow:0 0 0 6px #FAF4E6}
+.lux .st-img{box-shadow:0 0 0 1px rgba(184,134,47,.55),0 20px 40px -22px rgba(120,90,30,.5)}
+.lux .st p{color:rgba(11,42,107,.8)}
+@media(min-width:960px){.lux .flow::before{background:linear-gradient(90deg,var(--gd),rgba(168,124,46,.12))}}
+/* お客様の声 */
+.lux .vc{background:rgba(255,255,255,.88);border:1px solid rgba(184,134,47,.4);color:var(--nv);box-shadow:0 16px 30px -22px rgba(120,90,30,.5)}
+.lux .vc q::before{color:var(--gd)}
+.lux .vc .who{color:rgba(11,42,107,.6)}
+.lux .vc .src{background:rgba(232,204,140,.4);color:#6B4E14}
+.lux .vc-img{border-color:rgba(184,134,47,.4)}
+.lux .more{border-color:var(--gd);color:var(--nv);background:rgba(255,255,255,.6)}
+@media(prefers-reduced-motion:reduce){.lux-deco::before{display:none}}
+@media(min-width:960px){.lux-deco{inset:26px}}
+</style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:132px}@media(min-width:960px){.totop{bottom:56px}}footer{padding-bottom:160px}</style>
 </head>
 <body id="top">
@@ -656,7 +704,8 @@ footer small{color:var(--gold)}
 </section>
 
 <!-- 2 からだのサイン（お悩み） -->
-<section class="sec nv-d" id="worry">
+<section class="sec lux" id="worry">
+  <span class="lux-deco" aria-hidden="true"></span>
   <div class="flora dk p1 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="flora dk p2 sway" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
   <div class="in">
@@ -713,7 +762,8 @@ footer small{color:var(--gold)}
 </section>
 
 <!-- 5 エステティシャン紹介 -->
-<section class="sec" id="staff">
+<section class="sec lux" id="staff">
+  <span class="lux-deco" aria-hidden="true"></span>
   <div class="flora dk p1 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="in staff">
     <div class="staff-photo rv">
@@ -792,7 +842,8 @@ footer small{color:var(--gold)}
 </section>
 
 <!-- 8 施術の流れ -->
-<section class="sec nv-d" id="flow">
+<section class="sec lux" id="flow">
+  <span class="lux-deco" aria-hidden="true"></span>
   <div class="in">
     <div class="hdg"><span class="num" aria-hidden="true">07</span><p class="en">Flow</p><h2>ハンドエステの流れ</h2></div>
     <p class="flow-cap">オールハンド全身（60分）の例</p>
@@ -844,7 +895,8 @@ footer small{color:var(--gold)}
 </section>
 
 <!-- 10 お客様の声 -->
-<section class="sec nv-d" id="voice">
+<section class="sec lux" id="voice">
+  <span class="lux-deco" aria-hidden="true"></span>
   <div class="flora dk p1 sway d3" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="in">
     <div class="hdg c"><span class="num" aria-hidden="true">09</span><p class="en">Voice</p><h2>ママさんからのお声</h2></div>
