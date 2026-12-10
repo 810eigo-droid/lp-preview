@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-413322" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-D9F783" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-413322 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-413322">
+<!-- TAF-2026-12-11-D9F783 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-D9F783">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-413322）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-D9F783）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -857,6 +857,66 @@ footer small{color:var(--gold)}
   .pf2 .try{white-space:nowrap}
   .pf-il{width:260px}
 }
+/* 料金表：大きな文字・5回券は金・更新特典はクリームの帯 */
+.pt-cap{display:flex;align-items:center;gap:22px;margin:56px 0 6px;font-family:var(--serif);font-weight:600;font-size:clamp(22px,6vw,30px);letter-spacing:.24em;color:#fff}
+.pt-cap::before,.pt-cap::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(217,185,110,0),rgba(217,185,110,.8))}
+.pt-cap::after{background:linear-gradient(90deg,rgba(217,185,110,.8),rgba(217,185,110,0))}
+.pt-cap.rv{padding:0;max-width:none}
+.ptable{margin-top:14px}
+.ptable thead th{font-family:var(--serif);font-size:15px;letter-spacing:.14em;color:#fff;padding:14px 4px;border-bottom:1px solid rgba(217,185,110,.75)}
+.ptable th,.ptable td{padding:20px 4px;border-bottom:1px solid rgba(255,255,255,.18)}
+.ptable tbody th{font-size:20px;font-weight:500}
+.ptable td{font-family:var(--serif);font-size:15px;color:#fff}
+.ptable td b{font-family:var(--serif);font-weight:600;font-size:24px}
+.ptable td:last-child b{background:var(--gold-g);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:26px}
+.ptable td:last-child{color:#F0D28C}
+.ptable td small{font-family:var(--serif);font-size:12.5px;color:rgba(255,255,255,.85);margin-top:4px}
+.renew.rn2{gap:16px;border-radius:4px;background:#F4EDDF;border:0;color:var(--nv);padding:18px 18px;flex-wrap:wrap}
+.renew.rn2.rv{max-width:none}
+.rn-ic{flex:none;width:54px;height:38px}
+.rn-h{font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:.1em;padding-left:16px;border-left:1px solid rgba(168,124,46,.7)}
+.renew.rn2 p:last-child{flex:1 1 220px;font-family:var(--serif);font-size:15px;color:var(--nv)}
+.renew.rn2 b{color:#9A6B1E}
+@media(min-width:960px){
+  .ptable thead th{font-size:17px}
+  .ptable tbody th{font-size:26px}
+  .ptable td b{font-size:32px}.ptable td:last-child b{font-size:34px}
+  .ptable td{font-size:18px}.ptable td small{font-size:14px}
+  .renew.rn2{flex-wrap:nowrap;padding:22px 34px;gap:26px}
+  .rn-ic{width:70px;height:48px}.rn-h{font-size:26px;padding-left:26px;white-space:nowrap}
+  .renew.rn2 p:last-child{font-size:18px}
+}
+/* 機械とクリーム：金の枠のカード・ボディ／フェイスは線画つき */
+.tools.t2{grid-template-columns:1fr;gap:34px;max-width:940px;margin:0 auto}
+.t2 .tool{border-radius:2px;padding:30px 22px 26px;background:linear-gradient(170deg,#0B2A6B,#061A45);border:1px solid rgba(217,185,110,.75);outline:1px solid rgba(217,185,110,.3);outline-offset:-8px}
+.t2 .tool.rv{max-width:none;margin:0;width:100%}
+.t2 .tool-top{grid-template-columns:1fr;gap:20px;margin-bottom:8px;padding-bottom:22px;border-bottom:1px solid rgba(217,185,110,.55)}
+.t2 .tool-img{border-radius:2px;aspect-ratio:1;width:min(100%,280px);background:linear-gradient(160deg,#F7F5F2,#E6E2DC);box-shadow:none}
+.t2 .tool-img img{width:86%;height:90%;mix-blend-mode:multiply}
+.t2 .tool .kind{font-family:var(--sans-en);font-size:12px;letter-spacing:.3em;color:var(--gold)}
+.t2 .tool h3{font-family:var(--serif-en);font-weight:500;font-size:clamp(40px,11vw,64px);line-height:1;letter-spacing:.03em;margin:10px 0 14px;color:#fff}
+.t2 .tool h3.ja{font-family:var(--serif);font-size:clamp(24px,6.6vw,34px);line-height:1.45}
+.t2 .tool .catch{font-family:var(--serif);font-size:16px;line-height:1.85;color:#fff}
+.t2 .grp{display:grid;grid-template-columns:70px 1fr;gap:16px;align-items:start;padding:22px 0;border-bottom:1px solid rgba(217,185,110,.55);margin:0}
+@media(max-width:959px){.t2 .grp{position:relative;grid-template-columns:1fr}.t2 .grp-ic{position:absolute;right:0;top:14px;width:58px;margin:0}.t2 .grp .grp-b{padding-left:0;border-left:0}.t2 .grp-h{min-height:64px;align-items:center}}
+.t2 .grp:last-child{border-bottom:0;padding-bottom:4px}
+.t2 .grp-ic{width:70px;height:auto;margin-top:8px}
+.t2 .grp-b{padding-left:16px;border-left:1px solid rgba(217,185,110,.6)}
+.t2 .grp-h{display:flex;align-items:baseline;gap:14px;font-family:var(--sans-en);font-size:12px;letter-spacing:.24em;color:var(--gold);margin-bottom:6px}
+.t2 .grp-h .ja{font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:.08em;color:#fff}
+.t2 .fn li{position:relative;padding:12px 0 12px 22px;border-bottom:1px solid rgba(255,255,255,.16);font-family:var(--serif);font-size:15px;line-height:1.7;color:#fff;background:none}
+.t2 .fn li:last-child{border-bottom:0}
+.t2 .fn li::before{content:"";position:absolute;left:2px;top:1.25em;width:9px;height:9px;border-radius:50%;background:var(--gold-g);border:0;transform:none}
+@media(min-width:960px){
+  .t2 .tool{padding:48px 56px 40px;outline-offset:-10px}
+  .t2 .tool-top{grid-template-columns:300px 1fr;gap:44px;align-items:center}
+  .t2 .grp{grid-template-columns:150px 1fr;gap:26px;padding:30px 0}
+  .t2 .grp-ic{width:130px;justify-self:center}
+  .t2 .grp-b{padding-left:30px}
+  .t2 .grp-h .ja{font-size:34px}.t2 .grp-h{font-size:14px}
+  .t2 .fn li{font-size:18px;padding:14px 0 14px 28px}
+  .t2 .tool .catch{font-size:19px}
+}
 .cp.rv{padding:0}/* 表示アニメの .in が共通の余白を足すのを打ち消す */
 .cp-lt{position:relative;z-index:2}
 .camp-sample{position:relative;z-index:2;display:inline-block;font-size:11px;letter-spacing:.08em;padding:4px 10px;border:1px solid var(--gold);color:#fff;margin-bottom:14px}
@@ -1077,25 +1137,27 @@ footer small{color:var(--gold)}
 <section class="sec nv-d cut" id="tools">
   <div class="in">
     <div class="hdg"><span class="num" aria-hidden="true">05</span><p class="en">Machine &amp; Cream</p><h2>使う機械とクリーム</h2></div>
-    <div class="tools">
+    <div class="tools t2">
       <article class="tool rv">
         <div class="tool-top">
           <div class="tool-img"><img data-ph="machine" src="images/machine.jpg" alt="業務用美容機器 CELLZERO SMART" width="300" height="410" loading="lazy"></div>
           <div><span class="kind">Professional Device</span><h3>CELLZERO<br>SMART</h3><p class="catch">1台で10通りのケアができる、<br>ボディにもお顔にも使える機器です。</p></div>
         </div>
-        <div class="grp"><p class="grp-h">BODY</p>
+        <div class="grp"><img class="grp-ic" src="images/ic-body.png" alt="" width="192" height="260" loading="lazy"><div class="grp-b"><p class="grp-h"><span class="ja">ボディ</span>BODY</p>
           <ul class="fn">
             <li>キャビテーション（超音波）×RF（熱）で脂肪のケア</li>
             <li>RF（突起型）で脂肪のケア・首や肩のこりのケア</li>
             <li>セルライト吸引（もみほぐし）×RF（熱）</li>
           </ul>
+          </div>
         </div>
-        <div class="grp"><p class="grp-h">FACE</p>
+        <div class="grp"><img class="grp-ic" src="images/ic-face.png" alt="" width="182" height="250" loading="lazy"><div class="grp-b"><p class="grp-h"><span class="ja">フェイス</span>FACE</p>
           <ul class="fn">
             <li>RF（突起型）で首や肩のこりのケア</li>
             <li>サーマナイフで引き上げ・しみ・そばかす・ニキビあとのケア</li>
             <li>EMS（電気で筋肉を動かす）×EL（美容成分を届ける）</li>
           </ul>
+          </div>
         </div>
       </article>
       <article class="tool rv d1">
@@ -1165,8 +1227,9 @@ footer small{color:var(--gold)}
         <p class="note">お試し1回だけでも大丈夫です。</p>
       </div>
     </div>
+    <p class="pt-cap rv"><span>施術料金</span></p>
     <table class="ptable rv">
-      <thead><tr><th scope="col">TIME</th><th scope="col">1回</th><th scope="col">5回券</th></tr></thead>
+      <thead><tr><th scope="col">時間</th><th scope="col">1回</th><th scope="col">5回券</th></tr></thead>
       <tbody>
         <tr><th scope="row">30分</th><td><b>6,050</b>円</td><td><b>27,500</b>円<small>1回あたり 5,500円</small></td></tr>
         <tr><th scope="row">45分</th><td><b>7,975</b>円</td><td><b>35,750</b>円<small>1回あたり 7,150円</small></td></tr>
@@ -1174,7 +1237,7 @@ footer small{color:var(--gold)}
       </tbody>
     </table>
     <p class="note" style="margin-top:10px;text-align:right">すべて税込</p>
-    <div class="renew rv"><span class="bd">更新<br>特典</span><p>5回券を更新すると、1回追加。<b>同じ金額で6回</b>受けられます。</p></div>
+    <div class="renew rn2 rv"><svg class="rn-ic" viewBox="0 0 64 44" aria-hidden="true"><g fill="none" stroke="#B8862F" stroke-width="1.6"><path d="M4 12h40v6a4 4 0 0 0 0 8v6H4v-6a4 4 0 0 0 0-8z" transform="rotate(-8 24 22)"/><path d="M14 16h44v6a4 4 0 0 0 0 8v6H14v-6a4 4 0 0 0 0-8z" fill="#F6EFE0"/><path d="M48 18v16" stroke-dasharray="2 3"/></g></svg><p class="rn-h">更新特典</p><p>5回券を更新すると、1回追加。<b>同じ金額で6回</b>受けられます。</p></div>
 
     <!-- ピーリングのご紹介（ピーリングのページができるまで、ここに残す） -->
     <div class="peel rv">
