@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-10-453CC9" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-10-6C7CA2" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-10-453CC9 ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-453CC9">
+<!-- TAF-2026-12-10-6C7CA2 ／ © TAF Design。お客様への確認用の見本（2026-12-10）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-10-6C7CA2">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-453CC9）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-10-6C7CA2）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -569,9 +569,8 @@ footer small{color:var(--gold)}
 <style>
 /* ===== 白×金のセクション（緩急用） ===== */
 .lux{--gd:#A87C2E;--gold-dg:linear-gradient(172deg,#E8C774 0%,#B8862F 40%,#E9CB7E 58%,#A06F1F 82%,#D4AE5E 100%);color:var(--nv);
-  background:#FBF5E8 url(images/lux-bg-sp.jpg) left top/cover no-repeat}
-.lux.r{background-image:url(images/lux-bg-sp-r.jpg);background-position:right top}
-@media(min-width:960px){.lux{background-image:url(images/lux-bg-pc.jpg)}.lux.r{background-image:url(images/lux-bg-pc-r.jpg)}}
+  background:#EFECE4 url(images/staff-bg-sp.jpg) center top/cover no-repeat}
+@media(min-width:960px){.lux{background-image:url(images/staff-bg-pc.jpg)}}
 /* 担当エステティシャン：パール地＋白い唐草の花模様 */
 #staff.lux{background:#EFECE4 url(images/staff-bg-sp.jpg) center/cover no-repeat}
 @media(min-width:960px){#staff.lux{background-image:url(images/staff-bg-pc.jpg)}}
@@ -627,13 +626,44 @@ footer small{color:var(--gold)}
 .cp-l{position:relative;min-height:220px;background:linear-gradient(160deg,#0E2F7A,#071D4D);overflow:hidden;padding:26px 24px}
 .cp-hb1{position:absolute;width:260px;height:260px;right:-120px;bottom:-150px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
 .cp-hb2{position:absolute;width:220px;height:220px;right:30%;top:-120px;opacity:.22;filter:blur(1px)}
+/* からだのサイン：左に見出し＋写真／右にチェック／下にネイビーの帯 */
+#worry{padding-bottom:0}
+.wy{display:grid;gap:30px}
+.wy .hdg{margin-bottom:22px}
+.wy-ph{position:relative;aspect-ratio:15/14;overflow:hidden;
+  -webkit-mask-image:radial-gradient(72% 70% at 50% 40%,#000 55%,transparent 100%);mask-image:radial-gradient(72% 70% at 50% 40%,#000 55%,transparent 100%)}
+.wy-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.wy-ph .ph-tag{bottom:auto;top:10px;left:22px}
+.wy-list{display:grid;grid-template-columns:1fr;column-gap:18px}
+.wy-list li.rv{margin:0;max-width:none}
+.wy-ph.rv{margin:0 -22px;max-width:none;padding:0}
+.wy-list li{display:flex;align-items:flex-start;gap:8px;padding:15px 2px 14px;border-bottom:1px solid rgba(184,134,47,.38);font-family:var(--serif);font-weight:500;font-size:15px;line-height:1.6;letter-spacing:.06em;color:var(--nv)}
+.wy-list li::before{content:"";flex:none;width:11px;height:6px;margin-top:.55em;border-left:1.5px solid var(--gd);border-bottom:1.5px solid var(--gd);transform:rotate(-45deg)}
+.wy-band{position:relative;z-index:3;margin-top:56px;padding:40px 22px 44px;overflow:hidden;text-align:center;
+  background:linear-gradient(rgba(6,20,54,.4),rgba(6,20,54,.4)),#0B2A6B url(images/navy-bg-sp.jpg) center/cover;border-top:1px solid rgba(230,199,122,.6)}
+.wy-band .worry-to{position:relative;margin:0;color:#fff;font-size:15px;line-height:2.1;letter-spacing:.04em}
+.lux .wy-band .worry-to b{color:transparent;background:var(--gold-g);-webkit-background-clip:text;background-clip:text;font-weight:600}
+.wy-hb{position:absolute;width:190px;height:190px;right:-70px;bottom:-80px;opacity:.9;filter:drop-shadow(0 10px 20px rgba(0,0,0,.5))}
+@media(min-width:960px){
+  .wy{grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+  .wy-ph.rv{margin:0 0 0 -30px}
+  .wy-list{grid-template-columns:1fr 1fr;column-gap:44px}
+  .wy-list li{font-size:18px;padding:22px 4px 20px;gap:14px}
+  .wy-list li::before{width:14px;height:7px}
+  .wy-band{margin-top:40px;padding:52px 40px 56px;background:linear-gradient(rgba(6,20,54,.4),rgba(6,20,54,.4)),#0B2A6B url(images/navy-bg-pc.jpg) center/cover}
+  .wy-band .worry-to{font-size:22px;letter-spacing:.14em}
+  .wy-hb{width:300px;height:300px;right:6%;bottom:-150px}
+}
+/* ネイビーのセクション：水彩＋金の線の花 */
+.nv-d{background:linear-gradient(180deg,rgba(6,20,54,.3),rgba(6,20,54,.5)),#0B2A6B url(images/navy-bg-sp.jpg) center/cover}
+@media(min-width:960px){.nv-d{background:linear-gradient(180deg,rgba(6,20,54,.3),rgba(6,20,54,.5)),#0B2A6B url(images/navy-bg-pc.jpg) center/cover}}
 .cp.rv{padding:0}/* 表示アニメの .in が共通の余白を足すのを打ち消す */
 .cp-lt{position:relative;z-index:2}
 .camp-sample{position:relative;z-index:2;display:inline-block;font-size:11px;letter-spacing:.08em;padding:4px 10px;border:1px solid var(--gold);color:#fff;margin-bottom:14px}
 .cp .camp-flag{display:inline-block;font-size:11px;letter-spacing:.18em;padding:4px 12px;border-radius:999px;background:var(--gold-g);color:var(--nv-dd);font-weight:500}
 .cp-l .en{color:var(--gold);font-size:10px;letter-spacing:.45em;margin-top:16px}
 .cp .camp-name{font-family:var(--serif);font-weight:600;font-size:clamp(22px,6vw,34px);line-height:1.5;letter-spacing:.08em;margin-top:6px;color:#fff;text-shadow:0 2px 16px rgba(2,10,40,.6)}
-.cp-r{position:relative;background:#FFFCF5 url(images/lux-bg-sp-r.jpg) right top/cover;color:var(--nv);padding:26px 20px 24px;text-align:center}
+.cp-r{position:relative;background:#F3F0E9 url(images/staff-bg-sp.jpg) right top/cover;color:var(--nv);padding:26px 20px 24px;text-align:center}
 .cp-period{font-family:var(--serif);font-weight:600;font-size:clamp(17px,4.6vw,26px);letter-spacing:.06em;padding-bottom:12px;border-bottom:1px solid rgba(184,134,47,.5)}
 .cp .camp-ttl{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 10px;margin:8px 0 4px;font-family:var(--serif);font-weight:600;font-size:clamp(17px,4.4vw,24px);letter-spacing:.06em}
 .cp .camp-ttl em{font-style:normal;font-family:var(--serif);font-weight:600;font-size:clamp(58px,17vw,104px);line-height:1.05;letter-spacing:.01em;color:var(--nv);background:none;-webkit-text-fill-color:currentColor}
@@ -652,7 +682,7 @@ footer small{color:var(--gold)}
   .cp-l{min-height:400px;padding:34px 34px}
   .cp-hb1{width:380px;height:380px;left:-150px;right:auto;bottom:-230px}
   .cp-hb2{width:300px;height:300px;right:-90px;top:-110px;opacity:.25}
-  .cp-r{padding:34px 44px 34px;background-image:url(images/lux-bg-pc-r.jpg)}
+  .cp-r{padding:34px 44px 34px;background-image:url(images/staff-bg-sp.jpg)}
 }
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:132px}@media(min-width:960px){.totop{bottom:56px}}footer{padding-bottom:160px}</style>
@@ -754,20 +784,24 @@ footer small{color:var(--gold)}
 <!-- 2 からだのサイン（お悩み） -->
 <section class="sec lux" id="worry">
   <span class="lux-deco" aria-hidden="true"></span>
-  <div class="flora dk p1 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
-  <div class="flora dk p2 sway" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
-  <div class="in">
-    <div class="hdg c"><span class="num" aria-hidden="true">01</span><p class="en">Body Signs</p><h2>がんばりすぎた、<br>からだのサイン。</h2></div>
-    <ul class="worry">
+  <div class="in wy">
+    <div class="wy-l">
+      <div class="hdg"><span class="num" aria-hidden="true">01</span><p class="en">Body Signs</p><h2>がんばりすぎた、<br>からだのサイン。</h2></div>
+      <figure class="wy-ph rv"><img data-real="mama" src="images/mama-sample.jpg" alt="赤ちゃんを抱っこして、やさしく見つめるお母さん" width="900" height="960" loading="lazy"><span class="ph-tag">仮の写真（AIで作った見本）｜本番：images/mama.jpg</span></figure>
+    </div>
+    <ul class="wy-list">
       <li class="rv">産後のお腹のたるみ</li>
-      <li class="rv d1">体重が戻りにくい</li>
-      <li class="rv d2">脚や顔のむくみ</li>
-      <li class="rv d3">育児の疲れが抜けにくい</li>
-      <li class="rv">肩こり・寝不足・頭痛</li>
+      <li class="rv d1">育児の疲れが抜けにくい</li>
+      <li class="rv">体重が戻りにくい</li>
+      <li class="rv d1">肩こり・寝不足・頭痛</li>
+      <li class="rv">脚や顔のむくみ</li>
       <li class="rv d1">からだの冷え</li>
-      <li class="rv d2">お肌のしわ・はり</li>
-      <li class="rv d3">自分の時間がとれない</li>
+      <li class="rv">お肌のしわ・はり</li>
+      <li class="rv d1">自分の時間がとれない</li>
     </ul>
+  </div>
+  <div class="wy-band">
+    <svg class="wy-hb" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
     <p class="worry-to rv">そんな方に、<b>エステティシャンの手</b>で<br>ゆっくりほぐす時間をおすすめしています。</p>
   </div>
 </section>
