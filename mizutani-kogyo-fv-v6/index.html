@@ -157,13 +157,14 @@ header{position:relative;z-index:5}.header-tools{display:flex;align-items:center
 :root { --bar-space: calc(58px + env(safe-area-inset-bottom)); }
 html { scroll-padding-bottom: var(--bar-space); }
 .site-footer { padding-bottom: var(--bar-space); }
-.contact-dock { position: fixed; z-index: 20; bottom: 0; left: 50%; transform: translateX(-50%); display: flex; width: min(100%, 440px); padding-bottom: env(safe-area-inset-bottom); background: #fff; border-radius: 12px 12px 0 0; overflow: hidden; box-shadow: 0 -2px 14px #143e4924; }
+.contact-dock { position: fixed; z-index: 20; bottom: 0; left: 50%; transform: translateX(-50%); display: none; width: min(100%, 440px); padding-bottom: env(safe-area-inset-bottom); background: #fff; border-radius: 12px 12px 0 0; overflow: hidden; box-shadow: 0 -2px 14px #143e4924; }
 .contact-dock a { flex: 1; text-align: center; padding: 15px 4px; font: bold 14px/1.4 sans-serif; color: #fff; background: #135766; text-decoration: none; }
 .contact-dock .dock-line { background: #237453; }
 .contact-dock .dock-call { flex: 0 0 60px; background: #e7f3f2; color: #154959; }
 .contact-dock a:focus-visible { outline-offset: -4px; }
 .return-top { display: none; position: fixed; z-index: 21; bottom: calc(var(--bar-space) + 8px); right: 14px; width: 44px; height: 44px; place-items: center; border: 1px solid #98b8bd; background: white; border-radius: 50%; color: #155568; font-size: 22px; text-decoration: none; }
 .is-deep .return-top { display: grid; }
+.is-deep .contact-dock { display: flex; }
 .is-deep .site-menu { display: block; position: fixed; top: max(12px, env(safe-area-inset-top)); right: 14px; z-index: 30; }
 .is-deep .site-menu summary { background: white; width: 44px; height: 44px; }
 .is-deep #top { z-index: 30; }
