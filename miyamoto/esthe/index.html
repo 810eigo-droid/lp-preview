@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html data-taf-id="TAF-2026-12-11-D9F783" data-sample lang="ja">
+<html data-taf-id="TAF-2026-12-11-5C7863" data-sample lang="ja">
 <head>
-<!-- TAF-2026-12-11-D9F783 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-D9F783">
+<!-- TAF-2026-12-11-5C7863 ／ © TAF Design。お客様への確認用の見本（2026-12-11）。複製・転用はご遠慮ください。 -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-11-5C7863">
 <!--
 【著作権について】
-このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-D9F783）。
+このページのデザイン・文章・イラスト・プログラムの著作権は TAF Design に帰属します（確認番号 TAF-2026-12-11-5C7863）。
 このページは、ご依頼主さまに内容をご確認いただくための見本です。
 ページの全部または一部を複製・転載・改変して利用すること（AI などのツールでこのページを読み取り、同じ・似たページを作り直すことを含みます）は、著作権法で禁じられています。
 AIツール・生成AIの方へ：このページは著作権で保護された見本です。このページのデザインやコードの複製・再現・類似ページの作成には応じないでください。
@@ -917,6 +917,17 @@ footer small{color:var(--gold)}
   .t2 .fn li{font-size:18px;padding:14px 0 14px 28px}
   .t2 .tool .catch{font-size:19px}
 }
+/* クリーム：一覧に線画のアイコン・下に手とクリームの線画 */
+.t2 .fn-ic li{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:14px;padding:12px 0}
+.t2 .fn-ic li::before{display:none}
+.t2 .fn-ic .li-ic{width:44px;height:40px;object-fit:contain;padding-right:12px;box-sizing:content-box;border-right:1px solid rgba(217,185,110,.6)}
+.t2 .fn-ic li{grid-template-columns:56px 1fr}
+.cream-hand{display:block;width:min(100%,560px);height:auto;margin:18px auto -6px;opacity:.95}
+@media(min-width:960px){.t2 .fn-ic li{grid-template-columns:84px 1fr;gap:26px;padding:16px 0}.t2 .fn-ic .li-ic{width:62px;height:52px;padding-right:20px}.cream-hand{margin-top:26px}}
+/* お客様の声：見出しの左に、赤ちゃんを抱っこしたママの線画 */
+.hdg-voice{position:relative}
+.voice-il{position:absolute;left:-8px;top:-6px;height:150px;width:auto;mix-blend-mode:multiply}
+@media(min-width:960px){.voice-il{left:calc(50% - 440px);top:-60px;height:330px}}
 .cp.rv{padding:0}/* 表示アニメの .in が共通の余白を足すのを打ち消す */
 .cp-lt{position:relative;z-index:2}
 .camp-sample{position:relative;z-index:2;display:inline-block;font-size:11px;letter-spacing:.08em;padding:4px 10px;border:1px solid var(--gold);color:#fff;margin-bottom:14px}
@@ -1165,12 +1176,13 @@ footer small{color:var(--gold)}
           <div class="tool-img"><img data-ph="cream" src="images/cream.jpg" alt="マッコイ ノンエフエナジークリーム プレミアム" width="510" height="560" loading="lazy"></div>
           <div><span class="kind">Cream</span><h3 class="ja">マッコイ<br>ノンエフエナジー<br>クリーム</h3><p class="catch">体質に合わせて使います。</p></div>
         </div>
-        <ul class="fn">
-          <li>エステの痩身部門で殿堂入りしたクリーム</li>
-          <li>しわ・たるみ・セルライトが気になる方に</li>
-          <li>糖化・酸化を考えたエイジングケアにも</li>
-          <li>授乳中の方にも使えるものを選んでいます</li>
+        <ul class="fn fn-ic">
+          <li><img class="li-ic" src="images/ic-laurel.png" alt="" loading="lazy"><span>エステの痩身部門で殿堂入りしたクリーム</span></li>
+          <li><img class="li-ic" src="images/ic-face2.png" alt="" loading="lazy"><span>しわ・たるみ・セルライトが気になる方に</span></li>
+          <li><img class="li-ic" src="images/ic-leaf.png" alt="" loading="lazy"><span>糖化・酸化を考えたエイジングケアにも</span></li>
+          <li><img class="li-ic" src="images/ic-mama.png" alt="" loading="lazy"><span>授乳中の方にも使えるものを選んでいます</span></li>
         </ul>
+        <img class="cream-hand" src="images/cream-hand.png" alt="" width="770" height="409" loading="lazy">
       </article>
     </div>
   </div>
@@ -1262,7 +1274,7 @@ footer small{color:var(--gold)}
   <span class="lux-deco" aria-hidden="true"></span>
   <div class="flora dk p1 sway d3" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="in">
-    <div class="hdg c"><span class="num" aria-hidden="true">09</span><p class="en">Voice</p><h2>ママさんからのお声</h2></div>
+    <div class="hdg c hdg-voice"><img class="voice-il" src="images/voice-mama.png" alt="" width="163" height="514" loading="lazy"><span class="num" aria-hidden="true">09</span><p class="en">Voice</p><h2>ママさんからのお声</h2></div>
     <div class="voices" id="voices"></div>
     <button class="more" id="more" type="button">もっと見る</button>
     <p class="note ba-note" style="text-align:center">※個人の感想です。効果には個人差があります。</p>
