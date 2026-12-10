@@ -52,11 +52,13 @@ header{position:relative;z-index:5}.header-tools{display:flex;align-items:center
 .scene .receptionist{display:none}
 .hero .mobile-host{display:block;position:relative;grid-area:1/1/5/2;align-self:stretch;justify-self:end;min-height:0;height:100%;width:43%;object-fit:contain;object-position:right bottom;pointer-events:none;z-index:2}
 .hero .copy{display:contents}
-.copy>.label,.copy>h1,.copy>p,.copy>.actions{position:relative;z-index:1;grid-column:1;margin:0 0 0 4vw}
-.copy>.label{grid-row:2;margin-top:10px;font-size:clamp(10px,2.75vw,15px);letter-spacing:.02em;width:60%}.copy>.label:before{display:none}
-.copy>h1{grid-row:3;margin-block:10px 8px;font-size:clamp(21px,5.7vw,42px);width:62%;line-height:1.48}
-.copy>p{grid-row:4;width:58%;font-size:clamp(14px,3.8vw,17px);line-height:1.65;letter-spacing:0}.copy .sp-break{display:none}
+.copy>.label,.copy>h1,.copy>p,.copy>.actions{position:relative;z-index:3;grid-column:1;margin:0 6vw}
+.copy>.label{grid-row:2;margin-top:16px;font-size:12px;letter-spacing:.14em}
+.copy>h1{grid-row:3;margin-block:12px 8px;font-size:clamp(22px,8vw,52px);line-height:1.38}
+.copy>p{grid-row:4;font-size:16px;line-height:1.9}
+.hero::after{content:"";grid-area:2/1/5/2;align-self:stretch;z-index:2;pointer-events:none;background:linear-gradient(90deg,#f3f9f7fa 15%,#f3f9f7ee 53%,#f3f9f7c9 75%,#f3f9f730 100%);mask-image:linear-gradient(transparent,#000 16px,#000 95%,transparent)}
 .copy>.actions{grid-row:5;margin-block:18px 24px}
+@media(max-width:390px){.copy>p{margin-inline:3vw;letter-spacing:-.025em}}
 .hero .controls{left:8px;right:auto;top:18px}
 .scene .work-photo[data-label="下水道工事"]{object-position:40% center}
 }
