@@ -1550,6 +1550,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;o
 .fv-ph.p-b{outline:0!important;box-shadow:-16px 22px 44px -18px rgba(120,70,55,.45)!important}
 .fv-ph.p-b::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(208,112,90,.5);z-index:-1;pointer-events:none}
 .gold-frame{border-radius:0!important}
+
+/* 12/11 スマホFV：下の写真が正方形に近かった → 上の写真と同じ横長（3:2）に */
+@media(max-width:959px){.fv-ph.p-b{height:auto!important;aspect-ratio:3/2!important;width:70%!important;top:108px!important;bottom:auto!important}}
 </style>
 </head>
 <body id="top">
