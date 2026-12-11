@@ -1489,6 +1489,14 @@ footer p{color:var(--w6)}
 
 /* 12/11 スマホFV：丸バッジ3つのうしろの白い四角を消す */
 @media(max-width:959px){.fv .pts{background:none!important;box-shadow:none!important;border:0!important}}
+
+/* 12/11 FVの写真のあしらい：白い太枠 → 角丸＋細い白ふち＋ローズの細線（プリント写真のマットのように） */
+.fv-ph.p-a,.fv-ph.p-b,.fv-ph .ph-in{border-radius:14px}
+.fv-ph.p-b{outline:0!important;box-shadow:0 0 0 4px #FFFDFB,0 0 0 5px rgba(168,80,63,.38),-16px 22px 44px -18px rgba(120,70,55,.45)!important}
+.fv-ph.p-a{box-shadow:0 18px 40px -26px rgba(120,70,55,.45)}
+.gold-frame{border-radius:18px}
+/* 12/11 スマホFV：「産後のお腹まわり、むくみや疲れに。」をすぐ出す（見出しの動きを待たない） */
+@media(max-width:959px){.fv-sub.ta-in{transition-delay:.1s!important}.fv-sub.ta-in .s2{--s2d:.35s!important}.ta-js .fv-sub:not(.ta-in){animation-delay:.6s!important}}
 </style>
 </head>
 <body id="top">
