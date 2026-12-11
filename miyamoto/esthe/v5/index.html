@@ -1576,6 +1576,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;o
 
 /* 12/11 白い帯：読み込み直後から隠しておく（JSが動かないときは3.5秒で出す） */
 @media(min-width:960px){.ta-js .fv .pts:not(.ta-on){opacity:0;animation:tashow 0s 3.5s forwards}}
+
+/* 12/11 初回お試し：イラストをエステ施術の絵（ChatGPT）に差しかえ。透過なので丸いぼかしは外し、うしろにやわらかいピンクの円 */
+.pf-il{-webkit-mask-image:none!important;mask-image:none!important;width:180px!important;background:radial-gradient(closest-side,rgba(242,201,182,.55),rgba(242,201,182,.25) 70%,transparent 100%) 50% 55%/100% 90% no-repeat}
+@media(min-width:768px){.pf-il{width:300px!important}}
 </style>
 </head>
 <body id="top">
@@ -1873,7 +1877,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;o
   <div class="in pwrap">
     <div class="hdg c"><span class="num" aria-hidden="true">08</span><p class="en">Price</p><h2>料金</h2></div>
     <div class="price-first pf2 rv">
-      <img class="pf-il" src="../images/trial-illust-v3.jpg" alt="" width="490" height="580" loading="lazy">
+      <img class="pf-il" src="../images/trial-care.webp" alt="" width="600" height="690" loading="lazy">
       <div class="pf-tx">
         <span class="lb">First Trial</span>
         <p class="pf-who">はじめての方</p>
