@@ -98,6 +98,7 @@
   - 目印：TAF-2026-12-10-624FB4
   - V1（ネイビーに色替えした版・2026-12-10）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/esthe-v1/ （目印 TAF-2026-12-10-732811）
   - 前の案（A 温もりのスパ・モカ×シャンパンゴールド）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/esthe-a-mocha/
+- LINE会員証（お試し版・2026-12-11・宮本様へのご提案用）：https://810eigo-droid.github.io/lp-preview/miyamoto/line-kaiin/ （会員登録・会員証QR・ポイントと特典・クーポン・予約／院のスマホ：読み取り＋来院ポイント・会員一覧・カルテのメモ・お知らせを送る。LINEの画面は見本で、本物はLIFF。元：taf-client `clients/miyamoto-esthe/drafts/line-kaiin/`。目印 TAF-2026-12-11-36B38C）
 - ネット予約（お試し版）：https://810eigo-droid.github.io/lp-preview/miyamoto/yoyaku/
   - 使い方のページ（宮本様向け・2026-12-11）：https://810eigo-droid.github.io/lp-preview/miyamoto/yoyaku/tsukaikata/ （画面の写真は yoyaku-shots で撮ったお試し版の画面。お試し版の画面を変えたら撮り直す）
   - 2026-12-09：設定画面（#admin）への入口を、ページいちばん下の小さな文字だけでなく、上の帯の右に「お店の設定」ボタンとしても出した（お試し版のときだけ。本番のサーバーつなぎ込み時は出ない）。設定画面ではボタンが「予約画面へ」に変わる
