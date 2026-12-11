@@ -1516,6 +1516,9 @@ footer p{color:var(--w6)}
   .ta-js .fv .pts:not(.ta-in) li{animation-delay:.8s!important}
 }
 @media (prefers-reduced-motion:reduce){.pts.ta-in.ta-on li{animation:none!important;opacity:1!important;transform:none!important}}
+
+/* 12/11 スマホ：からだのサインの下の空いた枠をつめる（最後の行の線を消し、帯との間を短く） */
+@media(max-width:959px){#worry .wy-list li:last-child{border-bottom:0}#worry .wy-band{margin-top:0!important}#worry .wy{padding-bottom:8px}}
 </style>
 </head>
 <body id="top">
@@ -1651,7 +1654,7 @@ footer p{color:var(--w6)}
   <div class="wy-band">
     <svg class="wy-hb" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
     <svg class="wy-hb wy-hb2" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
-    <p class="worry-to rv">そんな方に、<b>エステティシャンの手</b>で<br>ゆっくりほぐす時間をおすすめしています。</p>
+    <p class="worry-to rv">そんな方に、<b>エステティシャンの手</b>で<br>ゆっくりほぐす時間を<br class="sp-br">おすすめしています。</p>
   </div>
 </section>
 
