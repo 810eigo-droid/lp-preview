@@ -9,6 +9,7 @@
 | みやもと鍼灸整骨院様 産後骨盤矯正ページ（V2。V1 は zz-boto/sango-v1/） | https://810eigo-droid.github.io/lp-preview/miyamoto/ |
 | みやもと鍼灸整骨院様 マタニティページ（V1・2026-12-08。イラストは準備中・「要確認」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/matanity/ |
 | みやもと鍼灸整骨院様 セルフエステ・脱毛ページ（V2・2026-12-09。V1 は miyamoto/zz-boto/selfesthe-v1/。「要確認」「原稿待ち」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/selfesthe/ |
+| みやもと鍼灸整骨院様 エステ／リラクゼーション V4（やさしい雰囲気・2026-12-11。V3 ネイビーは miyamoto/esthe/ に残す） | https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v4/ |
 | みやもと鍼灸整骨院様 ハンドエステ・リラクゼーションページ（V3・2026-12-10・ネイビー×青いハイビスカス×金。V2 は miyamoto/zz-boto/esthe-v2/、V1 は esthe-v1/。「要確認」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/ |
 | みやもと鍼灸整骨院様 産後骨盤矯正ページ 設定画面の使い方（宮本様向け・印刷用・2026-12-09） | https://810eigo-droid.github.io/lp-preview/miyamoto/manual/ |
 | 結-yui-繋がる様 HP（V2確認用・更新手順書・過去のV1） | [YUIの資料一覧](yui-tsunagaru/) · [V2の確認ページ](https://810eigo-droid.github.io/lp-preview/yui-tsunagaru/01-preview-v2/) |

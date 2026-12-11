@@ -34,6 +34,11 @@
   - 2026-12-10 修正（宮本様の回答）：契約の期間「お支払いの日から1か月」・持ち物「特になし」を入れた。お客様の声（Googleの口コミ）はメンズの口コミしかないため、セクションごと外した（評価4.9・口コミへのボタンも）
   - 目印：TAF-2026-12-09-AC8796
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
+- エステ／リラクゼーション **V4「やさしい・親しみやすい」（2026-12-11）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v4/ （目印 TAF-2026-12-11-8D950C）
+  - 宮本様（12/11）「スタッフに高級感のある雰囲気の者がいない。産後・マタニティのような雰囲気で作り直して」→ 産後・マタニティと同じ骨格（丸ゴシック・角丸カード・アーチ写真・手書き風の一文・大きな番号）で、色はラベンダー #7A68A6 ×ピーチ #F6D9C8（産後＝ピンク、マタニティ＝セージ、セルフ＝ティールと分ける）
+  - 大村さん：V3（ネイビー×金）は、ほかの注文が入ったときに使うので **miyamoto/esthe/ にそのまま残す**。V4 は宮本様に決まったら miyamoto/esthe/ に入れかえる（V3 は zz-boto へ）
+  - 写真：FV は fv.jpg（大村さんの本番写真）、お悩みの丸は mama-sample.jpg（AIの見本）、ほかのメニューは線画（oth-*.png）。V3 の images から写した
+  - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v4-friendly/`（ブランチ claude/project-thread-b9fvr4）
 - エステ／リラクゼーション **V3（2026-12-10）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
   - FV を大村さんの ChatGPT 画像に寄せた：写真2枚をわざとずらして重ね（奥の写真に金の細い枠）、青いハイビスカス（SVG・金のしべ）、横組みの見出し「エステティシャンの手で、からだをゆるめる時間を。」、ラベルの下に金の飾り線、3つのポイントを金の枠、価格は金のグラデーション、ボタンは金のふち。FV より下は V2 と同じ
   - 写真：images/fv.jpg（奥・引きの施術風景）・images/fv-sub.jpg（手前・背中の手元）＝大村さんが 12/10 にアップした本番の写真（salon-treatment-scene／hands から名前を変えた・横1500×縦1000px）
