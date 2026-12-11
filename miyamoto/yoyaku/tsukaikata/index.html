@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ネット予約（お試し版）の使い方｜みやもと鍼灸整骨院様</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3B302C;--sub:#6E625C;--rose:#A8503F;--rose-d:#8A3E30;--blush:#FBEFEA;--line:#EBD9D2;--sage:#EAF0EB;--sage-ink:#3F5E4B;--warn:#FFF6E5;--warn-line:#E8C57A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F4EFEC;color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;font-size:15px;line-height:1.85}
+h1,h2,h3{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;line-height:1.45;margin:0}
+p{margin:0 0 10px}
+a{color:var(--rose-d)}
+.sheet{max-width:860px;margin:24px auto;background:#fff;padding:48px 56px;border-radius:6px;box-shadow:0 10px 30px -20px rgba(0,0,0,.35)}
+.tools{max-width:860px;margin:24px auto 0;display:flex;justify-content:flex-end;gap:10px}
+.tools button{font:inherit;font-weight:700;padding:10px 20px;border-radius:999px;border:0;background:var(--rose);color:#fff;cursor:pointer}
+.cover{text-align:center;padding:28px 0 8px}
+.cover .for{font-size:14px;color:var(--sub);letter-spacing:.1em}
+.cover h1{font-size:30px;margin:14px 0 8px;color:var(--rose-d)}
+.cover .lead{font-size:16px;margin:0 auto 18px;max-width:560px}
+.open{display:inline-block;margin:6px 0 4px;padding:14px 26px;border-radius:999px;background:linear-gradient(135deg,#5E7F69,#3F5E4B);color:#fff;font-weight:700;text-decoration:none;font-size:16px;box-shadow:0 10px 20px -12px rgba(40,70,50,.7)}
+.url{font-size:13px;color:var(--sub);word-break:break-all}
+.toc{margin:26px auto 0;max-width:560px;border:1px solid var(--line);border-radius:14px;padding:18px 24px;text-align:left;background:var(--blush)}
+.toc ol{margin:6px 0 0;padding-left:1.4em}
+.toc a{color:var(--ink);text-decoration:none}
+.ch{margin-top:48px}
+.ch-h{display:flex;align-items:center;gap:14px;border-bottom:2px solid var(--rose);padding-bottom:10px;margin-bottom:18px}
+.ch-h .n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rose);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:20px}
+.ch-h h2{font-size:22px}
+.ch-h small{display:block;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:500;font-size:13px;color:var(--sub)}
+.where{display:inline-block;background:var(--sage);color:var(--sage-ink);font-weight:700;border-radius:8px;padding:2px 10px;font-size:14px}
+.step{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start;padding:22px 0;border-bottom:1px dashed var(--line)}
+.step:last-child{border-bottom:0}
+.step figure{margin:0}
+.step img{display:block;width:100%;border-radius:22px;border:6px solid #2F2A28;box-shadow:0 14px 26px -18px rgba(0,0,0,.6);background:#fff}
+.step h3{font-size:18px;margin:4px 0 10px;display:flex;align-items:center;gap:10px}
+.step h3 .k{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--rose);color:var(--rose-d);display:flex;align-items:center;justify-content:center;font-size:14px}
+.step ul{margin:0 0 10px;padding-left:1.2em}
+.step li{margin:3px 0}
+.btnlike{display:inline-block;border:1px solid var(--line);background:#FAF6F3;border-radius:999px;padding:0 10px;font-size:13.5px;line-height:1.8;white-space:nowrap;font-weight:700}
+.btnlike.g{background:#4F6F5A;border-color:#4F6F5A;color:#fff}
+.btnlike.l{background:#06C755;border-color:#06C755;color:#fff}
+.note{background:var(--warn);border:1px solid var(--warn-line);border-radius:12px;padding:12px 16px;margin:12px 0 16px;font-size:14px}
+.note b{color:#8A5A00}
+.tip{background:var(--sage);border-radius:12px;padding:12px 16px;margin:12px 0 16px;font-size:14px}
+.tip b{color:var(--sage-ink)}
+.try{counter-reset:t;list-style:none;padding:0;margin:8px 0 0}
+.try li{counter-increment:t;position:relative;padding:12px 14px 12px 54px;margin:0 0 10px;border:1px solid var(--line);border-radius:14px;background:#FFFCFA}
+.try li::before{content:counter(t);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--rose);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.try b{display:block}
+table.f{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14px}
+table.f th,table.f td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+table.f th{background:var(--blush);width:32%;font-weight:700}
+.foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);text-align:center}
+@media(max-width:700px){
+  body{font-size:15.5px}
+  .sheet{margin:0;padding:28px 18px;border-radius:0}
+  .tools{display:none}
+  .cover h1{font-size:24px}
+  .step{grid-template-columns:1fr;gap:14px}
+  .step figure{max-width:260px;margin:0 auto}
+  .ch-h h2{font-size:19px}
+}
+@media print{
+  body{background:#fff}
+  .tools{display:none}
+  .sheet{box-shadow:none;margin:0;padding:0;max-width:none}
+  .step{break-inside:avoid;grid-template-columns:200px 1fr}
+  .ch{break-before:page}
+  .ch.first{break-before:auto}
+}
+</style>
+</head>
+<body>
+<div class="tools"><button type="button" onclick="print()">印刷する</button></div>
+<main class="sheet">
+
+<section class="cover">
+  <p class="for">みやもと鍼灸整骨院 宮本様</p>
+  <h1>ネット予約（お試し版）の使い方</h1>
+  <p class="lead">スマホでもパソコンでも、実際の予約と同じように試していただけます。<br>5分ほどで、ひととおりご覧いただけます。</p>
+  <a class="open" href="https://810eigo-droid.github.io/lp-preview/miyamoto/yoyaku/" target="_blank" rel="noopener">お試し版を開く</a>
+  <p class="url">https://810eigo-droid.github.io/lp-preview/miyamoto/yoyaku/</p>
+  <div class="note" style="text-align:left;max-width:560px;margin:18px auto 0"><b>安心してお試しください</b><br>
+  ・メニュー・料金・担当・受付時間は、仮のものです。<br>
+  ・送った予約は、TAF Design（私ども）の公式LINE・メールに届くだけです。院や患者さまには届きません。<br>
+  ・お名前は仮のもの（例：山田 花子）で大丈夫です。</div>
+  <nav class="toc"><b>もくじ</b>
+    <ol>
+      <li><a href="#c1">患者さまの画面（予約のしかた）</a></li>
+      <li><a href="#c2">院の画面（お店の設定）</a></li>
+      <li><a href="#c3">ためしてみてほしいこと</a></li>
+      <li><a href="#c4">本番にするときは</a></li>
+    </ol>
+  </nav>
+</section>
+
+<section class="ch first" id="c1">
+  <div class="ch-h"><span class="n">1</span><h2>患者さまの画面（予約のしかた）<small>患者さまは、この順に進むだけで予約できます</small></h2></div>
+
+  <div class="step">
+    <figure><img src="img/1-top.jpg" alt="お試し版のはじめの画面" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">1</span>ページを開く</h3>
+      <ul>
+        <li>上の囲みは、お試し版だけの説明です（本番では出ません）。</li>
+        <li><span class="btnlike">＋ デザインを変えてみる（色・文字の形）</span> を押すと、色や文字の雰囲気を切りかえて見られます。</li>
+        <li>メニューが決まっていない方は <span class="btnlike" style="background:#A8503F;color:#fff;border-color:#A8503F">メニューを決めずに、日時だけ予約する</span> から予約できます。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step">
+    <figure><img src="img/2-menu.jpg" alt="メニューを選ぶ画面" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">2</span>メニューを選ぶ</h3>
+      <ul>
+        <li>「整骨・鍼灸」「エステ」「脱毛」に分けて並べています。</li>
+        <li>料金・時間・ひとことメモ（例：赤ちゃんと一緒にどうぞ）も出せます。</li>
+        <li>マタニティ・逆子のメニューでは、あとで「妊娠週数」も聞けるようにしています。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step">
+    <figure><img src="img/3-staff.jpg" alt="担当を選ぶ画面" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">3</span>担当を選ぶ</h3>
+      <ul>
+        <li>「指名なし」も選べます（空いている担当がお受けします）。</li>
+        <li>担当が1人だけのメニュー（院長の施術など）は、この画面はとばして次へ進みます。</li>
+      </ul>
+      <p class="tip"><b>担当とは</b>：施術をする方（院長・エステティシャンなど）です。セルフ脱毛のように、人ではなく<b>お部屋や機械</b>を担当にすることもできます。</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <figure><img src="img/4-time.jpg" alt="日と時間を選ぶ画面" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">4</span>日と時間を選ぶ</h3>
+      <ul>
+        <li>色のついた日に、空きがあります。</li>
+        <li>日を押すと、その日の空き時間が出ます。うまっている時間・お休みの日は出ないので、<b>同じ時間に2件入る心配がいりません。</b></li>
+        <li>時間を選んで <span class="btnlike g">次へ（お名前の入力）</span>。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step">
+    <figure><img src="img/5-form.jpg" alt="お名前とご連絡先の画面" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">5</span>お名前と連絡先を入れる</h3>
+      <ul>
+        <li>必ず入れるのは、<b>お名前と電話番号だけ</b>です。</li>
+        <li>ふりがな・メール・「当院ははじめてですか」・ご要望（例：子どもを連れて行ってもよいですか）は、入れても入れなくても大丈夫です。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step">
+    <figure><img src="img/6-confirm.jpg" alt="ご予約の内容の画面" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">6</span>内容を確かめて送る</h3>
+      <ul>
+        <li><span class="btnlike l">公式LINEで送る</span> を押すと、予約の内容が入った状態で LINE が開きます。そのまま送信するだけです。</li>
+        <li><span class="btnlike">メールで送る</span> も選べます。</li>
+        <li>パソコンでは、スマホで読み取るQRコードが出ます。</li>
+      </ul>
+      <p class="note"><b>お試し版では</b>、TAF Design の公式LINE・メールに届きます。届いたら、私どもからお返事いたします。</p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="n">2</span><h2>院の画面（お店の設定）<small>受付の時間やお休みを、院で変えていただけます</small></h2></div>
+  <p><span class="where">開き方</span> ページの上の <span class="btnlike">⚙ お店の設定</span> を押します（ページのいちばん下の「お試しの設定（送り先・受付時間）」からも開けます）。予約の画面にもどるときは、同じ場所の <span class="btnlike g">予約画面へ</span>。</p>
+
+  <div class="step">
+    <figure><img src="img/7-admin-top.jpg" alt="お試しの設定：送り先" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">1</span>送り先</h3>
+      <table class="f">
+        <tr><th>公式LINE のベーシックID</th><td>予約が届く公式LINE（@から）</td></tr>
+        <tr><th>メールアドレス</th><td>「メールで送る」の届け先</td></tr>
+        <tr><th>今から何分後から予約できるか</th><td>120 なら「2時間後から」。直前の予約を受けたくないときに使います</td></tr>
+      </table>
+      <p>変えたら <span class="btnlike g">送り先を保存</span>。</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <figure><img src="img/8-admin-staff.jpg" alt="お試しの設定：担当ごとの受付時間" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">2</span>担当ごとの受付の曜日と時間</h3>
+      <ul>
+        <li>担当ひとりずつ、曜日（月〜日）と時間を決めます。</li>
+        <li>昼休みのある日は、時間帯を2つに分けます（例：9:00〜12:00 と 15:00〜20:00）。土曜だけ短い日も、別の時間帯にします。</li>
+        <li><span class="btnlike">＋ 時間帯を足す</span>／<span class="btnlike">この時間帯を消す</span> で増やしたり減らしたりできます。</li>
+        <li>いちばん上の欄で、担当の名前も変えられます。</li>
+      </ul>
+      <p>変えたら、その担当の <span class="btnlike">保存</span>。予約の画面にすぐ反映されます。</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <figure><img src="img/9-admin-holiday.jpg" alt="お試しの設定：お休みの日と送った予約" width="390" height="780"></figure>
+    <div>
+      <h3><span class="k">3</span>お休みの日・送った予約</h3>
+      <ul>
+        <li><b>お休みの日（全員）</b>：日付を選んで <span class="btnlike">お休みにする</span>。その日は予約の画面で選べなくなります。×で元にもどせます。</li>
+        <li><b>この端末で送った予約</b>：お試しで送った予約の一覧です。送った時間は、予約の画面でうまります。</li>
+        <li><span class="btnlike">送った予約を全部消す</span>・<span class="btnlike">設定をはじめの状態にもどす</span> で、いつでもやり直せます。</li>
+      </ul>
+      <p class="note"><b>お試し版の設定は</b>、いまお使いのスマホ・パソコンのブラウザにだけ保存されます。ほかの方が見ている画面は変わりませんので、自由にさわってみてください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="n">3</span><h2>ためしてみてほしいこと</h2></div>
+  <ol class="try">
+    <li><b>予約を1件送ってみる</b>メニュー → 担当 → 日時 → お名前・電話 →「公式LINEで送る」。LINE が開いたら、そのまま送信してください。</li>
+    <li><b>同じ時間がうまるのを見る</b>もう一度、同じ担当・同じ日を開くと、さっき送った時間が出てこなくなっています。</li>
+    <li><b>お休みの日を入れてみる</b>「お店の設定」でお休みの日を入れて「予約画面へ」。その日が選べなくなっています。</li>
+    <li><b>受付時間を変えてみる</b>担当の時間を変えて保存すると、予約の画面の空き時間がすぐ変わります。</li>
+  </ol>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="n">4</span><h2>本番にするときは</h2></div>
+  <ul>
+    <li>メニュー・料金・担当・受付時間を、院に合わせて入れます。HPやLPの「ネット予約」ボタンから開けるようにします。</li>
+    <li>予約は Google スプレッドシートにたまり、院にお知らせが届きます。月々の利用料は0円です。</li>
+    <li>院の管理画面（予約の一覧・患者さまのカルテ）や、患者さま用のマイページ（ご予約の確認・キャンセル）をつけることもできます。</li>
+  </ul>
+  <p>いますぐに、というお話ではまったくございません。将来もし必要になりましたら、いつでもお気軽にお知らせください。</p>
+</section>
+
+<p class="foot">TAF Design　大村　／　2026年12月</p>
+</main>
+</body>
+</html>
