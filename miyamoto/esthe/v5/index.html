@@ -1553,6 +1553,17 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;o
 
 /* 12/11 スマホFV：下の写真が正方形に近かった → 上の写真と同じ横長（3:2）に */
 @media(max-width:959px){.fv-ph.p-b{height:auto!important;aspect-ratio:3/2!important;width:70%!important;top:108px!important;bottom:auto!important}}
+
+/* 12/11 スマホFV：丸バッジ3つは、見出しの動きを待たずにすぐ上から落ちてくる（左から順に） */
+@keyframes ptDrop{0%{opacity:0;transform:translateY(-46px) scale(.9)}60%{opacity:1;transform:translateY(6px) scale(1.02)}80%{transform:translateY(-3px)}100%{opacity:1;transform:none}}
+@media(max-width:959px){
+  .pts.ta-in.ta-on li{animation:ptDrop .75s cubic-bezier(.3,.9,.4,1) both;transition:none!important}
+  .pts.ta-in.ta-on li:nth-child(1){animation-delay:.3s}
+  .pts.ta-in.ta-on li:nth-child(2){animation-delay:.45s}
+  .pts.ta-in.ta-on li:nth-child(3){animation-delay:.6s}
+  .ta-js .fv .pts:not(.ta-in) li{animation-delay:.8s!important}
+}
+@media (prefers-reduced-motion:reduce){.pts.ta-in.ta-on li{animation:none!important;opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body id="top">
