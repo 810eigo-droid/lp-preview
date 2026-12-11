@@ -1480,12 +1480,15 @@ footer p{color:var(--w6)}
 /* 12/11 FVのラベルをボタン風に（ピンクの地・ローズの線・白いふち・両はしに小さな丸） */
 .fv-label .lb-pill{display:inline-flex;align-items:center;gap:.75em;padding:.5em 1.35em;border-radius:999px;background:linear-gradient(135deg,#FDF4F0 0%,#F8E2D8 100%);border:1px solid rgba(168,80,63,.5);box-shadow:0 0 0 4px rgba(255,255,255,.75),0 0 0 5px rgba(168,80,63,.2),0 12px 24px -14px rgba(168,80,63,.55);line-height:1.4;white-space:nowrap}
 .fv-label .lb-pill::before,.fv-label .lb-pill::after{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:#D0705A;box-shadow:0 0 0 3px rgba(208,112,90,.18)}
-@media(max-width:959px){.fv-label::before{display:none!important}.fv-label .lb-pill{padding:.45em 1.1em;gap:.6em}}
+@media(max-width:959px){.fv-label .lb-pill{display:inline;padding:0;border:0;border-radius:0;background:none;box-shadow:none;white-space:normal}.fv-label .lb-pill::before,.fv-label .lb-pill::after{display:none}}
 /* 12/11 PCのFV：上の写真を大きくして、手前の写真と重ねる */
 @media(min-width:960px){.fv-ph.p-a{width:90%!important;height:auto!important;aspect-ratio:7/5!important;top:calc(20% + 14px)!important}.fv-ph.p-a img{object-position:50% 50%!important}}
 
 /* 12/11 PCのFV：英字のラベルをボタンの中央にそろえる */
 @media(min-width:960px){.fv-label{display:flex!important;flex-direction:column;align-items:center;width:fit-content}.fv-label::before{display:none!important}.fv-label .en{margin-left:.5em}}
+
+/* 12/11 スマホFV：丸バッジ3つのうしろの白い四角を消す */
+@media(max-width:959px){.fv .pts{background:none!important;box-shadow:none!important;border:0!important}}
 </style>
 </head>
 <body id="top">
