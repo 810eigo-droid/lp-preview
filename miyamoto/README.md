@@ -39,12 +39,13 @@
   - 大村さん：V3（ネイビー×金）は、ほかの注文が入ったときに使うので **miyamoto/esthe/ にそのまま残す**。V4 は宮本様に決まったら miyamoto/esthe/ に入れかえる（V3 は zz-boto へ）
   - 写真：FV は fv.jpg（大村さんの本番写真）、お悩みの丸は mama-sample.jpg（AIの見本）、ほかのメニューは線画（oth-*.png）。V3 の images から写した
   - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v4-friendly/`（ブランチ claude/project-thread-b9fvr4）
+- エステ／リラクゼーション **ピンク版のひと工夫版「手のぬくもり」（2026-12-11）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v5/ （目印 TAF-2026-12-11-AF9339）
+  - ピンク版（v3）に足したもの：英字を手書きの字（Caveat）に・見出しの下に手書きの線（見えたらスッと描く）と小さな手書きのしるし・FVの「手」に手書きの丸・メニュー写真をやわらかい丸い形に（ゆっくり形が変わる）＋うしろにずらした影・カードに手縫いのステッチ・背景にぬくもりの丸（ゆっくり呼吸）・紙の質感・手書きのひとこと（Klee One）
+  - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v5/`（v3 の index.html に v5-over.css と v5.js を足す・build-v5.py）
+  - ※ 12/11 一度まちがえて esthe/v4/（ラベンダーの V4）に上書きしてしまい、すぐ元に戻した
 - エステ／リラクゼーション **ピンク版（2026-12-11・宮本様のご希望で産後骨盤矯正・マタニティのトンマナに）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v3/ （目印 TAF-2026-12-11-4FD949）
   - 中身・写真・イラストは下のネイビー版と同じ。色だけ変えた（ネイビー→クリーム・ピンク、金→ローズ、見出しは Zen Maru Gothic）。バッジ・アイコン・初回お試しのイラストは色を変えた別ファイル（images/*-v3.*）。ネイビー版（esthe/ 直下）はそのまま残してある
   - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v3/`（retone.py・v3-over.css・build-v3.sh で v2 の src.html から作る）
-- エステ／リラクゼーション **ピンク版（2026-12-11・宮本様のご希望で産後骨盤矯正・マタニティのトンマナに）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v4/ （目印 TAF-2026-12-11-B52016）
-  - 中身・写真・イラストは下のネイビー版と同じ。色だけ変えた（ネイビー→クリーム・ピンク、金→ローズ、見出しは Zen Maru Gothic）。バッジ・アイコン・初回お試しのイラストは色を変えた別ファイル（images/*-v3.*）。ネイビー版（esthe/ 直下）はそのまま残してある
-  - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v4/`（retone.py・v3-over.css・build-v3.sh で v2 の src.html から作る）
 - エステ／リラクゼーション **V3（2026-12-10）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/
   - FV を大村さんの ChatGPT 画像に寄せた：写真2枚をわざとずらして重ね（奥の写真に金の細い枠）、青いハイビスカス（SVG・金のしべ）、横組みの見出し「エステティシャンの手で、からだをゆるめる時間を。」、ラベルの下に金の飾り線、3つのポイントを金の枠、価格は金のグラデーション、ボタンは金のふち。FV より下は V2 と同じ
   - 写真：images/fv.jpg（奥・引きの施術風景）・images/fv-sub.jpg（手前・背中の手元）＝大村さんが 12/10 にアップした本番の写真（salon-treatment-scene／hands から名前を変えた・横1500×縦1000px）
