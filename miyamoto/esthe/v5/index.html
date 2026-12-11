@@ -1567,6 +1567,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;o
 
 /* 12/11 スマホ：からだのサインの下の空いた枠をつめる（最後の行の線を消し、帯との間を短く） */
 @media(max-width:959px){#worry .wy-list li:last-child{border-bottom:0}#worry .wy-band{margin-top:0!important}#worry .wy{padding-bottom:8px}}
+
+/* 12/11 FV：ピンクのマーカー（ゆるめる）と、白いポイントの帯が、中身より先に出ていた → 中身といっしょに出す */
+.fv h1.ta .l2 em{background-repeat:no-repeat!important;background-position:0 0!important;background-size:0% 100%!important;transition:background-size .9s var(--ease)!important;transition-delay:var(--ud,0s)!important}
+.fv h1.ta.ta-on .l2 em{background-size:100% 100%!important}
+@media(min-width:960px){.fv .pts.ta-in{opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s var(--ease)}.fv .pts.ta-in.ta-on{opacity:1;transform:none;transition-delay:var(--pd0,1.6s)}}
+@media (prefers-reduced-motion:reduce){.fv h1.ta .l2 em{background-size:100% 100%!important;transition:none!important}.fv .pts.ta-in{opacity:1!important;transform:none!important}}
+
+/* 12/11 白い帯：読み込み直後から隠しておく（JSが動かないときは3.5秒で出す） */
+@media(min-width:960px){.ta-js .fv .pts:not(.ta-on){opacity:0;animation:tashow 0s 3.5s forwards}}
 </style>
 </head>
 <body id="top">
@@ -2237,5 +2246,7 @@ W.forEach(function(w){var s=document.querySelector(w[0]);if(!s)return;var d=docu
 [['#about .ab-h','手で、ひとりずつ合わせます'],['#price .price-first .note','まずは気軽に、1回だけでも'],['#staff .staff-tx h3','ママの気持ち、わかります']].forEach(function(n){var e=document.querySelector(n[0]);if(!e)return;var p=document.createElement('span');p.className='v4-note';p.textContent=n[1];e.parentNode.insertBefore(p,e.nextSibling)});
 })();
 </script>
-<div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
+<div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div><script>/* 12/11 白いポイントの帯は、1つ目の項目と同じタイミングで出す */
+(function(){function s(){var p=document.querySelector('.fv .pts'),l=p&&p.querySelector('li');var d=l&&l.style.getPropertyValue('--pd');if(d)p.style.setProperty('--pd0','calc('+d+' - .15s)')}s();document.addEventListener('DOMContentLoaded',s)})();
+</script></body>
 </html>
