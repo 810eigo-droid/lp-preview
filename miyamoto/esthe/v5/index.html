@@ -1522,10 +1522,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;o
 .cream-hand{width:min(100%,520px)!important;margin:22px auto -10px!important;opacity:1!important;-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%)}
 
 /* 12/11 PCのFV：左の写真のかたまりを少し上へ・左の花を少し左へ */
-@media(min-width:960px){.fv-photos{transform:translateY(-56px)}.fv .hb1{left:-150px!important}}
+@media(min-width:960px){.fv-photos{transform:translateY(-16px)}.fv .hb1{left:-150px!important}}
+@media(min-width:960px) and (min-height:900px){.fv-photos{transform:translateY(-56px)}}
 
 /* 12/11 PCのFV：手前の写真（2枚目）を少し下へ */
 @media(min-width:960px){.fv-ph.p-b{translate:0 48px}}
+
+/* 12/11 FVのラベルをボタン風に（ピンクの地・ローズの線・白いふち・両はしに小さな丸） */
+.fv-label .lb-pill{display:inline-flex;align-items:center;gap:.75em;padding:.5em 1.35em;border-radius:999px;background:linear-gradient(135deg,#FDF4F0 0%,#F8E2D8 100%);border:1px solid rgba(168,80,63,.5);box-shadow:0 0 0 4px rgba(255,255,255,.75),0 0 0 5px rgba(168,80,63,.2),0 12px 24px -14px rgba(168,80,63,.55);line-height:1.4;white-space:nowrap}
+.fv-label .lb-pill::before,.fv-label .lb-pill::after{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:#D0705A;box-shadow:0 0 0 3px rgba(208,112,90,.18)}
+@media(max-width:959px){.fv-label::before{display:none!important}.fv-label .lb-pill{padding:.45em 1.1em;gap:.6em}}
+/* 12/11 PCのFV：上の写真を大きくして、手前の写真と重ねる */
+@media(min-width:960px){.fv-ph.p-a{width:90%!important;height:auto!important;aspect-ratio:7/5!important;top:calc(20% + 14px)!important}.fv-ph.p-a img{object-position:50% 50%!important}}
 </style>
 </head>
 <body id="top">
@@ -1574,7 +1582,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;o
       <span class="fv-side en" aria-hidden="true">Nagaokakyo · Kyoto</span>
     </div>
     <div class="fv-txt">
-      <p class="fv-label"><span class="en">Hand Esthetic &amp; Relaxation</span>ハンドエステ・リラクゼーション</p>
+      <p class="fv-label"><span class="en">Hand Esthetic &amp; Relaxation</span><span class="lb-pill">ハンドエステ・リラクゼーション</span></p>
       <p class="gold-orn" aria-hidden="true"><i></i><svg viewBox="0 0 40 16"><path d="M20 8c-4-6-12-6-12 0s8 6 12 0c4-6 12-6 12 0s-8 6-12 0z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><i></i></p>
       <h1><span class="l1">エステティシャンの<b>手</b>で、</span><span class="l2">からだを<em>ゆるめる</em>時間を。</span></h1>
       <p class="fv-sub"><span class="s1">産後のお腹まわり<span class="pc-ten">、</span><br class="sp-br">むくみや疲れに。</span><br><span class="s2">お子様といっしょに通えるエステです。</span></p>
