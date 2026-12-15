@@ -1879,6 +1879,53 @@ body{line-height:2}
 .rs2-tk-r small{white-space:nowrap}
 @media(max-width:959px){.rs2-tk-r em{font-size:34px}.rs2-tk-r{font-size:17px}.rs2-tk-r small{font-size:11.5px}.rs2-tk-l{padding:10px 12px;font-size:14px}}
 
+/* ===== Campaign（12/15 参考画像） ===== */
+.camp.cp2{position:relative;overflow:hidden;background:#FAF6F1;padding:56px 0 52px;margin:0;color:var(--ink)}
+.cp2 .sprig{width:90px;height:150px;z-index:0}
+.cp2-s1{right:-14px;top:-8px;transform:rotate(200deg)}
+.cp2-s2{left:-14px;bottom:30px;transform:rotate(-24deg)}
+.cp2 .rv{padding-left:0;padding-right:0;max-width:none}
+.cp2-in{position:relative;z-index:1;display:grid;gap:26px}
+.cp2-ph{position:relative;margin:0;border-radius:18px;overflow:hidden;box-shadow:0 18px 36px -24px rgba(60,35,45,.55);aspect-ratio:1/1}
+.cp2-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.cp2 .camp-sample{position:absolute;left:12px;top:12px;right:auto;bottom:auto;z-index:2}
+.cp2-en{display:flex;align-items:center;gap:12px;font-family:var(--serif-en);font-style:italic;font-size:26px;color:var(--plum-d);line-height:1.2;padding-bottom:10px;position:relative;margin:0 0 16px}
+.cp2-en::after{content:"";position:absolute;left:0;bottom:0;width:48px;height:1px;background:var(--plum)}
+.cp2 .camp-flag{position:static;transform:none;font-family:var(--sans,inherit);font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--plum);border-radius:999px;padding:3px 10px;line-height:1.5;box-shadow:none}
+.cp2 .cp2-name{font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:28px;line-height:1.5;letter-spacing:.06em;color:#2F1E28;margin:0;text-align:left;background:none;-webkit-text-fill-color:currentColor}
+.cp2 .cp2-period{display:inline-block;margin:16px 0 0;padding:6px 18px;border-radius:999px;background:#F1E1EA;color:#62304B;font-weight:700;font-size:15.5px;letter-spacing:.02em}
+.cp2-tk{position:relative;display:grid;grid-template-columns:auto 1fr;margin-top:40px;filter:drop-shadow(0 10px 18px rgba(60,35,45,.12))}
+.cp2-tk>p:not(.cp2-rib){margin:0;display:flex;align-items:center;justify-content:center;border:1.5px dashed #C9A3BE}
+.cp2-tk-l{background:#F3E6EE;border-radius:12px 0 0 12px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.45;color:#3E2433;text-align:center;max-width:7.2em;word-break:keep-all;border-right:none!important}
+.cp2-tk-r{background:#fff;border-radius:0 12px 12px 0;padding:16px 10px 10px;font-family:'Shippori Mincho B1',serif;font-weight:700;color:#62304B;font-size:17px;gap:2px;border-left:1.5px dashed #C9A3BE;white-space:nowrap}
+.cp2-tk-r em{font-style:normal;font-size:34px;line-height:1;background:none;-webkit-text-fill-color:currentColor;color:#62304B}
+.cp2-tk-r small{font-size:11.5px;font-weight:500}
+.cp2-rib{position:absolute;right:-6px;top:-22px;z-index:2;margin:0;display:flex;align-items:center;gap:6px;background:#6E9B78;color:#fff;font-weight:700;font-size:13px;line-height:1;padding:7px 12px;border-radius:3px 3px 0 3px;white-space:nowrap}
+.cp2-rib::after{content:"";position:absolute;right:0;bottom:-6px;border-top:6px solid #4E7558;border-right:6px solid transparent}
+.cp2-rib i{display:none}
+.cp2-rib .camp-pill{all:unset}
+.cp2-rib .num{all:unset;font-size:14px}
+.cp2-few{margin:10px 0 0;font-size:13px;color:#7E4060;text-align:right}
+.cp2-end{margin:14px 0 0;font-weight:700;color:#7E4060}
+.cp2-btn{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;min-height:64px;padding:10px 20px;border-radius:999px;background:#6E9B78;color:#fff;text-decoration:none;font-weight:700;font-size:17px;letter-spacing:.04em;box-shadow:0 12px 22px -14px rgba(40,60,45,.7)}
+.cp2-btn .ic{width:28px;height:28px;fill:#fff}
+.cp2-btn .arr{margin-left:4px}
+@media(min-width:960px){
+  .camp.cp2{padding:100px 0 90px}
+  .cp2 .sprig{width:150px;height:250px}
+  .cp2-in{grid-template-columns:1fr 1.05fr;align-items:center;gap:60px}
+  .cp2-ph{aspect-ratio:auto;height:100%;max-height:640px}
+  .cp2-en{font-size:34px}
+  .cp2 .cp2-name{font-size:40px;white-space:nowrap}
+  .cp2 .cp2-period{font-size:18px;padding:8px 24px}
+  .cp2-tk{margin-top:46px}
+  .cp2-tk-l{padding:16px 26px;font-size:18px}
+  .cp2-tk-r{font-size:24px;padding:20px 12px 14px}.cp2-tk-r em{font-size:54px}.cp2-tk-r small{font-size:15px}
+  .cp2-rib{font-size:15px;padding:9px 16px}
+  .cp2-btn{min-height:78px;font-size:20px}
+}
+.cp2-body{width:100%;margin:0!important;max-width:none!important;justify-self:stretch}
+
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
@@ -1921,28 +1968,23 @@ body{line-height:2}
 </div></div>
 
 <!-- 1 キャンペーン（内容・期間・残り人数は下の CAMPAIGN で設定。産後と同じ仕組み） -->
-<section class="camp" id="campaign" hidden>
-  <div class="cp rv">
-    <div class="cp-l">
-      <svg class="cp-hb1" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
-      <svg class="cp-hb2" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
-      <span class="camp-sample" id="camp-sample" hidden>見本・内容は要確認</span>
-      <div class="cp-lt">
-        <span class="camp-flag" id="camp-flag">期間限定</span>
-        <p class="en">Campaign</p>
-        <p class="camp-name" id="camp-name" hidden></p>
-      </div>
-    </div>
-    <div class="cp-r">
+<section class="camp cp2" id="campaign" hidden>
+  <span class="sprig cp2-s1" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span><span class="sprig cp2-s2" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span>
+  <div class="in cp2-in">
+    <figure class="cp2-ph rv"><img data-real="campaign" src="images/campaign.jpg" alt="ほほえむ大人の女性" width="900" height="906" loading="lazy"><span class="camp-sample" id="camp-sample" hidden>見本・内容は要確認</span></figure>
+    <div class="cp2-body rv">
+      <p class="cp2-en">Campaign<span class="camp-flag" id="camp-flag">期間限定</span></p>
+      <h2 class="camp-name cp2-name" id="camp-name" hidden></h2>
+      <p class="cp-period cp2-period" id="camp-period"></p>
       <div class="camp-pop" id="camp-pop" hidden><img id="camp-pop-img" src="" alt=""></div>
-      <p class="cp-period" id="camp-period"></p>
-      <p class="camp-ttl"><span id="camp-offer">初回お試し</span><em id="camp-price">3,900</em><span class="yen">円</span></p>
-      <div class="cp-row">
-        <span id="camp-target">新しいご予約の方</span><i id="camp-sep" aria-hidden="true"></i>
-        <div id="camp-left"><p class="camp-pill">先着<span class="num" id="camp-num"></span>名様</p><p class="camp-few">残りわずかです</p></div>
-        <p class="camp-end" id="camp-end" hidden>受付は終了しました</p>
+      <div class="cp2-tk">
+        <p class="cp2-rib"><span id="camp-target">新しいご予約の方</span><i id="camp-sep" aria-hidden="true"></i><span id="camp-left"><span class="camp-pill">先着<span class="num" id="camp-num"></span>名様</span></span></p>
+        <p class="cp2-tk-l" id="camp-offer">初回お試し 45分</p>
+        <p class="cp2-tk-r"><em id="camp-price">3,900</em>円<small>（税込）</small></p>
       </div>
-      <a class="btn btn-line camp-btn js-line" id="camp-btn" href="#">公式LINEで予約する<span class="arr" aria-hidden="true">→</span></a>
+      <p class="camp-few cp2-few">残りわずかです</p>
+      <p class="camp-end cp2-end" id="camp-end" hidden>受付は終了しました</p>
+      <a class="cp2-btn js-line" id="camp-btn" href="#"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.2 3 11.2c0 2.3 1.3 4.3 3.4 5.6L6 20l3.6-2.1c.8.2 1.6.3 2.4.3 5 0 9-3.2 9-7.1S17 4 12 4z"/></svg>公式LINEで予約する<span class="arr" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
