@@ -1610,106 +1610,90 @@ body{line-height:2}
 /* シニアエステとはのカード：やわらかい地に */
 .ab-card{background:linear-gradient(160deg,#FBF4F7,#F3E6EE)!important;color:var(--ink)!important}
 
-/* ===== FV（シニア）：左にモデル（背景透過）・右に文字。花は桔梗 ===== */
-.sfv{position:relative;overflow:hidden;padding-top:60px;background:radial-gradient(120% 80% at 80% 10%,#FFFFFF 0%,#FBF4F7 40%,#F1E3EC 100%)}
-.sfv-bg{position:absolute;inset:0;pointer-events:none}
-.sfv-bg .kk{position:absolute;display:block;opacity:.9}
-.sfv-bg .kk svg{width:100%;height:100%;display:block}
-.sfv-bg .k1{width:170px;height:170px;right:-58px;top:64px;transform:rotate(14deg);filter:blur(1px);opacity:.8}
-.sfv-bg .k2{width:120px;height:120px;right:96px;top:-20px;transform:rotate(-20deg);filter:blur(5px);opacity:.45}
-.sfv-bg .k3{width:150px;height:150px;left:-50px;bottom:300px;transform:rotate(30deg);filter:blur(4px);opacity:.5}
-.sfv-bg .k4{width:84px;height:84px;left:12px;top:120px;transform:rotate(-8deg);opacity:.8}
-.sfv-bg .k5{width:300px;height:300px;left:-120px;top:-90px;filter:blur(10px);opacity:.25}
-.sfv-arch{position:absolute;left:-6%;top:120px;width:78%;height:470px;border-radius:999px 999px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(243,230,238,.6));box-shadow:inset 0 0 0 1px rgba(126,64,96,.16)}
-.sfv-stage{position:relative;z-index:2;display:grid;grid-template-columns:1fr;min-height:500px}
-.sfv-model{position:absolute;left:-4%;top:96px;width:74%;height:430px;margin:0;display:flex;align-items:flex-end;justify-content:center}
-.sfv-model img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 18px 30px rgba(98,48,75,.18))}
-.sfv-model::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(180deg,rgba(251,244,247,0),#FBF4F7 92%)}
-.sfv-txt{position:relative;padding:18px 20px 30px;display:flex;flex-direction:column}
-.sfv-label{display:flex;flex-direction:column;align-items:flex-end;gap:4px;margin-bottom:12px}
-.sfv-label .en{font-family:var(--serif-en);font-style:italic;font-size:14px;letter-spacing:.14em;color:var(--plum)}
-.sfv-label .pill{font-family:'Kaisei Decol',var(--serif);font-size:15px;letter-spacing:.2em;padding:4px 16px;border-radius:999px;background:#fff;border:1px solid rgba(126,64,96,.4);color:var(--plum-d);box-shadow:0 6px 16px -8px rgba(98,48,75,.35)}
-/* 見出し：スマホは縦書き（右）、写真の上でも読めるように白いにじみ＋うすい帯 */
-.sfv-h1{align-self:flex-end;writing-mode:vertical-rl;font-family:'Shippori Mincho B1',serif;font-weight:700;color:#4A2A3C;font-size:30px;line-height:1.6;letter-spacing:.12em;height:450px;margin-top:-2px;text-shadow:0 0 10px #fff,0 0 18px #fff,0 0 2px #fff}
-.sfv-h1 .l1,.sfv-h1 .l2{display:block}
-.sfv-h1 .l1{font-size:.72em;font-weight:600;color:#6E4A5E;padding-top:.2em}
-.sfv-h1 .l2{padding-top:1.6em}
-.sfv-h1 em{font-style:normal;font-size:1.22em;color:var(--plum-d);background:linear-gradient(90deg,transparent 18%,rgba(232,206,222,.85) 18%,rgba(232,206,222,.85) 70%,transparent 70%)}
-.sfv-sub{margin-top:26px;text-align:center;font-family:var(--serif);font-weight:700;font-size:17.5px;line-height:1.85;color:var(--ink);letter-spacing:.06em}
-.sfv-pts{list-style:none;display:flex;justify-content:center;gap:8px;margin:18px 0 0;padding:0}
-.sfv-pts li{flex:1 1 0;max-width:112px}
-.sfv-pts img{width:100%;height:auto;filter:drop-shadow(0 8px 14px rgba(98,48,75,.22))}
-.sfv-try{display:flex;align-items:baseline;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(126,64,96,.2);color:var(--ink)}
-.sfv-try .t1{font-size:14.5px;padding:1px 10px;border:1px solid rgba(126,64,96,.45);border-radius:4px;color:var(--plum-d)}
-.sfv-try .t2{font-family:var(--serif-en);font-size:24px}.sfv-try .t2 i{font-style:normal;font-size:14px}
-.sfv-try em{font-style:normal;font-family:var(--serif-en);font-weight:500;font-size:44px;line-height:1;color:var(--plum)}
-.sfv-try em span{font-size:18px}.sfv-try small{font-size:12px}
-.sfv-btns{display:none}
+
+/* ===== FV（シニア）12/15：大村さんの Gemini の案（SP・PC）に合わせる
+   背景＝和の個室の写真／左にモデル（切り抜き）／右に白い半透明の板と縦書き／料金カードと電話ボタン／花は桔梗 ===== */
+.sfv{position:relative;overflow:hidden;padding-top:60px;background:#F4ECE6 url(images/fv-bg-sp.jpg) 58% 0/auto 660px no-repeat}
+.sfv::before{content:"";position:absolute;left:0;right:0;top:0;height:660px;background:linear-gradient(180deg,rgba(246,238,240,0) 78%,#F6EEF0 100%);pointer-events:none;z-index:1}
+.sfv-bg{display:none}
+.sfv-stage{position:relative;z-index:2}
+.sfv-model{position:absolute;left:-10%;top:250px;width:76%;height:400px;margin:0;z-index:1}
+.sfv-model img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 20px 26px rgba(60,35,45,.22))}
+.sfv-model::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(180deg,rgba(246,238,240,0),#F6EEF0 92%)}
+.sprig{position:absolute;display:block;pointer-events:none;z-index:4}
+.sprig svg{width:100%;height:100%;display:block}
+.sfv-txt{position:relative;z-index:3;display:flex;flex-direction:column;padding:6px 16px 26px}
+.sfv-label{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+.sfv-label .kk-logo{width:28px;height:28px;display:inline-block}
+.sfv-label .kk-logo svg{width:100%;height:100%;display:block}
+.sfv-label .en{font-family:var(--serif-en);font-style:italic;font-size:22px;letter-spacing:.03em;color:var(--plum-d);text-shadow:0 0 8px #fff,0 0 2px #fff}
+/* 縦書きの板（スマホ）：右から 見出し2行 → シニアエステ → 説明 */
+.sfv-hbox{position:relative;align-self:flex-end;display:flex;flex-direction:column;gap:10px;writing-mode:vertical-rl;height:372px;padding:18px 12px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);box-shadow:0 14px 30px -20px rgba(60,35,45,.45)}
+.sfv-hbox .s1{width:54px;height:90px;right:-16px;top:-34px;transform:rotate(10deg)}
+.sfv-hbox .s2{width:54px;height:90px;left:-18px;bottom:-18px;transform:rotate(-168deg)}
+.sfv-h1{writing-mode:vertical-rl;font-family:'Shippori Mincho B1',serif;font-weight:700;color:#3E2433;font-size:25px;line-height:1.45;letter-spacing:.1em;display:flex;flex-direction:column;gap:2px}
+.sfv-h1 span{display:block}
+.sfv-h1 .l2{padding-top:1em}
+.sfv-h1 .l3{font-size:1.5em;letter-spacing:.2em;padding:0 .1em;margin-right:.15em;color:#3E2433}
+.sfv-sub{writing-mode:vertical-rl;font-family:var(--serif);font-weight:500;font-size:13.5px;line-height:1.75;letter-spacing:.06em;color:var(--ink);display:flex;flex-direction:column;padding-top:.4em}
+.sfv-sub span{display:block}
+.sfv-sub .area{font-size:12px;color:#6E4A5E}
+/* 料金カード */
+.sfv-try{position:relative;align-self:flex-end;margin-top:22px;background:rgba(255,255,255,.92);border:1px solid rgba(126,64,96,.45);outline:3px solid rgba(255,255,255,.8);border-radius:6px;padding:10px 22px 8px;text-align:center;color:var(--ink);box-shadow:0 12px 26px -16px rgba(60,35,45,.5)}
+.sfv-try .t1{font-family:var(--serif);font-weight:700;font-size:15px;margin-right:10px}
+.sfv-try .t2{font-family:var(--serif-en);font-size:20px;color:var(--plum)}.sfv-try .t2 i{font-style:normal;font-size:13px}
+.sfv-try .pr{line-height:1.1}
+.sfv-try em{font-style:normal;font-family:var(--serif-en);font-weight:600;font-size:38px;color:var(--plum-d)}
+.sfv-try .pr span{font-size:16px;font-weight:700}.sfv-try small{font-size:11.5px}
+.sfv-try .c1{width:38px;height:64px;left:-20px;top:-22px;transform:rotate(-30deg)}
+.sfv-try .c2{width:38px;height:64px;right:-18px;bottom:-20px;transform:rotate(150deg)}
+/* 電話ボタン（2行） */
+.sfv-cta{margin-top:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.sfv-telbtn{flex-direction:column;gap:0;width:100%;max-width:440px;min-height:64px!important;border-radius:10px!important;padding:8px 14px!important;line-height:1.5}
+.sfv-telbtn small{font-size:12.5px;font-weight:500;opacity:.9;letter-spacing:.08em}
+.sfv-telbtn span{display:inline-flex;align-items:center;gap:8px;font-size:16.5px}
+.sfv-line{font-size:14.5px;color:var(--plum-d);text-decoration:underline;text-underline-offset:4px}
+.sfv-pts{list-style:none;display:flex;justify-content:center;gap:8px;margin:22px 0 0;padding:0}
+.sfv-pts li{flex:1 1 0;max-width:108px}
+.sfv-pts img{width:100%;height:auto;filter:drop-shadow(0 8px 14px rgba(98,48,75,.2))}
 @media(max-width:959px){
-  .sfv-txt{min-height:500px}
-  .sfv-sub,.sfv-pts,.sfv-try{position:relative;z-index:3}
-  .sfv-sub{background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:16px;padding:14px 12px;margin:22px -4px 0;box-shadow:0 10px 30px -18px rgba(98,48,75,.4)}
+  .sfv-txt{padding-top:4px}
+  .sfv-try{margin-top:16px;margin-right:2px}
 }
 @media(min-width:960px){
-  .sfv{padding-top:76px;min-height:min(100vh,860px)}
-  .sfv-bg .k1{width:300px;height:300px;right:-80px;top:110px}
-  .sfv-bg .k2{width:160px;height:160px;left:3%;top:90px}
-  .sfv-bg .k3{width:240px;height:240px;left:38%;bottom:-60px}
-  .sfv-bg .k4{width:130px;height:130px;left:40%;top:auto;bottom:70px}
-  .sfv-bg .k5{width:520px;height:520px;left:-200px;top:-160px}
-  .sfv-arch{left:4%;top:auto;bottom:0;width:44%;height:86%}
-  .sfv-stage{max-width:1280px;margin:0 auto;grid-template-columns:48% 52%;min-height:calc(min(100vh,860px) - 76px);align-items:center}
-  .sfv-model{position:relative;left:auto;top:auto;width:100%;height:100%;min-height:640px;align-self:end}
-  .sfv-model img{position:absolute;left:4%;bottom:0;width:92%;height:96%}
-  .sfv-txt{grid-column:2;padding:40px 56px 40px 30px;align-items:flex-start}
-  .sfv-txt::before{content:"";position:absolute;inset:10px 10px 10px -20px;border-radius:28px;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 30px 60px -36px rgba(98,48,75,.45);z-index:-1}
-  .sfv-label{flex-direction:row;align-items:center;gap:14px}
-  .sfv-h1{align-self:flex-start;writing-mode:horizontal-tb;height:auto;font-size:56px;line-height:1.45;margin-top:10px;letter-spacing:.1em}
-  .sfv-h1 span.l1,.sfv-h1 span.l2{display:block;padding:0}
-  .sfv-h1 .l1{font-size:.56em}
-  .sfv-h1 em{background:linear-gradient(180deg,transparent 62%,rgba(232,206,222,.9) 62%,rgba(232,206,222,.9) 92%,transparent 92%)}
-  .sfv-sub{text-align:left;font-size:19px;margin-top:18px}
-  .sfv-sub .sp-br{display:none}
-  .sfv-pts{justify-content:flex-start;gap:12px}
-  .sfv-pts li{max-width:128px}
-  .sfv-try{justify-content:flex-start;width:100%}
-  .sfv-btns{display:flex;flex-direction:column;gap:12px;width:100%;max-width:460px;margin-top:20px}
+  .sfv{padding-top:76px;background:#F4ECE6 url(images/fv-bg-pc.jpg) 50% 40%/cover no-repeat}
+  .sfv::before{display:none}
+  .sfv-stage{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:40% 60%;min-height:640px}
+  .sfv-model{position:relative;left:auto;top:auto;width:100%;height:auto;min-height:640px}
+  .sfv-model img{position:absolute;left:0;bottom:0;width:100%;height:100%}
+  .sfv-model::after{display:none}
+  .sfv-txt{grid-column:2;display:grid;grid-template-columns:auto 1fr;grid-template-areas:"big label" "big hbox" "big try" "big cta" "big pts";column-gap:28px;align-content:center;padding:30px 50px 30px 10px}
+  .sfv-txt::before{content:"";position:absolute;inset:22px 26px 22px 120px;background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 30px 60px -36px rgba(60,35,45,.45);z-index:-1}
+  .sfv-label{grid-area:label;justify-self:center;margin:14px 0 4px}
+  .sfv-hbox{grid-area:hbox;writing-mode:horizontal-tb;flex-direction:column;align-items:center;height:auto;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;align-self:auto;gap:12px}
+  .sfv-hbox .sprig{display:none}
+  .sfv-h1{writing-mode:horizontal-tb;font-size:42px;text-align:center;align-items:center;line-height:1.4}
+  .sfv-h1 .l2{padding-top:0;color:var(--plum-d)}
+  /* 大きな縦書き「シニアエステ」は板の左外に */
+  .sfv-h1 .l3{position:absolute;left:-150px;top:10px;writing-mode:vertical-rl;font-size:60px;letter-spacing:.24em;color:#3E2433;text-shadow:0 0 14px #fff,0 0 4px #fff}
+  .sfv-hbox{position:static}
+  .sfv-txt{position:relative}
+  .sfv-sub{writing-mode:horizontal-tb;text-align:center;font-size:16px;padding-top:0;align-items:center;border-top:1px solid rgba(126,64,96,.25);padding-top:12px}
+  .sfv-sub .area{font-size:13px;order:-1;margin-bottom:4px}
+  .sfv-try{grid-area:try;justify-self:center;align-self:auto;margin-top:18px}
+  .sfv-cta{grid-area:cta}
+  .sfv-pts{grid-area:pts;margin-top:16px}
+  .sfv-pts li{max-width:92px}
 }
+
 /* 写真が届くまで出さない枠 */
 .slot:has(img[hidden]){display:none}
 .wy-ph.slot{margin:14px 0 4px}
 .fam-ph{margin:0 auto 22px;max-width:640px;border-radius:18px;overflow:hidden;box-shadow:0 16px 36px -22px rgba(98,48,75,.5)}
 .fam-ph img{width:100%;height:auto}
-.sfv-arch{z-index:0}.sfv-bg .kk{z-index:1}
-
-/* ===== FV：背景写真（Gemini・和の個室）＋切り抜いたモデル（12/15） ===== */
-.sfv{background:#F4ECE6 url(images/fv-bg-sp.jpg) 70% 0/100% auto no-repeat}
-.sfv::before{content:"";position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(90deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.42) 78%),linear-gradient(180deg,rgba(251,244,247,0) 60%,#F6EEF0 100%);z-index:1;pointer-events:none}
-.sfv-arch{display:none}
-.sfv-bg{z-index:1}
-.sfv-bg .k1,.sfv-bg .k2,.sfv-bg .k5{display:none}
-.sfv-model{left:-8%;top:150px;width:78%;height:420px}
-.sfv-model::after{background:linear-gradient(180deg,rgba(246,238,240,0),#F6EEF0 92%);height:60px}
-.sfv-model img{filter:drop-shadow(0 20px 26px rgba(60,35,45,.22))}
-.sfv-txt{background:linear-gradient(180deg,transparent 560px,#F6EEF0 560px)}
-@media(min-width:960px){
-  .sfv{background:#F4ECE6 url(images/fv-bg-pc.jpg) 50% 50%/cover no-repeat}
-  .sfv::before{height:auto;bottom:0;background:linear-gradient(90deg,rgba(255,255,255,0) 35%,rgba(255,255,255,.25) 60%,rgba(255,255,255,.35))}
-  .sfv-model{left:auto;top:auto;width:100%;height:100%}
-  .sfv-model::after{display:none}
-  .sfv-model img{left:6%;width:90%;height:94%}
-  .sfv-txt{background:none}
-  .sfv-bg .k4{display:none}
-}
-@media(max-width:959px){
-  .sfv{background-size:auto 640px;background-position:58% 0}
-  .sfv::before{height:640px;background:linear-gradient(90deg,rgba(255,255,255,0) 35%,rgba(255,255,255,.35) 80%),linear-gradient(180deg,rgba(246,238,240,0) 72%,#F6EEF0 100%)}
-  .sfv-txt{background:linear-gradient(180deg,transparent 620px,#F6EEF0 620px)}
-  .sfv-model{top:190px;height:440px}
-  .sfv-h1{padding:14px 8px;border-radius:999px;background:linear-gradient(90deg,rgba(255,255,255,.7),rgba(255,255,255,.55));-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);height:470px}
-  .sfv-bg .k4{display:none}
-}
-@media(max-width:959px){.sfv-h1{height:392px}.sfv-h1 .l2{padding-top:1.1em}}
+/* シニアエステとはのカード：やわらかい地に */
+.ab-card{background:linear-gradient(160deg,#FBF4F7,#F3E6EE)!important;color:var(--ink)!important}
+@media(max-width:959px){.sfv-model{left:-17%;top:300px;width:74%;height:380px}}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
@@ -1745,31 +1729,26 @@ body{line-height:2}
   <div class="sfv-stage">
     <figure class="sfv-model"><img src="images/fv-model.webp" alt="やさしくほほえむ60代の女性" width="1000" height="1250" fetchpriority="high"></figure>
     <div class="sfv-txt">
-      <p class="sfv-label"><span class="en">Senior Esthetic</span><span class="pill">シニアエステ</span></p>
-      <h1 class="sfv-h1"><span class="l1">いくつになっても、</span><span class="l2"><em>美しく</em>健やかに。</span><span class="vh">長岡京市のシニアエステ（大人女性のエステ）</span></h1>
-      <p class="sfv-sub">しわ・たるみ・肩こりに。<br>年齢や体調に合わせた、<br class="sp-br">やさしいエステです。</p>
+      <p class="sfv-label"><span class="kk-logo" aria-hidden="true"><svg viewBox="-180 -180 360 360" aria-hidden="true"><use href="#fl-hibiscus"/></svg></span><span class="en">Senior Esthetic</span></p>
+      <div class="sfv-hbox"><span class="sprig s1" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span><span class="sprig s2" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span>
+        <h1 class="sfv-h1"><span class="l1">いくつになっても、</span><span class="l2">美しく健やかに。</span><span class="l3">シニアエステ</span></h1>
+        <p class="sfv-sub"><span class="area">長岡京市のシニアエステ（大人女性のエステ）</span><span>しわ・たるみ・肩こりに。</span><span>年齢や体調に合わせた、やさしいエステです。</span></p>
+      </div>
+      <div class="sfv-try"><span class="sprig c1" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span><span class="sprig c2" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span>
+        <p><span class="t1">初回お試し</span><span class="t2">45<i>分</i></span></p><p class="pr"><em>3,900</em><span>円</span><small>（税込）</small></p>
+      </div>
+      <div class="sfv-cta">
+        <a class="btn btn-tel btn-big sfv-telbtn" href="tel:0752022472"><small>まずはお気軽にご相談ください</small><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>お電話でのご予約・お問い合わせ</span></a>
+        <a class="sfv-line js-line" href="#">公式LINEでのご予約・ご相談はこちら ›</a>
+      </div>
       <ul class="sfv-pts">
         <li><img src="images/badge-1.png" alt="歴15年セラピスト" width="300" height="304"></li>
         <li><img src="images/badge-2.png" alt="体調に合わせて" width="300" height="304"></li>
         <li><img src="images/badge-3.png" alt="ご家族の付き添いOK" width="300" height="304"></li>
       </ul>
-      <p class="sfv-try"><span class="t1">初回お試し</span><span class="t2">45<i>分</i></span><em>3,900<span>円</span></em><small>（税込）</small></p>
-      <div class="sfv-btns">
-        <a class="btn btn-tel btn-gold btn-big" href="tel:0752022472"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話で予約 075-202-2472<span class="arr" aria-hidden="true">›</span></a>
-        <a class="btn btn-line btn-gold js-line" href="#">公式LINEで予約・相談<span class="arr" aria-hidden="true">›</span></a>
-      </div>
     </div>
   </div>
 </section>
-
-<!-- スマホだけ：予約ボタンはFVのすぐ下の帯に（FVをすっきりさせる） -->
-<div class="fv-cta-sp">
-  <p class="fv-cta-h">ご予約・ご相談（お電話・公式LINE）</p>
-  <div class="fv-cta-btns">
-        <a class="btn btn-tel btn-gold btn-big" href="tel:0752022472"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話で予約 075-202-2472<span class="arr" aria-hidden="true">›</span></a>
-        <a class="btn btn-line btn-gold js-line" href="#">公式LINEで予約・相談<span class="arr" aria-hidden="true">›</span></a>
-        </div>
-</div>
 
 <div class="marquee" aria-hidden="true"><div class="track">
   <span>Senior Esthetic<i>✦</i>Face Care<i>✦</i>Body Care<i>✦</i>Relaxation<i>✦</i>Graceful Days<i>✦</i></span>
