@@ -197,6 +197,15 @@ section{padding:70px 0}
 .sheet .u{color:#1a55b0}
 .sheet td.c{text-align:center;color:#c0392b;font-weight:700}
 .mini-csv td.y{text-align:center}
+.sheet-info{text-align:center;font-weight:700;font-size:14px;margin-top:10px;line-height:1.7}
+.sheet-info b{font-family:Montserrat,sans-serif;font-size:1.4em;color:var(--orange);margin:0 .1em}
+.sheet-info span{display:inline-block;font-size:12px;color:#7a6a50;margin-left:.5em}
+.sheet-scroll{max-height:440px;overflow:auto;position:relative}
+.sheet-scroll .sheet-bar{position:sticky;left:0}
+.sheet-scroll thead tr:first-child th{position:sticky;top:0;z-index:2}
+.sheet-scroll thead tr.h td,.sheet-scroll thead tr.h th{position:sticky;top:27px;z-index:2;background:#f7f4e6}
+.sheet-scroll thead tr.h th{background:#e9ede9}
+.sheet small{font-size:11px;color:#7a6a50;margin-left:.3em}
 .sample .cap{font-size:12px;color:var(--ink2);margin-top:8px;text-align:right}
 .order{margin-top:56px;text-align:center}
 .order h3{font-weight:900;font-size:clamp(20px,3vw,28px);line-height:1.6}
@@ -1031,23 +1040,47 @@ footer .bt-logo small{color:#f4cf5e}
 
     <div class="sample" id="sample">
       <h3>納品ファイルサンプル</h3>
-      <div class="sheet">
+      <p class="sheet-info">全<b>1,000</b>キーワード（2026年12月15日の結果）のうち、<wbr>広告が<wbr>出ている<wbr>キーワードを<wbr>中心に30行を<wbr>抜き出しています。<wbr><span>表の中は<wbr>スクロールできます</span></p>
+      <div class="sheet sheet-scroll">
         <div class="sheet-bar">2026年12月15日の結果_ビジたね</div>
         <table>
-          <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead>
+          <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr>
+            <tr class="h"><th>1</th><td>キーワード</td><td>広告出稿の有無</td><td>広告の遷移先URL</td><td>調査日</td><td>検索ステータス</td><td>備考</td></tr></thead>
           <tbody>
-            <tr class="h"><th>1</th><td>キーワード</td><td>広告出稿の有無</td><td>広告の遷移先URL</td><td>調査日</td><td>検索ステータス</td><td>備考</td></tr>
-            <tr><th>39</th><td>はいよろこんで</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
-            <tr><th>40</th><td>はんこレス</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>40</th><td>はんこレス</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか5件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
             <tr><th>41</th><td>ふたりのオルケスタ</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
-            <tr><th>97</th><td>エアーイオナイザー</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
-            <tr><th>123</th><td>カーシート</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>97</th><td>エアーイオナイザー</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか5件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>98</th><td>エクストラネット</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>123</th><td>カーシート</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか4件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
             <tr><th>124</th><td>カードキャプターズ</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
-            <tr><th>370</th><td>プリンター</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>178</th><td>ササフネ</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか1件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>179</th><td>サセックス稿本</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>206</th><td>ステューディオス</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか1件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>207</th><td>ストロボ</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>276</th><td>ニッカズボン</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか4件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>277</th><td>ニッカボッカー</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>301</th><td>ハーフサイズカメラ</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>302</th><td>ハーン文庫</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>354</th><td>ブタの貯金箱</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>355</th><td>ブティックホテル</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>370</th><td>プリンター</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか4件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>371</th><td>プレイハウス</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>388</th><td>ポリオレフィン</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>389</th><td>ポーンとキング</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>397</th><td>マニキュア</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>398</th><td>マンゼ</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>538</th><td>印紙税納付計器</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>550</th><td>同時通訳</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか3件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>656</th><td>悲愴</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>864</th><td>翻訳者</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>867</th><td>脂質ナノ粒子</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>874</th><td>自動車抵当</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>978</th><td>食器洗い乾燥機</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…<small>（ほか5件）</small></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>984</th><td>駐車禁止標識</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="cap">※実際の<wbr>納品ファイル<wbr>（2026年12月15日の<wbr>結果・<wbr>1,000キーワード）から、<wbr>一部の行を<wbr>抜き出して<wbr>います。<wbr>広告が<wbr>出ている<wbr>キーワードには<wbr>「〇」と<wbr>遷移先URLが<wbr>入ります。</p>
+      <p class="cap">※実際の<wbr>納品ファイルの<wbr>一部です。<wbr>広告が<wbr>出ている<wbr>キーワードには<wbr>「〇」と<wbr>遷移先URLが<wbr>入ります<wbr>（URLは<wbr>一部を<wbr>省略して<wbr>表示）。</p>
     </div>
 
     <div class="order" id="order">

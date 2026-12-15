@@ -11,10 +11,9 @@ https://810eigo-droid.github.io/lp-preview/business-no-tane-e2/
 | 退会のお手続き | https://810eigo-droid.github.io/lp-preview/business-no-tane-e2/taikai.html |
 | 注文の完了 | https://810eigo-droid.github.io/lp-preview/business-no-tane-e2/thanks.html |
 
-## お客様に選んでいただき中（2026-12-15）：納品ファイルサンプルの表
-- A（いまのLP）：7行 → https://810eigo-droid.github.io/lp-preview/business-no-tane-e2/#sample
-- B：30行・表の中をスクロール（広告あり19行を全部）→ https://810eigo-droid.github.io/lp-preview/business-no-tane-e2/sample-b/#sample
-- 決まったら、選ばれた表を直下の index.html に入れ、sample-b/ は消すか zz-boto/ へ
+## 納品ファイルサンプルの表（2026-12-15 お客様が B に決定）
+- B（30行・表の中をスクロール）を直下の index.html に入れた
+- sample-b/ は、お客様に送ったURLが開くように ../#sample へ移る案内だけ残している（納品後にフォルダごと消す）
 
 ## ボツ・過去の案（zz-boto/）
 新しい順：e（E案）・d（D案 キャラクター）・c（C案 写真の人物）・b（B案 ブロック体）・a（初版）
