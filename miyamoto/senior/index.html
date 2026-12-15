@@ -1826,6 +1826,59 @@ body{line-height:2}
 }
 .cr2-num .en{white-space:nowrap}@media(min-width:960px){.fm2-h h2{white-space:nowrap;font-size:32px}.fm2-top{grid-template-columns:1.3fr 1fr}}.fm2-dl dt{grid-column:2}.fm2-dl dd{grid-column:2}
 
+/* ===== 10 Reservation（12/15 参考画像） ===== */
+.rs2{position:relative;overflow:hidden;background:#FAF6F1;padding:60px 0 54px;color:var(--ink)}
+.rs2 .sprig{width:90px;height:150px;z-index:0}
+.rs2-s1{right:-14px;top:-8px;transform:rotate(200deg)}
+.rs2-s2{left:-14px;bottom:40px;transform:rotate(-24deg)}
+.rs2-in{position:relative;z-index:1;display:grid;gap:26px}
+.rs2-ph{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 18px 36px -24px rgba(60,35,45,.55);aspect-ratio:1/1}
+.rs2-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.rs2-hd{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.rs2-num{position:relative;padding-right:22px;line-height:1}
+.rs2-num::after{content:"";position:absolute;right:2px;top:-6px;width:1px;height:58px;background:var(--plum);transform:rotate(28deg)}
+.rs2-num .n{font-family:var(--serif-en);font-size:46px;color:var(--plum)}
+.rs2-en{display:flex;flex-direction:column;font-family:var(--serif-en);color:var(--plum-d);line-height:1.25}
+.rs2-en span{font-size:22px;font-style:italic;letter-spacing:.02em}
+.rs2-en i{font-size:16px;color:var(--plum);opacity:.9}
+.rs2-h{font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:22px;line-height:1.65;letter-spacing:.06em;color:#3E2433}
+.rs2-lead{margin-top:12px;font-size:15px;line-height:1.8}
+.rs2-tk{display:grid;grid-template-columns:auto 1fr;margin-top:20px;filter:drop-shadow(0 10px 18px rgba(60,35,45,.12))}
+.rs2-tk p{margin:0;display:flex;align-items:center;justify-content:center;border:1.5px dashed #C9A3BE}
+.rs2-tk-l{flex-direction:column;background:#F3E6EE;border-radius:12px 0 0 12px;padding:12px 16px;font-weight:700;font-size:15px;line-height:1.45;color:#3E2433;border-right:none!important}
+.rs2-tk-l b{font-size:19px}
+.rs2-tk-r{background:#fff;border-radius:0 12px 12px 0;padding:10px 12px;font-family:'Shippori Mincho B1',serif;font-weight:700;color:#62304B;font-size:20px;gap:2px;border-left:1.5px dashed #C9A3BE}
+.rs2-tk-r em{font-style:normal;font-size:40px;letter-spacing:.01em;line-height:1}
+.rs2-tk-r small{font-size:13px;font-family:inherit;font-weight:500}
+.rs2-btns{display:grid;gap:12px;margin-top:22px}
+.rs2-btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:68px;padding:10px 20px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:16px;line-height:1.4;text-align:left;box-shadow:0 12px 22px -14px rgba(60,35,45,.6)}
+.rs2-btn .ic{flex:none;width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+.rs2-btn small{display:block;font-size:12.5px;font-weight:500;opacity:.9;letter-spacing:.04em}
+.rs2-tel{background:linear-gradient(135deg,#8E4C6E,#62304B)}
+.rs2-line{background:#8FB096}
+.rs2-line .ic{fill:#fff;stroke:none}
+.rs2-note{margin-top:16px;font-size:14px;line-height:1.8;color:var(--ink)}
+.rs2-sango{position:relative;z-index:1;max-width:1100px;margin:34px auto 0;padding:0 22px;font-size:12.5px;line-height:1.8;color:#7a6670;text-align:center}
+@media(min-width:960px){
+  .rs2{padding:110px 0 90px}
+  .rs2 .sprig{width:150px;height:250px}
+  .rs2-in{grid-template-columns:1fr 1.05fr;align-items:center;gap:60px}
+  .rs2-ph{aspect-ratio:auto;height:100%;max-height:640px}
+  .rs2-num .n{font-size:64px}
+  .rs2-num::after{height:80px}
+  .rs2-en span{font-size:30px}.rs2-en i{font-size:22px}
+  .rs2-h{font-size:34px;white-space:nowrap}
+  .rs2-lead{font-size:17px}
+  .rs2-tk-l{padding:16px 26px;font-size:18px}.rs2-tk-l b{font-size:24px}
+  .rs2-tk-r em{font-size:54px}.rs2-tk-r{font-size:24px}
+  .rs2-btns{grid-template-columns:1fr 1fr;gap:18px}
+  .rs2-btn{min-height:80px;font-size:17px}
+}
+.rs2 .rv{padding-left:0;padding-right:0;max-width:none}
+.rs2-num .n{font-variant-numeric:lining-nums;font-family:'Cormorant Garamond','Shippori Mincho B1',serif;font-feature-settings:"lnum" 1}
+.rs2-tk-r small{white-space:nowrap}
+@media(max-width:959px){.rs2-tk-r em{font-size:34px}.rs2-tk-r{font-size:17px}.rs2-tk-r small{font-size:11.5px}.rs2-tk-l{padding:10px 12px;font-size:14px}}
+
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
@@ -2136,25 +2189,23 @@ body{line-height:2}
   </div>
 </section>
 
-<!-- 14 締め・ご予約 -->
-<section class="close" id="reserve">
-  <div class="flora dk p1 sway" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
-  <div class="flora dk p2 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
-  <div class="flora dk p3 sway d3" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
-  <figure class="close-ph slot" aria-hidden="true"><img data-real="close" hidden src="" alt="" width="1200" height="800" loading="lazy"></figure>
-  <div class="in">
-    <p class="en">Reservation</p>
-    <p class="close-big rv" aria-hidden="true">Graceful days.</p>
-    <h2 class="rv">まずは45分のお試しから、<br>お気軽にご相談ください。</h2>
-    <p>ご予約・ご相談は、お電話か公式LINEで承ります。</p>
-    <p class="try">初回お試し 45分<em>3,900</em>円<small>（税込）</small></p>
-    <div class="close-btns">
-      <a class="btn btn-tel btn-big" href="tel:0752022472"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話で予約 075-202-2472</a>
-      <a class="btn btn-line js-line" href="#">公式LINEで予約・相談<span class="arr" aria-hidden="true">→</span></a>
+<section class="rs2" id="reserve">
+  <span class="sprig rs2-s1" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span><span class="sprig rs2-s2" aria-hidden="true"><svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 196C58 150 62 110 56 60" fill="none" stroke="#7FA07F" stroke-width="2.4" stroke-linecap="round"/><path d="M58 150C40 140 26 142 16 152C30 160 46 160 58 150Z" fill="#9DBB9F"/><path d="M60 120C78 108 94 110 104 118C92 128 74 130 60 120Z" fill="#8FB08F"/><path d="M57 92C44 86 34 88 28 95C38 101 49 100 57 92Z" fill="#A9C6A6"/><path d="M58 104C72 96 84 80 86 66" fill="none" stroke="#7FA07F" stroke-width="1.8"/><svg x="20" y="10" width="76" height="76" viewBox="-180 -180 360 360"><use href="#fl-hibiscus"/></svg><svg x="70" y="44" width="40" height="40" viewBox="-180 -180 360 360"><use href="#fl-hibiscus" transform="rotate(30)"/></svg><path d="M50 168c-6-4-8-12-4-18c6 2 8 10 4 18z" fill="#8E5A8C"/></svg></span>
+  <div class="in rs2-in">
+    <figure class="rs2-ph rv"><img data-real="close" src="images/reserve.jpg" alt="和室でほほえむ女性" width="900" height="906" loading="lazy"></figure>
+    <div class="rs2-body">
+      <div class="rs2-hd rv"><p class="rs2-num"><span class="n">10</span></p><p class="rs2-en"><span>Reservation</span><i>Graceful days.</i></p></div>
+      <h2 class="rs2-h rv">まずは45分のお試しから、<br>お気軽にご相談ください。</h2>
+      <p class="rs2-lead rv">ご予約・ご相談は、お電話か公式LINEで承ります。</p>
+      <div class="rs2-tk rv"><p class="rs2-tk-l">初回お試し<b>45分</b></p><p class="rs2-tk-r"><em>3,900</em>円<small>（税込）</small></p></div>
+      <div class="rs2-btns rv">
+        <a class="rs2-btn rs2-tel" href="tel:0752022472"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>お電話での<br>ご予約・ご相談<small>075-202-2472</small></span></a>
+        <a class="rs2-btn rs2-line js-line" href="#"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.2 3 11.2c0 2.3 1.3 4.3 3.4 5.6L6 20l3.6-2.1c.8.2 1.6.3 2.4.3 5 0 9-3.2 9-7.1S17 4 12 4z"/></svg><span>公式LINEでの<br>ご予約・ご相談</span></a>
+      </div>
+      <p class="rs2-note rv">ご家族の付き添いもどうぞ。お部屋にいっしょに入っていただけます。</p>
     </div>
-    <p class="kids">ご家族の付き添いもどうぞ。お部屋にいっしょに入っていただけます。</p>
-    <p class="sango">長岡京市のみやもと鍼灸整骨院では、60代以上の大人の女性のための<b>シニアエステ</b>を行っています。向日市・大山崎町からもお越しいただけます。</p>
   </div>
+  <p class="rs2-sango">長岡京市のみやもと鍼灸整骨院では、60代以上の大人の女性のための<b>シニアエステ</b>を行っています。向日市・大山崎町からもお越しいただけます。</p>
 </section>
 </main>
 
