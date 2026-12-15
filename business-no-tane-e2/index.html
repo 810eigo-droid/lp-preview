@@ -195,6 +195,8 @@ section{padding:70px 0}
 .sheet tbody th{background:#e9ede9;text-align:center;font-weight:500;color:#555;width:34px;font-size:11px}
 .sheet .h td{font-weight:700;background:#f7f4e6}
 .sheet .u{color:#1a55b0}
+.sheet td.c{text-align:center;color:#c0392b;font-weight:700}
+.mini-csv td.y{text-align:center}
 .sample .cap{font-size:12px;color:var(--ink2);margin-top:8px;text-align:right}
 .order{margin-top:56px;text-align:center}
 .order h3{font-weight:900;font-size:clamp(20px,3vw,28px);line-height:1.6}
@@ -865,14 +867,14 @@ footer .bt-logo small{color:#f4cf5e}
       <span class="entry-tab">＼ いつでも解約可能 ／</span>
       <h2>新しい<wbr>市場を<wbr>探すための<wbr>情報源を、<br>毎月<wbr>お手元に。</h2>
       <div class="mini-csv" aria-label="届くデータの見本">
-        <div class="mc-bar"><i></i><i></i><i></i><span>business-no-tane.csv</span></div>
+        <div class="mc-bar"><i></i><i></i><i></i><span>2026年12月15日の結果_ビジたね</span></div>
         <table>
-          <tr><th>キーワード</th><th>広告</th><th>遷移先URL</th></tr>
-          <tr><td>（キーワード A）</td><td class="y">あり</td><td>https://example.com/…</td></tr>
-          <tr><td>（キーワード B）</td><td class="y">あり</td><td>https://example.jp/…</td></tr>
-          <tr><td>（キーワード C）</td><td>なし</td><td>—</td></tr>
+          <tr><th>キーワード</th><th>広告出稿</th><th>遷移先URL</th></tr>
+          <tr><td>はんこレス</td><td class="y">〇</td><td>https://www.google.co.jp/goto?…</td></tr>
+          <tr><td>カーシート</td><td class="y">〇</td><td>https://www.google.co.jp/goto?…</td></tr>
+          <tr><td>はいよろこんで</td><td></td><td></td></tr>
         </table>
-        <p class="mc-cap">↑ こんな一覧が、CSVで週5回届きます（見本）</p>
+        <p class="mc-cap">↑ 実際の納品ファイルから一部抜粋。こんな一覧が週5回届きます</p>
       </div>
       <p class="yen">月額 <b>4,980</b>円<span>（税込）</span></p>
       <ul>
@@ -1030,20 +1032,22 @@ footer .bt-logo small{color:#f4cf5e}
     <div class="sample" id="sample">
       <h3>納品ファイルサンプル</h3>
       <div class="sheet">
-        <div class="sheet-bar">business-no-tane_sample.csv</div>
+        <div class="sheet-bar">2026年12月15日の結果_ビジたね</div>
         <table>
-          <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead>
+          <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead>
           <tbody>
-            <tr class="h"><th>1</th><td>キーワード</td><td>広告出稿</td><td>広告の遷移先URL</td><td>調査日</td><td>検索ステータス</td></tr>
-            <tr><th>2</th><td>（サンプルキーワード A）</td><td>あり</td><td class="u">https://example.com/lp/a/</td><td>2026/11/20</td><td>完了</td></tr>
-            <tr><th>3</th><td>（サンプルキーワード B）</td><td>あり</td><td class="u">https://example.jp/service/b</td><td>2026/11/20</td><td>完了</td></tr>
-            <tr><th>4</th><td>（サンプルキーワード C）</td><td>なし</td><td></td><td>2026/11/20</td><td>完了</td></tr>
-            <tr><th>5</th><td>（サンプルキーワード D）</td><td>あり</td><td class="u">https://example.net/item/d</td><td>2026/11/20</td><td>完了</td></tr>
-            <tr><th>6</th><td>（サンプルキーワード E）</td><td>あり</td><td class="u">https://example.co.jp/e/</td><td>2026/11/20</td><td>完了</td></tr>
+            <tr class="h"><th>1</th><td>キーワード</td><td>広告出稿の有無</td><td>広告の遷移先URL</td><td>調査日</td><td>検索ステータス</td><td>備考</td></tr>
+            <tr><th>39</th><td>はいよろこんで</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>40</th><td>はんこレス</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>41</th><td>ふたりのオルケスタ</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>97</th><td>エアーイオナイザー</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>123</th><td>カーシート</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>124</th><td>カードキャプターズ</td><td class="c"></td><td class="u"></td><td>2026/12/15</td><td>success</td><td></td></tr>
+            <tr><th>370</th><td>プリンター</td><td class="c">〇</td><td class="u">https://www.google.co.jp/goto?gsessionid=…</td><td>2026/12/15</td><td>success</td><td></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="cap">※仮の<wbr>表示です。<wbr>実際の<wbr>納品ファイルの<wbr>画面に<wbr>差し替えます。</p>
+      <p class="cap">※実際の<wbr>納品ファイル<wbr>（2026年12月15日の<wbr>結果・<wbr>1,000キーワード）から、<wbr>一部の行を<wbr>抜き出して<wbr>います。<wbr>広告が<wbr>出ている<wbr>キーワードには<wbr>「〇」と<wbr>遷移先URLが<wbr>入ります。</p>
     </div>
 
     <div class="order" id="order">
