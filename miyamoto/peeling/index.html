@@ -401,6 +401,40 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   .fv2-sp img{top:-30px;height:440px}
 }
 @media(max-width:370px){.fv2-sp{height:260px}.fv2 .fv-pts li{font-size:12.5px;max-width:none}}
+/* 03 Area：参考画像のカード・PCは斜め下へ階段状に */
+.ar3{position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 45% at 92% 6%,rgba(214,232,226,.75),transparent 70%),radial-gradient(ellipse 55% 40% at 4% 96%,rgba(220,234,240,.8),transparent 70%),linear-gradient(180deg,#F7FAF9,#EFF6F3)!important}
+.ar3-f1,.ar3-f2{position:absolute;pointer-events:none;z-index:0}
+.ar3-f1 img,.ar3-f2 img{width:100%;height:auto;display:block}
+.ar3-f1{right:-6px;top:-6px;width:84px}
+.ar3-f2{left:-10px;bottom:10px;width:60px;opacity:.85}
+.ar3 .in{position:relative;z-index:1}
+.ar3-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin-top:22px;padding-bottom:44px}
+.ar3-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 14px 30px -22px rgba(40,70,60,.55);border:1px solid rgba(201,184,140,.45);position:relative}
+.ar3-card:nth-child(even){top:44px}
+.ar3-card .ph{margin:0;aspect-ratio:10/9;border-radius:0;background:#EEF4F1}
+.ar3-card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ar3-tx{padding:12px 8px 16px;text-align:center;background:linear-gradient(180deg,#fff,#F6FAF8)}
+.ar3-tx b{display:block;font-family:var(--serif);font-size:20px;letter-spacing:.06em;color:var(--blue-d);font-weight:600;line-height:1.3}
+.ar3-dv{display:flex;align-items:center;gap:6px;justify-content:center;margin:6px auto 6px;width:80%}
+.ar3-dv::before,.ar3-dv::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(201,184,140,.8),transparent)}
+.ar3-dv img{width:18px;height:auto}
+.ar3-tx span{display:block;font-size:15px;line-height:1.6;color:var(--ink2)}
+.ar3 .ar-note{margin-top:14px}
+@media(min-width:960px){
+  .ar3-f1{width:150px}.ar3-f2{width:90px;left:20px;bottom:40px}
+  .ar3-grid{grid-template-columns:repeat(3,1fr);gap:28px 34px;max-width:980px;margin:34px auto 0;padding-bottom:120px}
+  .ar3-card:nth-child(even){top:0}
+  .ar3-card:nth-child(3n+2){top:60px}
+  .ar3-card:nth-child(3n){top:120px}
+  .ar3-tx{padding:16px 14px 20px}
+  .ar3-tx b{font-size:26px}
+  .ar3-tx span{font-size:16px}
+  .ar3 .ar-note{text-align:center}
+}
+.ar3-tx span{letter-spacing:0}
+@media(max-width:959px){.ar3-tx{padding:12px 4px 16px}}
+@media(min-width:960px){.ar3-br{display:none}}
+.ar3-card{display:flex;flex-direction:column}.ar3-tx{flex:1}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -468,13 +502,14 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec" id="area">
-  <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-24deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
+<section class="sec ar3" id="area">
+  <span class="ar3-f1"><img src="images/su/cornerR.png" alt=""></span>
+  <span class="ar3-f2"><img src="images/su/s2.png" alt=""></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">03</span><span class="en">Area</span></p><h2>お顔だけでなく、<br>からだにも。</h2></div>
     <p class="lead">ホワイトスノーピールは、お顔のほか、からだのいろいろな部位に受けていただけます。</p>
-    <div class="ar-grid">
-      <div class="ar rv main"><b>顔・首</b><span>お顔と首を、合わせてケアします</span></div><div class="ar rv"><b>背中（上）</b><span>自分では手の届きにくい背中も</span></div><div class="ar rv"><b>背中（下）</b><span>ざらつきが気になりやすいところ</span></div><div class="ar rv"><b>手の甲</b><span>年齢が出やすい手もとに</span></div><div class="ar rv"><b>ひざ</b><span>黒ずみが気になる方に</span></div><div class="ar rv"><b>ヒップ</b><span>お手入れしにくいところも</span></div>
+    <div class="ar3-grid">
+      <div class="ar3-card rv"><figure class="ph " data-img="area-face"><img alt="顔・首" hidden></figure><div class="ar3-tx"><b>顔・首</b><i class="ar3-dv"><img src="images/su/s3.png" alt=""></i><span>お顔と首を、<br class="ar3-br">合わせてケアします</span></div></div><div class="ar3-card rv"><figure class="ph " data-img="area-back-up"><img alt="背中（上）" hidden></figure><div class="ar3-tx"><b>背中（上）</b><i class="ar3-dv"><img src="images/su/s3.png" alt=""></i><span>自分では<br class="ar3-br">手の届きにくい<br class="ar3-br">背中も</span></div></div><div class="ar3-card rv"><figure class="ph " data-img="area-back-lo"><img alt="背中（下）" hidden></figure><div class="ar3-tx"><b>背中（下）</b><i class="ar3-dv"><img src="images/su/s3.png" alt=""></i><span>ざらつきが<br class="ar3-br">気になり<br class="ar3-br">やすいところ</span></div></div><div class="ar3-card rv"><figure class="ph " data-img="area-hand"><img alt="手の甲" hidden></figure><div class="ar3-tx"><b>手の甲</b><i class="ar3-dv"><img src="images/su/s3.png" alt=""></i><span>年齢が出やすい<br class="ar3-br">手もとに</span></div></div><div class="ar3-card rv"><figure class="ph " data-img="area-knee"><img alt="ひざ" hidden></figure><div class="ar3-tx"><b>ひざ</b><i class="ar3-dv"><img src="images/su/s3.png" alt=""></i><span>黒ずみが<br class="ar3-br">気になる方に</span></div></div><div class="ar3-card rv"><figure class="ph " data-img="area-hip"><img alt="ヒップ" hidden></figure><div class="ar3-tx"><b>ヒップ</b><i class="ar3-dv"><img src="images/su/s3.png" alt=""></i><span>お手入れ<br class="ar3-br">しにくいところも</span></div></div>
     </div>
     <p class="ar-note">ご結婚式の前に、うなじ・わきなどのケアもご相談いただけます。からだの部位の料金・時間は、お気軽にお問い合わせください。</p>
   </div>
