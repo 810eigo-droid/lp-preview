@@ -2090,6 +2090,10 @@ html.at-rs .totop{bottom:calc(16px + env(safe-area-inset-bottom))!important}
 .sfv-sp-tk{bottom:15%}
 @media(max-width:370px){.sfv-sp-tk{bottom:12.5%}}
 @media(min-width:410px){.sfv-sp-tk{bottom:20%}}
+/* 12/16 大村さん：下のバーのボタンが紫っぽい → 電話は FV の電話ボタンと同じローズ、LINE はアイボリーにローズの線 */
+.fix .btn.b-tel{background:linear-gradient(180deg,#D47F96,#B0546E)!important;color:#fff!important;border:0!important;box-shadow:0 6px 14px -8px rgba(176,84,110,.7)}
+.fix .btn.btn-line{background:linear-gradient(180deg,#FFFDFB,#FBF1EE)!important;color:#A9566C!important;border:1.5px solid #D9A0AE!important;box-shadow:none}
+.fix .btn.btn-line::before{border-color:#D9A0AE!important;color:#A9566C!important}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
