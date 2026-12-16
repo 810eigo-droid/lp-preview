@@ -14,8 +14,8 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
 <meta name="robots" content="noai, noimageai">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>結-yui-繋がる｜変身・同行・傾聴サポート｜兵庫県南部・香川・徳島</title>
-<meta name="description" content="結-yui-繋がるは、兵庫県南部・香川県・徳島県で大人の恋愛・変身、女性限定の同行、ネット商品選定、電話・対面の傾聴をサポート。料金・ご予約の流れをご案内。お電話の受付は10:00〜22:00。">
+<title>結-yui-繋がる｜変身・同行・傾聴・お片付けサポート｜兵庫県南部・香川・徳島</title>
+<meta name="description" content="結-yui-繋がるは、兵庫県南部・香川県・徳島県で大人の恋愛・変身、女性限定の同行・お片付け、ネット商品選定、電話・対面の傾聴をサポート。料金・ご予約の流れをご案内。お電話の受付は10:00〜22:00。">
 <!-- 制作中の見本（TAF Design・2026-11-26）。文章は drafts/2026-11-26-copy-v2-framework.md。写真・ロゴは仮（ロゴは名刺から切り抜いた仮のもの。お客様から元のロゴが届いたら差しかえ） -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,8 +23,8 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="結-yui-繋がる">
-<meta property="og:title" content="結-yui-繋がる｜変身・同行・傾聴サポート｜兵庫県南部・香川・徳島">
-<meta property="og:description" content="結-yui-繋がるは、兵庫県南部・香川県・徳島県で大人の恋愛・変身、女性限定の同行、ネット商品選定、電話・対面の傾聴をサポート。料金・ご予約の流れをご案内。お電話の受付は10:00〜22:00。">
+<meta property="og:title" content="結-yui-繋がる｜変身・同行・傾聴・お片付けサポート｜兵庫県南部・香川・徳島">
+<meta property="og:description" content="結-yui-繋がるは、兵庫県南部・香川県・徳島県で大人の恋愛・変身、女性限定の同行・お片付け、ネット商品選定、電話・対面の傾聴をサポート。料金・ご予約の流れをご案内。お電話の受付は10:00〜22:00。">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
 
@@ -1175,6 +1175,17 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
   position: absolute;
   inset: 0;
 }
+
+#katazuke .svc-img { aspect-ratio: 3 / 2; }
+#price-katazuke { grid-column: 1 / -1; }
+#price-katazuke p { margin: 14px 0 0; font-size: 14px; }
+@media (min-width: 1001px) {
+  .service-jump { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (max-width: 1000px) {
+  .service-jump { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-jump a:last-child { grid-column: 1 / -1; justify-content: center; }
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1185,7 +1196,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
       "@id": "#organization",
       "name": "結-yui-繋がる",
       "alternateName": "結-yui- 繋がる",
-      "description": "大人の恋愛 変身サポート・同行サポート（女性限定）・ネット商品選定・傾聴サポート（電話・対面）",
+      "description": "大人の恋愛 変身サポート・同行サポート（女性限定）・ネット商品選定・傾聴サポート（電話・対面）・お片付けサポート（女性限定）",
       "areaServed": [
         "兵庫県南部",
         "香川県",
@@ -1195,8 +1206,8 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
     {
       "@type": "WebPage",
       "@id": "#webpage",
-      "name": "結-yui-繋がる｜変身・同行・傾聴サポート｜兵庫県南部・香川・徳島",
-      "description": "結-yui-繋がるは、兵庫県南部・香川県・徳島県で大人の恋愛・変身、女性限定の同行、ネット商品選定、電話・対面の傾聴をサポート。料金・ご予約の流れをご案内。お電話の受付は10:00〜22:00。",
+      "name": "結-yui-繋がる｜変身・同行・傾聴・お片付けサポート｜兵庫県南部・香川・徳島",
+      "description": "結-yui-繋がるは、兵庫県南部・香川県・徳島県で大人の恋愛・変身、女性限定の同行・お片付け、ネット商品選定、電話・対面の傾聴をサポート。料金・ご予約の流れをご案内。お電話の受付は10:00〜22:00。",
       "inLanguage": "ja",
       "about": {
         "@id": "#organization"
@@ -1429,6 +1440,44 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
           "description": "税込。出張費はご予約確定前に公式LINEでお知らせします。"
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "#katazuke",
+      "name": "お片付けサポート（女性限定）",
+      "provider": {
+        "@id": "#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "1時間",
+          "price": 3000,
+          "priceCurrency": "JPY",
+          "description": "出張費別途。"
+        },
+        {
+          "@type": "Offer",
+          "name": "4時間",
+          "price": 10000,
+          "priceCurrency": "JPY",
+          "description": "出張費別途。"
+        },
+        {
+          "@type": "Offer",
+          "name": "6時間",
+          "price": 16000,
+          "priceCurrency": "JPY",
+          "description": "出張費別途。"
+        },
+        {
+          "@type": "Offer",
+          "name": "8時間",
+          "price": 22000,
+          "priceCurrency": "JPY",
+          "description": "出張費別途。"
+        }
+      ]
     }
   ]
 }
@@ -1483,9 +1532,9 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 </div>
 <div class="wrap hero-in">
   <div class="hero-copy">
-    <p class="tag"><span>大人のための、<strong>服選び、</strong></span><strong>お出かけ・お買い物・傾聴サポート</strong></p>
+    <p class="tag"><span>大人のための、<strong>片付け、服選び、</strong></span><strong>お出かけ・お買い物・傾聴サポート</strong></p>
     <h1><span>あなたの想いに、</span><span class="handwritten">そっと</span><span>寄り添います。</span></h1>
-    <p class="lead">恋も、お出かけも、お買い物も、話したいことも。<br>「ひとりでは、ちょっと…」を、一緒に。</p>
+    <p class="lead">恋も、お出かけも、お片付けも、お買い物も、<br>人と話すことも、本当はやってみたい。<br>「ひとりでは、ちょっと…」を、一緒に。</p>
   </div>
   <figure class="hero-visual"><img src="img/cafe-terrace.webp" alt="カフェのテラスでコーヒーや読書を楽しむ女性と男性" width="1500" height="1000" fetchpriority="high"><figcaption class="preview-version" lang="en">Design V2</figcaption></figure>
   <div class="hero-actions">
@@ -1498,7 +1547,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 </div>
 </section>
 
-<div class="service-shortcuts"><div class="wrap"><div class="service-jump" role="navigation" aria-label="サービスを選ぶ"><a href="#henshin"><span>変身サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#doko"><span>同行サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#sentei"><span>ネット商品選定</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#keicho"><span>電話・対面の傾聴</span><span class="jump-arrow" aria-hidden="true">↓</span></a></div></div></div>
+<div class="service-shortcuts"><div class="wrap"><div class="service-jump" role="navigation" aria-label="サービスを選ぶ"><a href="#henshin"><span>変身サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#doko"><span>同行サポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#sentei"><span>ネット商品選定</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#keicho"><span>電話・対面の傾聴</span><span class="jump-arrow" aria-hidden="true">↓</span></a><a href="#katazuke"><span>お片付けサポート</span><span class="jump-arrow" aria-hidden="true">↓</span></a></div></div></div>
 
 <!-- ② 想い -->
 <section class="omoi">
@@ -1523,7 +1572,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 <div class="section-divider section-divider--curve" aria-hidden="true"></div>
 <div class="wrap">
   <span class="en">Service</span>
-  <h2><span class="text-marker">4つのサポート</span></h2>
+  <h2><span class="text-marker">5つのサポート</span></h2>
   <div class="svc-list">
 
     <article id="henshin" class="svc s1 big fade">
@@ -1570,6 +1619,16 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
       </div>
     <a class="service-price-link" href="#price-keicho"><span>料金を見る（税込）</span><strong>3,000円〜</strong></a></div></article>
 
+    <article id="katazuke" class="svc big fade">
+      <figure class="svc-img"><img src="img/home-sorting.webp" alt="衣類や本に囲まれ、片付けに悩む女性" width="1536" height="1024" loading="lazy"></figure>
+      <div class="svc-copy">
+        <h3>お片付けサポート<em>女性限定</em></h3>
+        <p class="catch">「いる物」と「いらない物」。<br><strong class="text-marker">一緒に仕分けしませんか？</strong></p>
+        <p>「何から手をつけたらいいのかな」「これはまだ使うかも」。ひとりで迷ってしまうときは、ご自宅で一緒に、一つずつ仕分けのお手伝いをします。</p>
+        <p class="note">ご利用料金に加えて、別途出張費がかかります。</p>
+        <a class="service-price-link" href="#price-katazuke"><span>料金を見る（税込）</span><strong>3,000円〜</strong></a>
+      </div>
+    </article>
   </div>
 </div>
 </section>
@@ -1604,6 +1663,16 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
       <div class="listening-option listening-phone"><h4>電話</h4><table aria-label="電話の料金"><tr><th scope="row">30分</th><td></td><td>3,000円</td></tr><tr><th scope="row">60分</th><td></td><td>5,000円</td></tr><tr><th scope="row">90分</th><td></td><td>7,500円</td></tr><tr><th scope="row">120分</th><td></td><td>9,500円</td></tr><tr><th scope="row">延長15分</th><td></td><td>1,000円</td></tr></table></div>
       <div class="listening-option listening-in-person"><h4>対面</h4><table aria-label="対面の料金"><tr><th scope="row">60分</th><td></td><td>6,000円</td></tr><tr><th scope="row">90分</th><td></td><td>9,000円</td></tr><tr><th scope="row">120分</th><td></td><td>11,000円</td></tr><tr><th scope="row">180分</th><td></td><td>16,000円</td></tr><tr><th scope="row">延長15分</th><td></td><td>1,000円</td></tr></table></div>
     </div></div>
+    <div class="pt" id="price-katazuke">
+      <h3>お片付けサポート<em>女性限定</em></h3>
+      <table aria-label="お片付けサポートの料金">
+        <tr><th scope="row">1時間</th><td>3,000円</td></tr>
+        <tr><th scope="row">4時間</th><td>10,000円</td></tr>
+        <tr><th scope="row">6時間</th><td>16,000円</td></tr>
+        <tr><th scope="row">8時間</th><td>22,000円</td></tr>
+      </table>
+      <p>※別途、出張費がかかります。</p>
+    </div>
   </div>
   <ul class="pnote">
     <li>出張費のご案内：往復の交通費・有料道路料金・駐車場代などは、<strong class="text-marker">ご予約確定前</strong>に公式LINEでお知らせします。</li>
@@ -1671,7 +1740,7 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
     <details><summary>知り合いに見られたくないのですが…</summary><p>待ち合わせの場所や時間は、ご希望に合わせてご相談いただけます。</p></details>
     <details><summary>時間を延長できますか？</summary><p>はい。変身・同行サポートは30分3,000円、傾聴サポートは15分1,000円で延長いただけます。</p></details>
     <details><summary>銀行振込はできますか？</summary><p>銀行振込には対応しておりません。お支払い方法は、ご予約確定後に公式LINEでご案内します。</p></details>
-    <details><summary>男性も利用できますか？</summary><p>同行サポートは<strong>女性限定</strong>ですが、そのほかのサポートは、どなたでもご利用いただけます。</p></details>
+    <details><summary>男性も利用できますか？</summary><p>同行サポートとお片付けサポートは<strong>女性限定</strong>ですが、そのほかのサポートは、どなたでもご利用いただけます。</p></details>
     <details><summary>ご遠慮いただいていることはありますか？</summary><p>安心してご利用いただくために、車内での傾聴、お酒の席での代行運転、お体に触れること、男性のお客様と個室で2人きりになることは、ご遠慮いただいております。</p></details>
   </div>
 </div>
