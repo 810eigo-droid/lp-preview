@@ -435,6 +435,17 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 @media(max-width:959px){.ar3-tx{padding:12px 4px 16px}}
 @media(min-width:960px){.ar3-br{display:none}}
 .ar3-card{display:flex;flex-direction:column}.ar3-tx{flex:1}
+/* 04 Flow：参考画像に合わせて（白丸の番号＋細い線・ミントの札） */
+#flow .steps li{padding:0 0 24px 58px}
+#flow .steps li::before{left:20px;top:42px;background:linear-gradient(180deg,#B9D4C7,#D7E7DF)}
+#flow .st-n{position:absolute;left:0;top:0;width:41px;height:41px;border-radius:50%;background:#fff;border:1px solid #9CC2B1;color:var(--blue-d);font-family:var(--serif);font-size:18px;font-weight:500;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px -8px rgba(40,80,60,.5)}
+#flow .steps b{font-size:18px;color:var(--ink);padding-top:7px}
+#flow .steps p{font-size:15.5px;line-height:1.8}
+#flow .make p{background:linear-gradient(180deg,#EDF5F0,#E3EFE8);border:1px solid #D3E5DB;font-size:16px;color:#3E6656;padding:14px 10px}
+#flow .fl-ph{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 18px 36px -26px rgba(40,60,50,.6)}
+#flow .fl-ph img{width:100%;height:100%;object-fit:cover}
+@media(min-width:960px){#flow .fl-grid{grid-template-columns:1fr 1.05fr;gap:64px}#flow .steps b{font-size:19px}#flow .steps p{font-size:16px}}
+@media(max-width:959px){#flow .make p{font-size:15px;padding:12px 2px;letter-spacing:0}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -522,7 +533,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
     <div class="fl-grid">
       <div>
         <div class="make"><p>メイクをしたまま<br>お越しいただけます</p><p>施術のあと<br>メイクができます</p></div>
-        <figure class="ph " data-img="flow"><img alt="施術室のベッド" hidden></figure>
+        <figure class="ph fl-ph" data-img="flow2"><img alt="施術のようす" hidden></figure>
       </div>
       <ol class="steps"><li class="rv"><span class="st-n">1</span><b>カウンセリング</b><p>お肌の状態や、気になっていることをうかがいます。はじめての方は、ご不安なこともお聞かせください。</p></li><li class="rv"><span class="st-n">2</span><b>クレンジング</b><p>メイクをしたままお越しいただいて大丈夫です。メイクと汚れを、やさしく落とします。</p></li><li class="rv"><span class="st-n">3</span><b>ピーリング</b><p>乳酸のピーリング剤で、お肌の表面にたまった古い角質をやさしくオフします。</p></li><li class="rv"><span class="st-n">4</span><b>美容液ケア</b><p>ピーリングのあとのお肌に、美容液をなじませます。</p></li><li class="rv"><span class="st-n">5</span><b>パック</b><p>お肌を落ち着かせて、うるおいを閉じこめます。</p></li><li class="rv"><span class="st-n">6</span><b>肩・首まわりの指圧</b><p>こりやすい肩・首まわりを、指圧でほぐします。</p></li><li class="rv"><span class="st-n">7</span><b>お仕上げ</b><p>お肌を整えて終了です。そのままメイクをしてお帰りいただけます。</p></li></ol>
     </div>
