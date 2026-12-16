@@ -621,6 +621,16 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   .rs2-hero{min-height:640px}
 }
 @media(max-width:959px){.fv2 .fv-pts.pt3{transform:translateY(-9px)}} /* 12/16 3つのバッジだけ少し上へ（ほかは動かさない） */
+/* セクションのつなぎ目（12/16）：前のセクションの色を上にかぶせる */
+main>section{position:relative}
+.sdv{position:absolute;left:0;right:0;top:-1px;height:34px;z-index:4;pointer-events:none;background:var(--c)}
+.sdv-wave{-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V26C1200%2C58%20960%2C6%20720%2C30C480%2C54%20240%2C8%200%2C34Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V26C1200%2C58%20960%2C6%20720%2C30C480%2C54%20240%2C8%200%2C34Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.sdv-wave2{-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V38C1080%2C4%20720%2C56%20360%2C20C240%2C10%20120%2C14%200%2C24Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V38C1080%2C4%20720%2C56%20360%2C20C240%2C10%20120%2C14%200%2C24Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.sdv-curve{-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V8Q720%2C64%200%2C8Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V8Q720%2C64%200%2C8Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.sdv-arch{-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V60Q720%2C-40%200%2C60Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C0H1440V60Q720%2C-40%200%2C60Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.sdv-fade{height:60px;background:linear-gradient(180deg,var(--c),rgba(255,255,255,0))}
+.sdv-arch{height:40px}
+@media(min-width:960px){.sdv{height:64px}.sdv-fade{height:90px}.sdv-arch{height:80px}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -666,7 +676,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec alt ab2" id="about">
+<section class="sec alt ab2" id="about"><div class="sdv sdv-fade" style="--c:#E4F0F2" aria-hidden="true"></div>
   <span class="ab2-f1" aria-hidden="true"><img src="images/su/cornerR.png" alt="" width="696" height="697" loading="lazy"></span>
   <span class="ab2-f2" aria-hidden="true"><img src="images/su/s2.png" alt="" width="462" height="701" loading="lazy"></span>
   <div class="in">
@@ -688,7 +698,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec ar3" id="area">
+<section class="sec ar3" id="area"><div class="sdv sdv-wave" style="--c:#E3EEF1" aria-hidden="true"></div>
   <span class="ar3-f1"><img src="images/su/cornerR.png" alt=""></span>
   <span class="ar3-f2"><img src="images/su/s2.png" alt=""></span>
   <div class="in">
@@ -701,7 +711,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec alt" id="flow">
+<section class="sec alt" id="flow"><div class="sdv sdv-wave2" style="--c:#FEECE2" aria-hidden="true"></div>
   <span class="fl" style="right:-16px;bottom:20px;transform:rotate(160deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">04</span><span class="en">Flow</span></p><h2>施術の流れ</h2></div>
@@ -715,7 +725,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec pr4" id="price">
+<section class="sec pr4" id="price"><div class="sdv sdv-curve" style="--c:#EAF3EE" aria-hidden="true"></div>
   <div class="pr4-bg" aria-hidden="true"><img src="images/price-bg-r.jpg" alt=""></div>
   <span class="pr4-fl" aria-hidden="true"><img src="images/price-fl.jpg" alt=""></span>
   <div class="in">
@@ -733,7 +743,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec alt" id="safety">
+<section class="sec alt" id="safety"><div class="sdv sdv-wave" style="--c:#E2ECE4" aria-hidden="true"></div>
   <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="cr-top">
@@ -754,7 +764,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec" id="staff">
+<section class="sec" id="staff"><div class="sdv sdv-wave2" style="--c:#EAF3EE" aria-hidden="true"></div>
   <span class="fl" style="left:-16px;bottom:10px;transform:rotate(-24deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">07</span><span class="en">Staff</span></p><h2>担当する<br>エステティシャン</h2></div>
@@ -768,7 +778,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec alt" id="voice">
+<section class="sec alt" id="voice"><div class="sdv sdv-wave" style="--c:#FEECE1" aria-hidden="true"></div>
   <span class="fl" style="right:-16px;top:20px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">08</span><span class="en">Before / After</span></p><h2>お客様のお肌の変化</h2></div>
@@ -780,7 +790,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec" id="faq">
+<section class="sec" id="faq"><div class="sdv sdv-fade" style="--c:#EAF3EE" aria-hidden="true"></div>
   <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-20deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">09</span><span class="en">Q &amp; A</span></p><h2>よくあるご質問</h2></div>
@@ -788,7 +798,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec rs rs2" id="reserve">
+<section class="sec rs rs2" id="reserve"><div class="sdv sdv-arch" style="--c:#F8FAF8" aria-hidden="true"></div>
   <div class="rs2-hero">
     <div class="rs2-bg" aria-hidden="true"><picture><source media="(min-width:960px)" srcset="images/reserve-bg2-pc.jpg"><img src="images/reserve-bg2.jpg" alt=""></picture></div>
     <span class="rs2-fl" aria-hidden="true"><img src="images/reserve-fl.jpg" alt=""></span>
