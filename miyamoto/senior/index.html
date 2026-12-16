@@ -1927,6 +1927,33 @@ body{line-height:2}
 .cp2-body{width:100%;margin:0!important;max-width:none!important;justify-self:stretch}
 @media(min-width:960px){.cp2-in{grid-template-columns:1.05fr 1fr}.cp2-ph{order:2}.cp2-body{order:1}}
 
+/* ===== SP の FV：文字なし写真＋HTMLの文字（12/16） ===== */
+.sfv-sp{position:relative;overflow:hidden}
+.sfv-sp-bg{display:block;width:100%;height:auto}
+.sfv-sp-logo{position:absolute;left:4%;top:2.2%;display:flex;flex-direction:column;align-items:center;font-family:var(--serif-en);font-style:italic;font-size:21px;line-height:1.1;color:var(--plum-d);text-shadow:0 0 10px rgba(255,250,244,.95),0 0 3px rgba(255,250,244,.9);margin:0}
+.sfv-sp-fl{width:34px;height:34px;display:block;margin-bottom:2px}.sfv-sp-fl svg{width:100%;height:100%}
+.sfv-sp-area{position:absolute;left:4%;top:10.5%;margin:0;padding:6px 12px;border-radius:8px;background:rgba(255,251,246,.92);box-shadow:0 6px 16px -10px rgba(60,35,45,.5);font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:14.5px;line-height:1.5;letter-spacing:.04em;color:#4A2A3C}
+.sfv-sp-txt{position:absolute;right:3%;top:5%;writing-mode:vertical-rl;display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.sfv-sp-txt h1{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;color:#3B2430;line-height:1.3;letter-spacing:.08em;text-shadow:0 0 12px rgba(255,250,244,.95),0 0 4px rgba(255,250,244,.9)}
+.sfv-sp-txt h1 span{display:block;font-size:27px}
+.sfv-sp-txt h1 span:nth-child(2){color:var(--plum)}
+.sfv-sp-txt h1 .big{font-size:42px;margin-top:6px;color:#3B2430}
+.sfv-sp-txt .sub{margin:4em 10px 0 0;font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:15px;line-height:1.75;letter-spacing:.08em;color:#3B2430;text-shadow:0 0 10px rgba(255,250,244,1),0 0 3px rgba(255,250,244,1)}
+.sfv-sp-txt .sub span{display:block}
+.sfv-sp-tk{position:absolute;right:4%;bottom:4%;margin:0;padding:10px 16px 8px;background:rgba(255,255,255,.94);border:1.5px dashed #C9A3BE;border-radius:12px;text-align:center;font-weight:700;font-size:15px;line-height:1.3;color:#3E2433;box-shadow:0 10px 22px -12px rgba(60,35,45,.55)}
+.sfv-sp-tk b{display:block;font-family:'Shippori Mincho B1',serif;font-size:32px;color:#62304B;line-height:1.15}
+.sfv-sp-tk small{font-size:13px;font-weight:600}
+.sfv-sp-cta{padding:16px 18px 0;background:#F7F2EC}
+.sfv-sp-btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 16px;border-radius:999px;background:linear-gradient(135deg,#8E4C6E,#62304B);color:#fff;text-decoration:none;font-weight:700;font-size:17px;line-height:1.4;box-shadow:0 12px 22px -14px rgba(60,35,45,.7)}
+.sfv-sp-btn small{font-size:13px;font-weight:500;opacity:.92}
+.sfv-sp-btn .ic{display:inline-block;width:20px;height:20px;vertical-align:-4px;margin-right:6px;fill:none;stroke:#fff;stroke-width:1.8}
+@media(max-width:959px){.sfv-mock-img{display:none}}
+@media(min-width:960px){.sfv-sp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.sfv-sp-cta{display:none}}
+.sfv-sp-badge{position:absolute;left:4%;top:3%;padding:10px 14px 10px;border-radius:12px;background:rgba(255,251,246,.93);box-shadow:0 8px 18px -10px rgba(40,20,30,.55);border-top:3px solid var(--plum)}
+.sfv-sp-badge .sfv-sp-logo{position:static;display:block;font-size:19px;text-shadow:none;margin:0 0 4px;color:var(--plum)}
+.sfv-sp-badge .sfv-sp-area{position:static;padding:0;background:none;box-shadow:none;font-size:15px;line-height:1.55}
+.sfv-sp-btn{font-size:18px}
+
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
@@ -1954,12 +1981,22 @@ body{line-height:2}
 <main>
 <!-- 0 ファーストビュー（仮：Gemini の完成イメージ画像） -->
 <section class="sfv-mock" id="fv">
-  <h1 class="vh">いくつになっても、美しく健やかに。長岡京市のシニアエステ（大人女性のエステ）</h1>
+  <!-- PC：Gemini の完成イメージ画像（文字入り）。SP：文字なしの写真（12/16 大村さん）＋HTMLの文字（小さすぎた上の横文字を大きく） -->
+  <div class="sfv-sp">
+    <img class="sfv-sp-bg" src="images/fv-sp-photo.jpg" width="1100" height="1956" fetchpriority="high" alt="施術室でほほえむ大人の女性">
+    <div class="sfv-sp-badge"><p class="sfv-sp-logo">Senior Esthetic</p><p class="sfv-sp-area">長岡京市の<br>大人女性のための<br>シニアエステ</p></div>
+    <div class="sfv-sp-txt">
+      <h1><span>いくつになっても、</span><span>美しく健やかに。</span><span class="big">シニアエステ</span></h1>
+      <p class="sub"><span>しわ・たるみ・肩こりに。</span><span>年齢や体調に合わせた、やさしいエステです。</span></p>
+    </div>
+    <p class="sfv-sp-tk">初回お試し 45分<b>3,900<small>円（税込）</small></b></p>
+  </div>
   <div class="sfv-mock-img"><picture>
-    <source media="(min-width:960px)" srcset="images/fv-mock-pc.jpg?v=2" width="2000" height="1125">
-    <img src="images/fv-mock-sp.jpg?v=3" width="1100" height="1956" fetchpriority="high" alt="シニアエステ。いくつになっても、美しく健やかに。長岡京市のシニアエステ（大人女性のエステ）。しわ・たるみ・肩こりに。年齢や体調に合わせた、やさしいエステです。初回お試し45分 3,900円（税込）">
+    <source media="(min-width:960px)" srcset="images/fv-mock-pc.jpg?v=3" width="2000" height="1125">
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="2000" height="1125" alt="シニアエステ。いくつになっても、美しく健やかに。長岡京市のシニアエステ（大人女性のエステ）。しわ・たるみ・肩こりに。年齢や体調に合わせた、やさしいエステです。初回お試し45分 3,900円（税込）">
   </picture>
   <a class="sfv-mock-tel" href="tel:0752022472" aria-label="お電話でのご予約・お問い合わせ 075-202-2472"></a></div>
+  <div class="sfv-sp-cta"><a class="sfv-sp-btn" href="tel:0752022472"><small>まずはお気軽にご相談ください</small><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>お電話でご予約・ご相談</span></a></div>
   <p class="sfv-mock-line"><a class="js-line" href="#">公式LINEでのご予約・ご相談はこちら ›</a></p>
 </section>
 
