@@ -1178,6 +1178,16 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
 
 #katazuke .svc-img { aspect-ratio: 3 / 2; }
 #price-katazuke { grid-column: 1 / -1; }
+#price-katazuke .sorting-rates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(22px, 3vw, 42px);
+}
+#price-katazuke img { display: block; width: 100%; height: auto; border-radius: 3px 44px 3px 3px; }
+@media (max-width: 760px) {
+  #price-katazuke .sorting-rates { grid-template-columns: 1fr; gap: 16px; }
+}
 #price-katazuke p { margin: 14px 0 0; font-size: 14px; }
 @media (min-width: 1001px) {
   .service-jump { grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -1665,13 +1675,18 @@ main > :is(#service, #price, #flow, .profile, #faq, #contact) {
     </div></div>
     <div class="pt" id="price-katazuke">
       <h3>お片付けサポート<em>女性限定</em></h3>
-      <table aria-label="お片付けサポートの料金">
-        <tr><th scope="row">1時間</th><td>3,000円</td></tr>
-        <tr><th scope="row">4時間</th><td>10,000円</td></tr>
-        <tr><th scope="row">6時間</th><td>16,000円</td></tr>
-        <tr><th scope="row">8時間</th><td>22,000円</td></tr>
-      </table>
-      <p>※別途、出張費がかかります。</p>
+      <div class="sorting-rates">
+        <img src="img/home-sorting.webp" width="1536" height="1024" alt="衣類や本に囲まれ、片付けに悩む女性" loading="lazy">
+        <div>
+          <table aria-label="お片付けサポートの料金">
+            <tr><th scope="row">1時間</th><td>3,000円</td></tr>
+            <tr><th scope="row">4時間</th><td>10,000円</td></tr>
+            <tr><th scope="row">6時間</th><td>16,000円</td></tr>
+            <tr><th scope="row">8時間</th><td>22,000円</td></tr>
+          </table>
+          <p>※別途、出張費がかかります。</p>
+        </div>
+      </div>
     </div>
   </div>
   <ul class="pnote">
