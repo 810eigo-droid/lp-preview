@@ -478,6 +478,37 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 .ar3-grid{padding-bottom:0}
 @media(min-width:960px){.ar3-grid{padding-bottom:0;gap:30px}}
 .ar3 .ar-note{margin-top:22px}
+/* 06 Care 上部：参考画像（左に見出し・右にほほえむエステティシャン） */
+#safety .cr-top{position:relative;z-index:1;margin-bottom:22px}
+#safety .cr-tx .lead{font-size:16px;line-height:1.9;margin-top:14px}
+#safety .cr-ph .ph{margin:18px 0 0;border-radius:18px;overflow:hidden;aspect-ratio:965/705;-webkit-mask-image:radial-gradient(ellipse 85% 90% at 60% 45%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 85% 90% at 60% 45%,#000 62%,transparent 100%)}
+#safety .cr-ph .ph img{width:100%;height:100%;object-fit:cover}
+#safety h3{display:flex;align-items:center;gap:10px}
+.sf-ic{flex:none;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.sf-ic svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sf-ic-ng{background:linear-gradient(135deg,#F4AC95,#E8876F)}
+.sf-ic-ok{background:linear-gradient(135deg,#9CC2B1,#6E9E8A)}
+@media(min-width:960px){
+  #safety .cr-top{display:grid;grid-template-columns:1fr 520px;gap:40px;align-items:center;margin-bottom:34px}
+  #safety .cr-br{display:none}
+  #safety .cr-tx .lead{font-size:17px}
+  #safety .cr-ph .ph{margin:0;-webkit-mask-image:radial-gradient(ellipse 80% 85% at 62% 45%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 80% 85% at 62% 45%,#000 58%,transparent 100%)}
+}
+#safety .sf-box.ng h3::before,#safety .sf-box:nth-child(2) h3::before{display:none}
+#safety>.fl{display:none}
+@media(max-width:959px){#safety .sf-box h3{font-size:18px;letter-spacing:.02em}}
+@media(min-width:960px){#safety .cr-top{grid-template-columns:1fr 470px}#safety .cr-tx .hd h2{white-space:nowrap}}
+/* 05 Price：12/16 大村さん「フォトフレームなし・女性を背景になじませる」 */
+.pr3-ph .ph{border:none!important;outline:none!important;box-shadow:none!important;border-radius:0!important;background:transparent!important;aspect-ratio:218/245;-webkit-mask-image:radial-gradient(ellipse 58% 62% at 55% 42%,#000 45%,rgba(0,0,0,.6) 68%,transparent 100%);mask-image:radial-gradient(ellipse 58% 62% at 55% 42%,#000 45%,rgba(0,0,0,.6) 68%,transparent 100%)}
+.pr3-ph .ph img{object-position:50% 30%}
+.pr3-f1{display:none}
+@media(max-width:959px){.pr3-ph{width:56%;max-width:240px;margin-right:-22px;margin-top:-10px}.pr3-top{align-items:center}}
+@media(min-width:960px){.pr3 .in{grid-template-columns:minmax(0,560px) 400px;column-gap:30px}.pr3-ph{width:440px;margin:-40px 0 0 -40px}}
+/* 06 Care の写真もふちをなじませる */
+#safety .cr-ph .ph{border-radius:0;-webkit-mask-image:radial-gradient(ellipse 62% 70% at 58% 45%,#000 50%,rgba(0,0,0,.6) 72%,transparent 100%)!important;mask-image:radial-gradient(ellipse 62% 70% at 58% 45%,#000 50%,rgba(0,0,0,.6) 72%,transparent 100%)!important}
+.pr3-ph .ph{-webkit-mask-image:radial-gradient(closest-side at 52% 46%,#000 55%,rgba(0,0,0,.55) 78%,transparent 100%)!important;mask-image:radial-gradient(closest-side at 52% 46%,#000 55%,rgba(0,0,0,.55) 78%,transparent 100%)!important}
+#safety .cr-ph .ph{-webkit-mask-image:radial-gradient(closest-side at 58% 48%,#000 60%,rgba(0,0,0,.5) 82%,transparent 100%)!important;mask-image:radial-gradient(closest-side at 58% 48%,#000 60%,rgba(0,0,0,.5) 82%,transparent 100%)!important;background:transparent}
+.pr3-ph .ph img,#safety .cr-ph .ph img{mix-blend-mode:multiply}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -592,11 +623,16 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 <section class="sec alt" id="safety">
   <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
-    <div class="hd "><p class="hd-num"><span class="n">06</span><span class="en">Care</span></p><h2>安心して<br>受けていただくために</h2></div>
-    <p class="lead">お肌に直接ふれる施術なので、ご予約の前に、次のことをご確認ください。</p>
+    <div class="cr-top">
+      <div class="cr-tx">
+        <div class="hd "><p class="hd-num"><span class="n">06</span><span class="en">Care</span></p><h2>安心して<br class="cr-br">受けていただくために</h2></div>
+        <p class="lead">お肌に直接ふれる施術なので、<br>ご予約の前に、次のことを<br class="cr-br">ご確認ください。</p>
+      </div>
+      <div class="cr-ph"><figure class="ph " data-img="care-staff"><img alt="ほほえむエステティシャン" hidden></figure></div>
+    </div>
     <div class="sf-grid">
-      <div class="sf-box ng rv"><h3>施術を受けられない方</h3><ul><li>施術する部位に、傷・湿疹・強い炎症がある方</li><li>日焼けで赤みやほてりがある方</li><li>ヘルペスなど、皮膚の感染症がある方</li><li>ピーリング剤や使う成分にアレルギーがある方</li><li>医師からピーリングを止められている方</li></ul></div>
-      <div class="sf-box rv"><h3>ご予約の前にご相談ください</h3><p class="sm">お肌の状態をうかがって、受けられるかどうかをご案内します。</p><ul><li>妊娠中の方</li><li>敏感肌の方・アトピー性皮膚炎の方</li><li>皮膚科に通院中の方・お薬を飲んでいる方</li><li>レチノール・トレチノイン・ハイドロキノンなどをお使いの方</li><li>最近、レーザー・光治療・美容医療を受けた方</li><li>ほかのピーリングや、お顔の脱毛を受けた方</li><li>肌荒れやニキビの炎症が気になる方</li></ul></div>
+      <div class="sf-box ng rv"><h3><i class="sf-ic sf-ic-ng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M6.5 6.5l11 11"/></svg></i>施術を受けられない方</h3><ul><li>施術する部位に、傷・湿疹・強い炎症がある方</li><li>日焼けで赤みやほてりがある方</li><li>ヘルペスなど、皮膚の感染症がある方</li><li>ピーリング剤や使う成分にアレルギーがある方</li><li>医師からピーリングを止められている方</li></ul></div>
+      <div class="sf-box rv"><h3><i class="sf-ic sf-ic-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h11a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-1.5 1.5H9l-3.5 3v-3H4A1.5 1.5 0 0 1 2.5 13V8A1.5 1.5 0 0 1 4 6.5z"/><path d="M18.5 9.5H20a1.5 1.5 0 0 1 1.5 1.5v4.5A1.5 1.5 0 0 1 20 17h-1v2.5L16 17h-3"/></svg></i>ご予約の前にご相談ください</h3><p class="sm">お肌の状態をうかがって、受けられるかどうかをご案内します。</p><ul><li>妊娠中の方</li><li>敏感肌の方・アトピー性皮膚炎の方</li><li>皮膚科に通院中の方・お薬を飲んでいる方</li><li>レチノール・トレチノイン・ハイドロキノンなどをお使いの方</li><li>最近、レーザー・光治療・美容医療を受けた方</li><li>ほかのピーリングや、お顔の脱毛を受けた方</li><li>肌荒れやニキビの炎症が気になる方</li></ul></div>
       <div class="sf-box af-box rv"><h3>施術のあとに気をつけること</h3>
         <div class="af"><div><b>紫外線対策</b><span>日焼け止めや帽子などで、紫外線からお肌を守ってください。</span></div><div><b>しっかり保湿</b><span>いつもより念入りに保湿してください。</span></div><div><b>刺激の強い化粧品はお休み</b><span>レチノール・スクラブ・ピーリング成分の入ったものは、しばらく控えてください。</span></div><div><b>こすらない</b><span>洗顔やお手入れのときに、お肌を強くこすらないようにしてください。</span></div></div>
         <p class="memo">一時的に赤み・乾燥・ひりつき・皮むけが出ることがあります。とくに保湿・紫外線対策・こすらないことを心がけてください。気になることがあれば、お気軽にご連絡ください。</p>
