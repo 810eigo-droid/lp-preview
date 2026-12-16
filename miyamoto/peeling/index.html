@@ -20,7 +20,7 @@ Copyright (c) TAF Design. All rights reserved. Reproduction, adaptation, or recr
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#33414A;--ink2:#5A6A74;--blue:#5C7A93;--blue-d:#3F5A70;--blue-l:#E9F0F5;--ice:#F4F8FA;--pearl:#FBFAF7;--gold:#B89A62;--line:#7FA88C;--serif:'Shippori Mincho B1',serif;--en:'Cormorant Garamond',serif}
+:root{--ink:#2F3A36;--ink2:#56645E;--blue:#5E8C7A;--blue-d:#3E6656;--blue-l:#E3EFE8;--ice:#EEF4F6;--pearl:#FBFAF7;--gold:#B89A62;--line:#7FA88C;--serif:'Shippori Mincho B1',serif;--en:'Cormorant Garamond',serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Zen Kaku Gothic New',sans-serif;color:var(--ink);background:var(--pearl);font-size:16px;line-height:1.9;letter-spacing:.03em;-webkit-text-size-adjust:100%}
@@ -38,19 +38,19 @@ section{position:relative;overflow:hidden}
 .hd-num::after{content:"";position:absolute;right:0;top:-4px;width:1px;height:60px;background:var(--blue);transform:rotate(22deg)}
 .hd-num .n{font-family:var(--en);font-size:44px;color:var(--blue);font-variant-numeric:lining-nums}
 .hd-num .en{font-family:var(--en);font-style:italic;font-size:14px;color:var(--blue-d);margin-top:4px;white-space:nowrap}
-.hd h2{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.55;letter-spacing:.07em;color:#2C3A44}
+.hd h2{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.55;letter-spacing:.07em;color:#2B3A33}
 .lead{position:relative;z-index:1;font-size:15.5px;line-height:2;margin-bottom:22px}
 /* 画像の枠（images/名前.jpg があれば入れかわる） */
-.ph{position:relative;margin:0;border-radius:16px;overflow:hidden;background:linear-gradient(150deg,#FFFFFF 0%,#EAF1F6 55%,#DCE7EF 100%);aspect-ratio:4/3}
+.ph{position:relative;margin:0;border-radius:16px;overflow:hidden;background:linear-gradient(150deg,#FFFFFF 0%,#E8F1F4 55%,#D6E5EA 100%);aspect-ratio:4/3}
 .ph::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 30% 25%,rgba(255,255,255,.9),transparent 70%)}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ph.ok::before{display:none}
 .ph img[hidden]{display:none}
 /* ヘッダー */
-.hdr{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid #E6ECEF}
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid #E2EBE6}
 .hdr .in{display:flex;align-items:center;justify-content:space-between;height:58px}
 .logo{text-decoration:none;line-height:1.2}.logo small{display:block;font-size:9.5px;letter-spacing:.3em;color:var(--blue)}.logo b{font-family:var(--serif);font-size:17px;letter-spacing:.1em}
-.hdr-tel{display:flex;align-items:center;gap:6px;text-decoration:none;font-size:13px;font-weight:700;color:var(--blue-d);border:1px solid #C7D5DF;border-radius:999px;padding:6px 14px}
+.hdr-tel{display:flex;align-items:center;gap:6px;text-decoration:none;font-size:13px;font-weight:700;color:var(--blue-d);border:1px solid #C5DACF;border-radius:999px;padding:6px 14px}
 .hdr-tel .ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8}
 /* FV */
 .fv{padding:58px 0 0;background:linear-gradient(180deg,#FFFFFF 0%,var(--ice) 100%)}
@@ -58,13 +58,13 @@ section{position:relative;overflow:hidden}
 .fv-body{position:relative;z-index:1;padding:30px 22px 44px}
 .fv-en{font-family:var(--en);font-style:italic;font-size:22px;color:var(--blue);letter-spacing:.04em}
 .fv-area{font-size:13px;color:var(--ink2);margin-top:2px}
-.fv h1{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.55;letter-spacing:.06em;color:#26333C;margin:14px 0 14px}
+.fv h1{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.55;letter-spacing:.06em;color:#27352F;margin:14px 0 14px}
 .fv h1 em{font-style:normal;color:var(--blue-d)}
 .fv-sub{font-size:15px;line-height:1.95}
 .fv-pts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:22px 0}
-.fv-pts li{list-style:none;background:#fff;border:1px solid #DCE6EC;border-radius:12px;padding:10px 6px;text-align:center;font-size:12.5px;font-weight:700;line-height:1.5;color:var(--blue-d)}
+.fv-pts li{list-style:none;background:#fff;border:1px solid #D6E6DE;border-radius:12px;padding:10px 6px;text-align:center;font-size:12.5px;font-weight:700;line-height:1.5;color:var(--blue-d)}
 .tk{display:grid;grid-template-columns:auto 1fr;margin:6px 0 4px;filter:drop-shadow(0 10px 18px rgba(40,60,80,.10))}
-.tk>p{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.5px dashed #B7C9D6}
+.tk>p{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.5px dashed #B5CFC2}
 .tk-l{background:var(--blue-l);border-radius:12px 0 0 12px;border-right:none!important;padding:12px 16px;font-weight:700;font-size:15px;line-height:1.45;text-align:center}
 .tk-l small{font-size:11.5px;font-weight:500;color:var(--ink2)}
 .tk-r{background:#fff;border-radius:0 12px 12px 0;padding:10px;font-family:var(--serif);font-weight:700;color:var(--blue-d);font-size:18px;flex-direction:row!important;gap:2px}
@@ -76,7 +76,7 @@ section{position:relative;overflow:hidden}
 .btn small{display:block;font-size:12.5px;font-weight:500;opacity:.9;letter-spacing:.05em}
 .btn .ic{flex:none;width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
 .btn .ic-f{fill:#fff;stroke:none}
-.btn-tel{background:linear-gradient(135deg,#6E8DA6,#3F5A70)}
+.btn-tel{background:linear-gradient(135deg,#6FA08C,#3E6656)}
 .btn-line{background:var(--line)}
 /* 01 お悩み */
 .cn-grid{display:grid;gap:22px;position:relative;z-index:1}
@@ -92,19 +92,19 @@ section{position:relative;overflow:hidden}
 .pts li::before{content:counter(p,decimal-leading-zero);font-family:var(--en);font-size:30px;line-height:1;color:var(--gold)}
 .pts b{display:block;font-size:16px;line-height:1.6}
 .pts span{font-size:14.5px;line-height:1.8;color:var(--ink2)}
-.memo{margin-top:18px;font-size:13.5px;line-height:1.8;color:var(--ink2);border-left:3px solid #C7D5DF;padding-left:12px}
+.memo{margin-top:18px;font-size:13.5px;line-height:1.8;color:var(--ink2);border-left:3px solid #C5DACF;padding-left:12px}
 /* 03 場所 */
 .ar-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;z-index:1}
 .ar{background:#fff;border-radius:14px;padding:16px 14px;text-align:center;box-shadow:0 10px 24px -20px rgba(30,50,70,.5)}
 .ar b{display:block;font-family:var(--serif);font-size:18px;color:var(--blue-d);letter-spacing:.08em}
 .ar span{display:block;font-size:13px;line-height:1.7;margin-top:6px;color:var(--ink2)}
-.ar.main{grid-column:1/-1;background:linear-gradient(135deg,#fff,#EEF4F8)}
+.ar.main{grid-column:1/-1;background:linear-gradient(135deg,#fff,#EAF3EE)}
 .ar-note{position:relative;z-index:1;margin-top:16px;font-size:14px;line-height:1.85}
 /* 04 流れ */
 .fl-grid{display:grid;gap:24px;position:relative;z-index:1}
 .steps{list-style:none;position:relative}
 .steps li{position:relative;padding:0 0 22px 54px}
-.steps li::before{content:"";position:absolute;left:19px;top:38px;bottom:0;width:1px;background:#C7D5DF}
+.steps li::before{content:"";position:absolute;left:19px;top:38px;bottom:0;width:1px;background:#C5DACF}
 .steps li:last-child::before{display:none}
 .st-n{position:absolute;left:0;top:0;width:39px;height:39px;border-radius:50%;background:#fff;border:1.5px solid var(--blue);display:flex;align-items:center;justify-content:center;font-family:var(--en);font-size:19px;color:var(--blue-d)}
 .steps b{display:block;font-size:16.5px;line-height:1.6;padding-top:6px}
@@ -113,7 +113,7 @@ section{position:relative;overflow:hidden}
 .make p{background:var(--blue-l);border-radius:12px;padding:12px;text-align:center;font-weight:700;font-size:14.5px;line-height:1.6;color:var(--blue-d)}
 /* 05 料金 */
 .pr-box{position:relative;z-index:1;background:#fff;border-radius:18px;padding:24px 18px;box-shadow:0 16px 32px -24px rgba(30,50,70,.55)}
-.pr-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:16px 4px;border-bottom:1px dashed #C7D5DF}
+.pr-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:16px 4px;border-bottom:1px dashed #C5DACF}
 .pr-row:last-of-type{border-bottom:none}
 .pr-row dt{font-weight:700;font-size:15.5px;line-height:1.5}
 .pr-row dt small{display:block;font-weight:500;font-size:12.5px;color:var(--ink2)}
@@ -127,11 +127,11 @@ section{position:relative;overflow:hidden}
 /* 06 安心 */
 .sf-grid{display:grid;gap:16px;position:relative;z-index:1}
 .sf-box{background:#fff;border-radius:16px;padding:22px 18px;box-shadow:0 12px 28px -22px rgba(30,50,70,.5)}
-.sf-box h3{font-family:var(--serif);font-weight:700;font-size:18.5px;letter-spacing:.06em;color:#2C3A44;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.sf-box h3{font-family:var(--serif);font-weight:700;font-size:18.5px;letter-spacing:.06em;color:#2B3A33;margin-bottom:12px;display:flex;align-items:center;gap:10px}
 .sf-box h3::before{content:"";width:8px;height:22px;border-radius:4px;background:var(--blue)}
 .sf-box.ng h3::before{background:#B07A7A}
 .sf-box ul{list-style:none}
-.sf-box li{position:relative;padding:7px 0 7px 20px;font-size:15px;line-height:1.7;border-bottom:1px solid #EEF2F4}
+.sf-box li{position:relative;padding:7px 0 7px 20px;font-size:15px;line-height:1.7;border-bottom:1px solid #EAF0EC}
 .sf-box li:last-child{border-bottom:none}
 .sf-box li::before{content:"";position:absolute;left:3px;top:1.05em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
 .sf-box.ng li::before{background:#B07A7A}
@@ -168,22 +168,22 @@ section{position:relative;overflow:hidden}
 .rs-ph{aspect-ratio:1/1}
 .rs-en{font-family:var(--en);font-style:italic;color:var(--blue-d);line-height:1.3}
 .rs-en span{display:block;font-size:24px}.rs-en i{font-size:16px;color:var(--blue)}
-.rs h2{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.65;letter-spacing:.06em;margin:14px 0 10px;color:#26333C}
+.rs h2{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.65;letter-spacing:.06em;margin:14px 0 10px;color:#27352F}
 .rs .tk{margin-top:18px}
 .rs-note{margin-top:14px;font-size:13.5px;line-height:1.8;color:var(--ink2)}
 /* ほかのメニュー */
 .oth{display:grid;gap:12px}
-.oth a{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid #DCE6EC;border-radius:14px;padding:16px 18px;text-decoration:none;font-weight:700}
+.oth a{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid #D6E6DE;border-radius:14px;padding:16px 18px;text-decoration:none;font-weight:700}
 .oth a small{display:block;font-weight:500;font-size:12.5px;color:var(--ink2)}
 .oth a::after{content:"→";color:var(--blue)}
-.seo{margin-top:26px;font-size:12.5px;line-height:1.8;color:#7B8890;text-align:center}
-footer{text-align:center;padding:30px 0 110px;background:#2F3E48;color:#DCE6EC;font-size:12px;line-height:1.8}
+.seo{margin-top:26px;font-size:12.5px;line-height:1.8;color:#7A8A83;text-align:center}
+footer{text-align:center;padding:30px 0 110px;background:#2E4A40;color:#D6E6DE;font-size:12px;line-height:1.8}
 footer b{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.12em;color:#fff}
 /* 固定バー */
-.fix{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(251,250,247,.95);border-top:1px solid #E1E8EC}
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(251,250,247,.95);border-top:1px solid #DDE8E2}
 .fix a{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
 .fix .ic{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8}.fix .ic-f{fill:#fff;stroke:none}
-.fix .f-tel{background:linear-gradient(135deg,#6E8DA6,#3F5A70)}.fix .f-line{background:var(--line)}
+.fix .f-tel{background:linear-gradient(135deg,#6FA08C,#3E6656)}.fix .f-line{background:var(--line)}
 /* 出てくる動き */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}.rv.in-v{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
@@ -213,19 +213,19 @@ footer b{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.1
   .faq{max-width:860px;margin:0 auto}
   .rs-grid .rs-ph{order:2}.rs h2{font-size:34px}.rs-en span{font-size:32px}
   .oth{grid-template-columns:1fr 1fr}
-  .fix{left:auto;right:24px;bottom:24px;width:420px;border-radius:999px;border:1px solid #E1E8EC;box-shadow:0 14px 30px -18px rgba(30,50,70,.5)}
+  .fix{left:auto;right:24px;bottom:24px;width:420px;border-radius:999px;border:1px solid #DDE8E2;box-shadow:0 14px 30px -18px rgba(30,50,70,.5)}
 }
 </style>
 <style>/* 12/16 シニアで大村さんに教わったことを反映：文字は大きく・ベタ塗りにしない・料金は最初の画面に・下のバー／上にもどる／メニューは FV のボタンを過ぎてから */
 body{font-size:17px}
 .fv-area{font-size:15px}
 .fv-sub{font-size:16px}
-.fv-pts li{font-size:14px;background:linear-gradient(180deg,#FFFFFF,#F2F6F9)}
-.tk-l{background:linear-gradient(180deg,#EEF4F8,#DFE9F0)}
+.fv-pts li{font-size:14px;background:linear-gradient(180deg,#FFFFFF,#F1F7F3)}
+.tk-l{background:linear-gradient(180deg,#EAF3EE,#D9EAE1)}
 .tk-l small{font-size:13px}
-.tk-r{background:linear-gradient(180deg,#FFFFFF,#F7FAFC)}
+.tk-r{background:linear-gradient(180deg,#FFFFFF,#F7FBF8)}
 .kari{font-size:13px}
-.ar{background:linear-gradient(180deg,#FFFFFF,#F4F8FA)}
+.ar{background:linear-gradient(180deg,#FFFFFF,#EEF4F6)}
 .ar span{font-size:15px}
 .ar-note,.af span,.wait{font-size:15px}
 .hd-num .en{font-size:15px}
@@ -239,7 +239,7 @@ body{font-size:17px}
 /* 下のバー：画面のいちばん下に、低く。FV のボタンを過ぎてから出す */
 .fix{padding:4px 10px calc(4px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .45s ease}
 .fix a{height:44px}
-.fix .f-tel{background:linear-gradient(180deg,#7C9BB4,#4C6982)}
+.fix .f-tel{background:linear-gradient(180deg,#76A893,#467362)}
 .fix .f-line{background:linear-gradient(180deg,#14C764,#05A84D)}
 html.past-fv:not(.at-rs) .fix{transform:none}
 /* 上にもどる */
@@ -254,9 +254,14 @@ html.past-fv .mbtn,html.dr-open .mbtn{opacity:1;pointer-events:auto;transform:no
 .drw{position:fixed;inset:0 0 auto;z-index:65;max-height:0;overflow:hidden;background:rgba(251,250,247,.98);transition:max-height .5s ease;box-shadow:0 10px 30px -20px rgba(40,60,80,.5)}
 html.dr-open .drw{max-height:100vh}
 .drw nav{display:grid;padding:70px 24px 24px}
-.drw a{display:block;padding:14px 4px;border-bottom:1px solid #E1E8EC;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px}
+.drw a{display:block;padding:14px 4px;border-bottom:1px solid #DDE8E2;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px}
 @media(min-width:960px){.mbtn{top:14px;right:20px}.totop{bottom:110px}html.at-rs .totop{bottom:24px}.fix{transform:translateY(160%)}html.past-fv:not(.at-rs) .fix{transform:none}}
 .hdr{position:absolute!important}
+/* 12/16 大村さん：グリーン系で爽やかに（セージミント＋くすみ水色＋ユーカリグリーン、細い線にシャンパンゴールド）。LINE は控えめに */
+.fix .f-line{background:linear-gradient(180deg,#FFFFFF,#F1F7F3);color:#3E6656;border:1.5px solid #9CC3B1}
+.fix .f-line .ic,.fix .f-line .ic-f{fill:#3E6656;stroke:none}
+body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
+.sec.alt{background:linear-gradient(180deg,#EEF4F6 0%,#EAF3EE 100%)}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -271,8 +276,8 @@ html.dr-open .drw{max-height:100vh}
     <div class="fv-body">
       <span class="fl" style="right:-10px;top:-30px;transform:rotate(190deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
       <p class="fv-en">White Snow Peel</p>
       <p class="fv-area">長岡京市のピーリング（フェイシャルエステ）</p>
       <h1>やさしい角質ケアで、<br><em>透明感あるツヤ肌へ。</em></h1>
@@ -291,8 +296,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec" id="concern">
   <span class="fl" style="left:-18px;bottom:20px;transform:rotate(-20deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">01</span><span class="en">Skin Concerns</span></p><h2>鏡の前で、<br>気になること。</h2></div>
     <div class="cn-grid">
@@ -309,8 +314,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec alt" id="about">
   <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">02</span><span class="en">About</span></p><h2>ホワイトスノーピールとは</h2></div>
     <div class="ab-grid">
@@ -333,8 +338,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec" id="area">
   <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-24deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">03</span><span class="en">Area</span></p><h2>お顔だけでなく、<br>からだにも。</h2></div>
     <p class="lead">ホワイトスノーピールは、お顔のほか、からだのいろいろな部位に受けていただけます。</p>
@@ -348,8 +353,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec alt" id="flow">
   <span class="fl" style="right:-16px;bottom:20px;transform:rotate(160deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">04</span><span class="en">Flow</span></p><h2>施術の流れ</h2></div>
     <div class="fl-grid">
@@ -365,8 +370,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec" id="price">
   <span class="fl" style="left:-16px;bottom:30px;transform:rotate(-20deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">05</span><span class="en">Price</span></p><h2>料金</h2></div>
     <dl class="pr-box rv">
@@ -382,8 +387,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec alt" id="safety">
   <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">06</span><span class="en">Care</span></p><h2>安心して<br>受けていただくために</h2></div>
     <p class="lead">お肌に直接ふれる施術なので、ご予約の前に、次のことをご確認ください。</p>
@@ -401,8 +406,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec" id="staff">
   <span class="fl" style="left:-16px;bottom:10px;transform:rotate(-24deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">07</span><span class="en">Staff</span></p><h2>担当する<br>エステティシャン</h2></div>
     <div class="stf">
@@ -418,8 +423,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec alt" id="voice">
   <span class="fl" style="right:-16px;top:20px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">08</span><span class="en">Before / After</span></p><h2>お客様のお肌の変化</h2></div>
     <div class="ba">
@@ -433,8 +438,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec" id="faq">
   <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-20deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">09</span><span class="en">Q &amp; A</span></p><h2>よくあるご質問</h2></div>
     <div class="faq"><details class="rv"><summary>どんな効果がありますか？</summary><p class="a">お肌の表面にたまった古い角質をやさしくオフして、なめらかで明るい印象のお肌に整えます。感じ方には個人差があります。</p></details><details class="rv"><summary>痛みはありますか？</summary><p class="a">ピリピリとした刺激を感じることがあります。感じ方には個人差がありますので、気になるときは施術中でもお声がけください。</p></details><details class="rv"><summary>ダウンタイムはありますか？</summary><p class="a">施術のあとは、そのままお過ごしいただけます。メイクもしてお帰りいただけます。一時的に赤み・乾燥・ひりつき・皮むけが出ることがあります。</p></details><details class="rv"><summary>1回でも効果はありますか？</summary><p class="a">お肌の状態によって感じ方はさまざまです。はじめは2週間に1回のペースで続けていただくのがおすすめです。まずは初回お試しで、お肌との相性をご確認ください。</p></details><details class="rv"><summary>しみはなくなりますか？</summary><p class="a">しみを消したり治したりする施術ではありません。古い角質を整えて、くすみの少ない、明るい印象のお肌をめざします。</p></details><details class="rv"><summary>どのくらいの頻度で受けたらいいですか？</summary><p class="a">はじめは2週間に1回がおすすめです。そのあとは、お肌の様子を見ながら間隔をご相談します。</p></details><details class="rv"><summary>敏感肌でも受けられますか？</summary><p class="a">敏感肌・アトピー性皮膚炎の方、皮膚科に通院中の方は、ご予約の前にご相談ください。お肌の状態をうかがってご案内します。</p></details><details class="rv"><summary>メイクをしたまま行ってもいいですか？</summary><p class="a">はい、大丈夫です。クレンジングからはじめます。施術のあとはメイクをしてお帰りいただけます。</p></details></div>
@@ -444,8 +449,8 @@ html.dr-open .drw{max-height:100vh}
 <section class="sec rs" id="reserve">
   <span class="fl" style="right:-16px;top:-6px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
 <path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C9D6DE" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
+<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
   <div class="in">
     <div class="rs-grid">
       <figure class="ph rs-ph" data-img="reserve"><img alt="施術室でほほえむエステティシャン" hidden></figure>
