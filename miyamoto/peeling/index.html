@@ -561,6 +561,34 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   .fv2-sp{height:232px!important}
   .fv2-sp img{top:-44px!important;height:400px!important}
 }
+/* Reservation：12/16 参考画像（020b7fadba1542ec）右に女性の写真・左に文字 */
+.rs2{padding-top:0!important;background:linear-gradient(180deg,#F7FAF8,#F2F7F4)!important}
+.rs2-hero{position:relative;overflow:hidden;padding-bottom:36px}
+.rs2-hero .in{position:relative;z-index:1}
+.rs2-bg{position:relative;height:330px;margin-bottom:-60px;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.rs2-bg img{width:100%;height:100%;object-fit:cover;object-position:40% 15%;display:block}
+.rs2-fl{position:absolute;left:0;bottom:0;width:62px;z-index:0;pointer-events:none;opacity:.9}
+.rs2-fl img{width:100%;height:auto;display:block;mix-blend-mode:multiply}
+.rs2 .rs-grid{display:block}
+.rs2-en{font-family:var(--serif);font-size:22px;color:#3E6656;letter-spacing:.04em;line-height:1.3}
+.rs2-en::after{content:"";display:block;width:36px;height:2px;background:#D9B66E;margin:10px 0 0}
+.rs2 h2{margin:14px 0 10px!important;color:#2F4A3F!important;font-size:25px!important;line-height:1.55!important}
+.rs2-cg{display:block;font-family:var(--en);font-size:1.12em;letter-spacing:.02em;color:#3E6656}
+.rs2 .rs2-tx>p:not(.rs2-en):not(.kari):not(.rs-note){font-size:16px}
+.rs2 .tk{background:#fff;border-top:4px solid #F4AC95;border-radius:14px;box-shadow:0 14px 30px -22px rgba(60,50,40,.55)}
+@media(min-width:960px){
+  .rs2{padding-top:0!important}
+  .rs2-hero{padding:90px 0 80px;min-height:600px;display:flex;align-items:center}
+  .rs2-hero .in{width:100%}
+  .rs2-bg{position:absolute;right:0;top:0;bottom:0;width:58%;height:auto;margin:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24%);mask-image:linear-gradient(90deg,transparent 0,#000 24%)}
+  .rs2-bg img{object-position:50% 20%}
+  .rs2-fl{width:110px}
+  .rs2-tx{max-width:520px;margin-left:4%}
+  .rs2 h2{font-size:38px!important}
+  .rs2-en{font-size:30px}
+}
+.rs2-fl{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 25%),linear-gradient(270deg,transparent 0,#000 35%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 25%),linear-gradient(270deg,transparent 0,#000 35%);mask-composite:intersect}
+@media(max-width:959px){.rs2-fl{display:none}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -728,14 +756,15 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec rs" id="reserve">
-  <span class="fl" style="right:-16px;top:-6px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
+<section class="sec rs rs2" id="reserve">
+  <div class="rs2-hero">
+    <div class="rs2-bg" aria-hidden="true"><img src="images/reserve-bg.jpg" alt=""></div>
+    <span class="rs2-fl" aria-hidden="true"><img src="images/reserve-fl.jpg" alt=""></span>
   <div class="in">
     <div class="rs-grid">
-      <figure class="ph rs-ph" data-img="reserve"><img alt="施術室でほほえむエステティシャン" hidden></figure>
-      <div>
-        <p class="rs-en"><span>Reservation</span><i>Clear &amp; Glow.</i></p>
-        <h2>まずは初回お試しから、<br>お気軽にご相談ください。</h2>
+      <div class="rs2-tx">
+        <p class="rs2-en">Reservation</p>
+        <h2><span class="rs2-cg">Clear &amp; Glow.</span>まずは初回お試しから、<br>お気軽にご相談ください。</h2>
         <p>ご予約・ご相談は、お電話か公式LINEで承ります。</p>
         <div class="tk"><p class="tk-l">初回お試し<small>お試しだけでもOK</small></p><p class="tk-r"><em>3,900</em>円</p></div>
         <p class="kari">料金は改定を予定しています（確認用の表示です）。</p>
@@ -746,6 +775,9 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
         <p class="rs-note">お肌のことで気になることがあれば、ご予約のときにお知らせください。</p>
       </div>
     </div>
+  </div>
+  </div>
+  <div class="in">
     <div class="oth" style="margin-top:44px">
       <a href="https://kyotomiyamoto.com/onaka/"><span>エステ・リラクゼーション<small>ハンドと機器で、からだをゆるめる時間を</small></span></a>
       <a href="https://kyotomiyamoto.com/treatment/"><span>整骨院の施術<small>肩や腰の痛み、保険が使える施術も</small></span></a>
