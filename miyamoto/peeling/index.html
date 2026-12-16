@@ -391,6 +391,16 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 }
 /* PC：写真は左右交互（01 左・02 右・04 左・ご予約 右） */
 @media(min-width:960px){#flow .fl-grid>.ph{order:0}#flow .fl-grid>:not(.ph){order:1}#reserve .rs-grid>.ph{order:2}#reserve .rs-grid>:not(.ph){order:1}}
+/* 12/16 大村さん：スマホ FV の文字の配置 → 説明文は写真の下へ、3つのポイントは見出しのすぐ下に小さく1列。顔を隠さない */
+@media(max-width:959px){
+  .fv2-in{display:flex;flex-direction:column}
+  .fv2-in>.fv-en{order:1}.fv2-in>.fv-area{order:2}.fv2-in>h1{order:3}.fv2-in>.fv-pts{order:4}.fv2-in>.fv2-sp{order:5}.fv2-in>.tk{order:6}.fv2-in>.kari{order:7}.fv2-in>.btns{order:8}.fv2-in>.fv-sub{order:9;margin-top:18px}
+  .fv2 .fv-pts{margin:6px 0 0;gap:6px}
+  .fv2 .fv-pts li{aspect-ratio:auto;max-width:none;border-radius:999px;padding:6px 4px;font-size:13px;line-height:1.35;background:rgba(255,255,255,.9)}
+  .fv2-sp{height:300px}
+  .fv2-sp img{top:-30px;height:440px}
+}
+@media(max-width:370px){.fv2-sp{height:260px}.fv2 .fv-pts li{font-size:12.5px;max-width:none}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
