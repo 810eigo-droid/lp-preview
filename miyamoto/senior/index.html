@@ -2013,6 +2013,13 @@ body{line-height:2}
 .sfv-sp-logo{top:3%;left:4%;width:auto;display:flex;flex-direction:column;align-items:center;padding:0}
 .sfv-sp-logo img{width:118px;height:auto;filter:drop-shadow(0 2px 4px rgba(30,15,5,.45))}
 .sfv-sp-logo span{margin-top:2px;font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:24px;line-height:1.1;letter-spacing:.02em;color:#FBF1E2;text-shadow:0 1px 2px rgba(40,20,10,.75),0 0 12px rgba(40,20,10,.45)}
+/* 12/16 背景（施術室）が見えるように：白い板をやめて、文字のまわりだけ光らせる */
+.sfv-sp-ttl{background:none;padding:6px 4px}
+.sfv-sp-ttl::before,.sfv-sp-ttl::after{display:none}
+.sfv-sp-ttl .kk3{display:none}
+.sfv-sp-txt h1{filter:drop-shadow(0 0 3px rgba(255,250,244,.95)) drop-shadow(0 0 8px rgba(255,250,244,.8))}
+.sfv-sp-txt h1 .l1,.sfv-sp-txt h1 .big{text-shadow:none}
+.sfv-sp-txt h1 .l2{background:linear-gradient(90deg,#A27A2E,#C9A452 45%,#98702A);-webkit-background-clip:text;background-clip:text}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
