@@ -446,6 +446,33 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 #flow .fl-ph img{width:100%;height:100%;object-fit:cover}
 @media(min-width:960px){#flow .fl-grid{grid-template-columns:1fr 1.05fr;gap:64px}#flow .steps b{font-size:19px}#flow .steps p{font-size:16px}}
 @media(max-width:959px){#flow .make p{font-size:15px;padding:12px 2px;letter-spacing:0}}
+/* 05 Price：参考画像（右上にアーチ枠の女性・花・「おすすめ」リボン） */
+.pr3{position:relative;overflow:hidden;background:radial-gradient(ellipse 55% 40% at 92% 10%,rgba(214,232,226,.8),transparent 70%),radial-gradient(ellipse 50% 40% at 5% 95%,rgba(214,232,226,.7),transparent 70%),linear-gradient(180deg,#F8FBFA,#EEF6F2)!important}
+.pr3 .in{position:relative;z-index:1}
+.pr3-f2{position:absolute;left:-14px;bottom:-10px;width:70px;z-index:0;pointer-events:none}
+.pr3-f2 img,.pr3-f1 img{width:100%;height:auto;display:block}
+.pr3-top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:18px}
+.pr3-top .hd{margin-bottom:0}
+.pr3-ph{position:relative;flex:none;width:46%;max-width:210px}
+.pr3-ph .ph{margin:0;aspect-ratio:1/1.05;border-radius:90px 14px 14px 14px;overflow:hidden;border:3px solid #fff;outline:1px solid rgba(201,184,140,.6);box-shadow:0 16px 30px -22px rgba(40,60,50,.6)}
+.pr3-ph .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.pr3-f1{position:absolute;left:-30px;top:-16px;width:52px;z-index:2;pointer-events:none;transform:rotate(-8deg)}
+.pr3 .pr-box{border:1px solid rgba(201,184,140,.5)}
+.pr3 .pr-row.first{position:relative;padding-top:30px;box-shadow:0 8px 20px -16px rgba(217,112,90,.6)}
+.pr3-rb{position:absolute;left:-6px;top:-8px;background:linear-gradient(135deg,#D9B66E,#C29A52);color:#fff;font-size:13px;font-weight:700;letter-spacing:.1em;padding:4px 14px 4px 12px;clip-path:polygon(0 0,100% 0,92% 50%,100% 100%,0 100%);box-shadow:0 4px 8px -4px rgba(120,90,30,.5)}
+.pr3 .pr-row dt{font-size:17px}
+.pr3 .pr-row dt small,.pr3 .pr-row dd small{font-size:14px}
+@media(min-width:960px){
+  .pr3-f2{width:120px;left:10px;bottom:0}
+  .pr3 .in{display:grid;grid-template-columns:minmax(0,560px) 330px;column-gap:56px;justify-content:center;align-items:start}
+  .pr3-top{display:contents}
+  .pr3-top .hd{grid-column:1;grid-row:1;margin-bottom:26px}
+  .pr3-ph{grid-column:2;grid-row:1/span 3;width:330px;max-width:none;margin-top:-20px}
+  .pr3-ph .ph{border-radius:160px 18px 18px 18px}
+  .pr3-f1{width:92px;left:-56px;top:-30px}
+  .pr3 .pr-box{grid-column:1;grid-row:2;max-width:none;margin:0;padding:32px 34px}
+  .pr3 .pace{grid-column:1;grid-row:3;max-width:none;margin:18px 0 0}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -540,12 +567,15 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec" id="price">
-  <span class="fl" style="left:-16px;bottom:30px;transform:rotate(-20deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
+<section class="sec pr3" id="price">
+  <span class="pr3-f2"><img src="images/su/s1.png" alt=""></span>
   <div class="in">
-    <div class="hd "><p class="hd-num"><span class="n">05</span><span class="en">Price</span></p><h2>料金</h2></div>
+    <div class="pr3-top">
+      <div class="hd "><p class="hd-num"><span class="n">05</span><span class="en">Price</span></p><h2>料金</h2></div>
+      <div class="pr3-ph"><span class="pr3-f1"><img src="images/su/s2.png" alt=""></span><figure class="ph " data-img="price-woman"><img alt="ほほえむ女性" hidden></figure></div>
+    </div>
     <dl class="pr-box rv">
-      <div class="pr-row first"><dt>初回お試し<small>お試しだけでもOK</small></dt><dd><em>3,900</em>円</dd></div>
+      <div class="pr-row first"><span class="pr3-rb">おすすめ</span><dt>初回お試し<small>お試しだけでもOK</small></dt><dd><em>3,900</em>円</dd></div>
       <div class="pr-row"><dt>1回</dt><dd><em>9,900</em>円</dd></div>
       <div class="pr-row"><dt>5回コース</dt><dd><em>44,000</em>円<small>1回あたり 8,800円</small></dd></div>
       <p class="kari">料金は改定を予定しています（確認用の表示です）。</p>
