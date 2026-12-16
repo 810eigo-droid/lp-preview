@@ -6,6 +6,7 @@
 
 | プレビュー | URL |
 |---|---|
+| スコヤカ薬局様 子宮筋腫の悩み別 動画ガイドLP（V1・2026-12-16。動画IDは仮・「仮文」は貴島様の原稿待ち） | https://810eigo-droid.github.io/lp-preview/sukoyaka/video-guide/ |
 | 水谷工業様（空と水・12/14） | https://810eigo-droid.github.io/lp-preview/mizutani-kogyo-fv-v7/ |
 | みやもと鍼灸整骨院様 産後骨盤矯正ページ（V2。V1 は zz-boto/sango-v1/） | https://810eigo-droid.github.io/lp-preview/miyamoto/ |
 | みやもと鍼灸整骨院様 マタニティページ（V1・2026-12-08。イラストは準備中・「要確認」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/matanity/ |
@@ -77,6 +78,8 @@
 ## スコヤカ薬局 LP
 
 確認用URL: https://810eigo-droid.github.io/lp-preview/sukoyaka/
+
+動画ガイドLP（別ページ・2026-12-16）: https://810eigo-droid.github.io/lp-preview/sukoyaka/video-guide/ （元は taf-client `clients/スコヤカ薬局/video-guide/`）
 
 `sukoyaka/index.html` はCSS・JS・画像を内蔵した確認用ページです。noindex,nofollowと確認用表示付き。WordPress貼り付け用コードは含みません。
 
