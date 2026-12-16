@@ -612,6 +612,14 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 @media(max-width:959px){.pt3-ic{display:none}}
 /* PC ヘッダーも淡いアプリコット（12/16 大村さん） */
 .hdr{background:linear-gradient(180deg,#FFF8F3,#FEF1E9)!important;border-bottom:1px solid #F6DCCD!important}
+/* Reservation 画像差し替え（0d36271b98208f5d・12/16）PCは画像全体を背景に */
+.rs2-bg picture{display:block;width:100%;height:100%}
+@media(min-width:960px){
+  .rs2-bg{left:0;width:auto!important;-webkit-mask-image:none!important;mask-image:none!important}
+  .rs2-bg img{object-position:70% 25%!important}
+  .rs2-fl{display:none}
+  .rs2-hero{min-height:640px}
+}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -781,7 +789,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 
 <section class="sec rs rs2" id="reserve">
   <div class="rs2-hero">
-    <div class="rs2-bg" aria-hidden="true"><img src="images/reserve-bg.jpg" alt=""></div>
+    <div class="rs2-bg" aria-hidden="true"><picture><source media="(min-width:960px)" srcset="images/reserve-bg2-pc.jpg"><img src="images/reserve-bg2.jpg" alt=""></picture></div>
     <span class="rs2-fl" aria-hidden="true"><img src="images/reserve-fl.jpg" alt=""></span>
   <div class="in">
     <div class="rs-grid">
