@@ -2058,6 +2058,10 @@ body{line-height:2}
   .sfv-pc-title::before{content:"";position:absolute;left:50%;top:.5vw;transform:translateX(-50%);width:4.2vw;height:3.8vw;background:url(images/pe/single.png) center/contain no-repeat}
   .sfv-pc-title::after{content:"";position:absolute;left:50%;bottom:.8vw;transform:translateX(-50%);width:1px;height:0}
 }
+/* 12/16 大村さん：写真を長くしたので、お試し料金を上へ（大きいiPhoneでも最初の画面に） */
+.sfv-sp-tk{bottom:24%}
+@media(max-width:370px){.sfv-sp-tk{bottom:21%}}
+@media(min-width:410px){.sfv-sp-tk{bottom:30%}}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
