@@ -272,6 +272,11 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 .pr-row.first{background:linear-gradient(180deg,#FFF6F2,#FCE7DF)}
 .pace{border-color:#F2C9BA;background:linear-gradient(180deg,#FFFCFA,#FFF3EE)}
 .pace b{color:var(--coral-d)}
+/* 12/16 FV 写真（大村さんの Gemini f33b8e1604859634・文字なし）。スマホは女性と花瓶が入るように */
+.fv-ph img{object-position:30% 40%}
+.fl img{width:100%;height:100%;object-fit:contain}
+.fl{opacity:.95}
+.fv-body>.fl{width:64px;height:106px;top:-64px!important;right:6px!important;transform:none!important;z-index:4}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -284,10 +289,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
     <figure class="ph fv-ph" data-img="fv"><img alt="頬にふれて、ほほえむ女性" hidden></figure>
     <div class="tk tk-fv"><p class="tk-l">初回お試し<small>お試しだけでもOK</small></p><p class="tk-r"><em>3,900</em>円</p></div>
     <div class="fv-body">
-      <span class="fl" style="right:-10px;top:-30px;transform:rotate(190deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+      <span class="fl" style="right:-10px;top:-30px;transform:rotate(190deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
       <p class="fv-en">White Snow Peel</p>
       <p class="fv-area">長岡京市のピーリング（フェイシャルエステ）</p>
       <h1>やさしい角質ケアで、<br><em>透明感あるツヤ肌へ。</em></h1>
@@ -304,10 +306,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec" id="concern">
-  <span class="fl" style="left:-18px;bottom:20px;transform:rotate(-20deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="left:-18px;bottom:20px;transform:rotate(-20deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">01</span><span class="en">Skin Concerns</span></p><h2>鏡の前で、<br>気になること。</h2></div>
     <div class="cn-grid">
@@ -322,10 +321,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec alt" id="about">
-  <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">02</span><span class="en">About</span></p><h2>ホワイトスノーピールとは</h2></div>
     <div class="ab-grid">
@@ -346,10 +342,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec" id="area">
-  <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-24deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-24deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">03</span><span class="en">Area</span></p><h2>お顔だけでなく、<br>からだにも。</h2></div>
     <p class="lead">ホワイトスノーピールは、お顔のほか、からだのいろいろな部位に受けていただけます。</p>
@@ -361,10 +354,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec alt" id="flow">
-  <span class="fl" style="right:-16px;bottom:20px;transform:rotate(160deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="right:-16px;bottom:20px;transform:rotate(160deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">04</span><span class="en">Flow</span></p><h2>施術の流れ</h2></div>
     <div class="fl-grid">
@@ -378,10 +368,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec" id="price">
-  <span class="fl" style="left:-16px;bottom:30px;transform:rotate(-20deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="left:-16px;bottom:30px;transform:rotate(-20deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">05</span><span class="en">Price</span></p><h2>料金</h2></div>
     <dl class="pr-box rv">
@@ -395,10 +382,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec alt" id="safety">
-  <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="right:-16px;top:10px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">06</span><span class="en">Care</span></p><h2>安心して<br>受けていただくために</h2></div>
     <p class="lead">お肌に直接ふれる施術なので、ご予約の前に、次のことをご確認ください。</p>
@@ -414,10 +398,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec" id="staff">
-  <span class="fl" style="left:-16px;bottom:10px;transform:rotate(-24deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="left:-16px;bottom:10px;transform:rotate(-24deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">07</span><span class="en">Staff</span></p><h2>担当する<br>エステティシャン</h2></div>
     <div class="stf">
@@ -431,10 +412,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec alt" id="voice">
-  <span class="fl" style="right:-16px;top:20px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="right:-16px;top:20px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">08</span><span class="en">Before / After</span></p><h2>お客様のお肌の変化</h2></div>
     <div class="ba">
@@ -446,10 +424,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec" id="faq">
-  <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-20deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="left:-16px;bottom:20px;transform:rotate(-20deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="hd "><p class="hd-num"><span class="n">09</span><span class="en">Q &amp; A</span></p><h2>よくあるご質問</h2></div>
     <div class="faq"><details class="rv"><summary>どんな効果がありますか？</summary><p class="a">お肌の表面にたまった古い角質をやさしくオフして、なめらかで明るい印象のお肌に整えます。感じ方には個人差があります。</p></details><details class="rv"><summary>痛みはありますか？</summary><p class="a">ピリピリとした刺激を感じることがあります。感じ方には個人差がありますので、気になるときは施術中でもお声がけください。</p></details><details class="rv"><summary>ダウンタイムはありますか？</summary><p class="a">施術のあとは、そのままお過ごしいただけます。メイクもしてお帰りいただけます。一時的に赤み・乾燥・ひりつき・皮むけが出ることがあります。</p></details><details class="rv"><summary>1回でも効果はありますか？</summary><p class="a">お肌の状態によって感じ方はさまざまです。はじめは2週間に1回のペースで続けていただくのがおすすめです。まずは初回お試しで、お肌との相性をご確認ください。</p></details><details class="rv"><summary>しみはなくなりますか？</summary><p class="a">しみを消したり治したりする施術ではありません。古い角質を整えて、くすみの少ない、明るい印象のお肌をめざします。</p></details><details class="rv"><summary>どのくらいの頻度で受けたらいいですか？</summary><p class="a">はじめは2週間に1回がおすすめです。そのあとは、お肌の様子を見ながら間隔をご相談します。</p></details><details class="rv"><summary>敏感肌でも受けられますか？</summary><p class="a">敏感肌・アトピー性皮膚炎の方、皮膚科に通院中の方は、ご予約の前にご相談ください。お肌の状態をうかがってご案内します。</p></details><details class="rv"><summary>メイクをしたまま行ってもいいですか？</summary><p class="a">はい、大丈夫です。クレンジングからはじめます。施術のあとはメイクをしてお帰りいただけます。</p></details></div>
@@ -457,10 +432,7 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 </section>
 
 <section class="sec rs" id="reserve">
-  <span class="fl" style="right:-16px;top:-6px;transform:rotate(200deg)"><svg viewBox="0 0 120 200" aria-hidden="true"><g fill="none" stroke="#8FAF9A" stroke-width="2.2" stroke-linecap="round"><path d="M60 198 C58 150 62 110 70 70"/><path d="M70 70 C76 52 86 42 96 38"/><path d="M70 70 C62 54 50 46 38 44"/></g>
-<path d="M60 198 C40 150 34 110 40 80 C48 120 56 160 60 198Z" fill="#B9D0BF"/><path d="M62 198 C80 160 88 130 86 104 C76 136 68 170 62 198Z" fill="#A6C3AE"/>
-<g><path d="M96 38 C88 40 84 50 86 62 C90 60 94 58 96 62 C98 58 102 60 106 62 C108 50 104 40 96 38Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="87" cy="61" r="1.8" fill="#7FA88C"/><circle cx="96" cy="62" r="1.8" fill="#7FA88C"/><circle cx="105" cy="61" r="1.8" fill="#7FA88C"/></g>
-<g><path d="M38 44 C30 46 26 56 28 68 C32 66 36 64 38 68 C40 64 44 66 48 68 C50 56 46 46 38 44Z" fill="#fff" stroke="#C8D9D3" stroke-width="1.2"/><circle cx="29" cy="67" r="1.8" fill="#7FA88C"/><circle cx="38" cy="68" r="1.8" fill="#7FA88C"/><circle cx="47" cy="67" r="1.8" fill="#7FA88C"/></g></svg></span>
+  <span class="fl" style="right:-16px;top:-6px;transform:rotate(200deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
     <div class="rs-grid">
       <figure class="ph rs-ph" data-img="reserve"><img alt="施術室でほほえむエステティシャン" hidden></figure>
