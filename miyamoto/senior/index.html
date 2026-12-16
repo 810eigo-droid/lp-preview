@@ -1927,36 +1927,59 @@ body{line-height:2}
 .cp2-body{width:100%;margin:0!important;max-width:none!important;justify-self:stretch}
 @media(min-width:960px){.cp2-in{grid-template-columns:1.05fr 1fr}.cp2-ph{order:2}.cp2-body{order:1}}
 
-/* ===== SP の FV：文字なし写真＋HTMLの文字（12/16） ===== */
+/* ===== SP の FV：文字なし写真＋HTMLの文字（12/16・大村さんの参考デザインに合わせて） ===== */
 .sfv-sp{position:relative;overflow:hidden}
 .sfv-sp-bg{display:block;width:100%;height:auto}
-.sfv-sp-logo{position:absolute;left:4%;top:2.2%;display:flex;flex-direction:column;align-items:center;font-family:var(--serif-en);font-style:italic;font-size:21px;line-height:1.1;color:var(--plum-d);text-shadow:0 0 10px rgba(255,250,244,.95),0 0 3px rgba(255,250,244,.9);margin:0}
-.sfv-sp-fl{width:34px;height:34px;display:block;margin-bottom:2px}.sfv-sp-fl svg{width:100%;height:100%}
-.sfv-sp-area{position:absolute;left:4%;top:10.5%;margin:0;padding:6px 12px;border-radius:8px;background:rgba(255,251,246,.92);box-shadow:0 6px 16px -10px rgba(60,35,45,.5);font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:14.5px;line-height:1.5;letter-spacing:.04em;color:#4A2A3C}
-.sfv-sp-txt{position:absolute;right:3%;top:5%;writing-mode:vertical-rl;display:flex;flex-direction:column;align-items:flex-start;gap:0}
-.sfv-sp-txt h1{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;color:#3B2430;line-height:1.3;letter-spacing:.08em;text-shadow:0 0 12px rgba(255,250,244,.95),0 0 4px rgba(255,250,244,.9)}
-.sfv-sp-txt h1 span{display:block;font-size:27px}
-.sfv-sp-txt h1 span:nth-child(2){color:var(--plum)}
-.sfv-sp-txt h1 .big{font-size:42px;margin-top:6px;color:#3B2430}
-.sfv-sp-txt .sub{margin:4em 10px 0 0;font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:15px;line-height:1.75;letter-spacing:.08em;color:#3B2430;text-shadow:0 0 10px rgba(255,250,244,1),0 0 3px rgba(255,250,244,1)}
-.sfv-sp-txt .sub span{display:block}
-.sfv-sp-tk{position:absolute;right:4%;bottom:4%;margin:0;padding:10px 16px 8px;background:rgba(255,255,255,.94);border:1.5px dashed #C9A3BE;border-radius:12px;text-align:center;font-weight:700;font-size:15px;line-height:1.3;color:#3E2433;box-shadow:0 10px 22px -12px rgba(60,35,45,.55)}
-.sfv-sp-tk b{display:block;font-family:'Shippori Mincho B1',serif;font-size:32px;color:#62304B;line-height:1.15}
+.sfv-sp .kk svg,.sfv-sp-orn svg,.cta-sp svg{display:block;width:100%;height:100%;overflow:visible}
+.sfv-sp-logo{position:absolute;left:3%;top:1.2%;margin:0;padding:4px 16px 10px;display:flex;flex-direction:column;align-items:center;font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:22px;line-height:1;color:#6A2E52;background:radial-gradient(closest-side,rgba(255,250,244,.95),rgba(255,250,244,.7) 60%,transparent);text-shadow:0 0 8px #FFF8F0}
+.sfv-sp-orn{display:block;width:104px;height:36px;margin-bottom:2px}
+.sfv-sp-txt{position:absolute;right:2.5%;top:9%;writing-mode:vertical-rl;display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.sfv-sp-ttl{position:relative;padding:14px 8px 16px;background:linear-gradient(90deg,rgba(255,252,247,.35),rgba(255,252,247,.85) 30%,rgba(255,252,247,.85) 70%,rgba(255,252,247,.35));border-radius:4px}
+.sfv-sp-ttl::before,.sfv-sp-ttl::after{content:"";position:absolute;width:30px;height:30px;border:1.5px solid #C6A660}
+.sfv-sp-ttl::before{right:-3px;top:-3px;border-left:none;border-bottom:none}
+.sfv-sp-ttl::after{left:-3px;bottom:-3px;border-right:none;border-top:none}
+.sfv-sp-txt h1{margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;line-height:1.22;letter-spacing:.06em}
+.sfv-sp-txt h1 span{display:block}
+.sfv-sp-txt h1 .l1{font-size:29px;color:#5A2445}
+.sfv-sp-txt h1 .l2{font-size:29px;background:linear-gradient(90deg,#B38A3C,#E2C27A 45%,#A87F34);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sfv-sp-txt h1 .bar{inline-size:86%;block-size:3px;margin:6px 4px 6px 2px;background:linear-gradient(180deg,#6A2E52,#8E4C6E);border-radius:2px}
+.sfv-sp-txt h1 .big{font-size:44px;line-height:1.1;background:linear-gradient(90deg,#4E1E3C,#7E4060);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(1px 0 0 #D9BD78)}
+.sfv-sp .kk{position:absolute;display:block;width:30px;height:30px;filter:drop-shadow(0 2px 3px rgba(60,35,45,.25))}
+.sfv-sp-ttl .kk1{left:-16px;top:-12px;width:36px;height:36px}
+.sfv-sp-ttl .kk2{right:-12px;bottom:-14px;width:32px;height:32px}
+.sfv-sp-ttl .kk3{left:-10px;bottom:-8px;width:22px;height:22px}
+.sfv-sp-txt .strip{margin:0;padding:8px 3px;border-radius:6px;background:rgba(255,252,247,.86);box-shadow:0 4px 10px -6px rgba(60,35,45,.4);font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:14.5px;line-height:1.35;letter-spacing:.06em;color:#3B2430}
+.sfv-sp-tk{position:absolute;right:4%;bottom:3.5%;margin:0;padding:12px 18px 9px;background:linear-gradient(180deg,#FFFDFB,#F3E8EF);border-radius:6px;text-align:center;font-weight:700;font-size:15px;line-height:1.3;color:#3E2433;box-shadow:0 10px 22px -12px rgba(60,35,45,.55);outline:1.5px dashed #C9A3BE;outline-offset:-6px}
+.sfv-sp-tk b{display:block;font-family:'Shippori Mincho B1',serif;font-size:33px;color:#62304B;line-height:1.15}
 .sfv-sp-tk small{font-size:13px;font-weight:600}
-.sfv-sp-cta{padding:16px 18px 0;background:#F7F2EC}
-.sfv-sp-btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 16px;border-radius:999px;background:linear-gradient(135deg,#8E4C6E,#62304B);color:#fff;text-decoration:none;font-weight:700;font-size:17px;line-height:1.4;box-shadow:0 12px 22px -14px rgba(60,35,45,.7)}
+.sfv-sp-tk .tk1{left:-12px;top:-12px}.sfv-sp-tk .tk2{right:-10px;bottom:-10px;width:26px;height:26px}
+.sfv-sp-cta{position:relative;padding:18px 54px 14px;background:#F8F3EC;overflow:hidden}
+.cta-sp{position:absolute;bottom:-6px;width:58px;height:96px}
+.cta-l{left:-2px}.cta-r{right:-2px;transform:scaleX(-1)}
+.sfv-sp-btn{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 10px;border-radius:999px;background:linear-gradient(180deg,#8E4C6E,#5E2A49);color:#fff;text-decoration:none;font-weight:700;font-size:16.5px;line-height:1.4;box-shadow:0 12px 22px -14px rgba(60,35,45,.7),inset 0 1px 0 rgba(255,255,255,.25)}
 .sfv-sp-btn small{font-size:13px;font-weight:500;opacity:.92}
-.sfv-sp-btn .ic{display:inline-block;width:20px;height:20px;vertical-align:-4px;margin-right:6px;fill:none;stroke:#fff;stroke-width:1.8}
+.sfv-sp-btn .ic{display:inline-block;width:19px;height:19px;vertical-align:-4px;margin-right:5px;fill:none;stroke:#fff;stroke-width:1.8}
 @media(max-width:959px){.sfv-mock-img{display:none}}
 @media(min-width:960px){.sfv-sp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.sfv-sp-cta{display:none}}
-.sfv-sp-badge{position:absolute;left:4%;top:3%;padding:10px 14px 10px;border-radius:12px;background:rgba(255,251,246,.93);box-shadow:0 8px 18px -10px rgba(40,20,30,.55);border-top:3px solid var(--plum)}
-.sfv-sp-badge .sfv-sp-logo{position:static;display:block;font-size:19px;text-shadow:none;margin:0 0 4px;color:var(--plum)}
-.sfv-sp-badge .sfv-sp-area{position:static;padding:0;background:none;box-shadow:none;font-size:15px;line-height:1.55}
-.sfv-sp-btn{font-size:18px}
+/* 12/16 大村さん「60代は小さい字が読めない」→ 文字は大きいまま、分けて写真の上と下へ */
+.sfv-sp-top{margin:0;padding:10px 12px 9px;background:#F8F3EC;border-bottom:1px solid #E7D9E1;text-align:center;font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:17px;line-height:1.5;letter-spacing:.04em;color:#3E2433}
+.sfv-sp-top b{color:var(--plum);font-size:19px;margin-left:2px}
+.sfv-sp-txt h1 .l1,.sfv-sp-txt h1 .l2{font-size:32px}
+.sfv-sp-txt h1 .big{font-size:46px}
+.sfv-sp-txt{top:8%}
+.sfv-sp-logo{font-size:23px}
+.sfv-sp-tk{font-size:17px;padding:12px 18px 10px}.sfv-sp-tk b{font-size:36px}.sfv-sp-tk small{font-size:15px}
+.sfv-sp-cta{padding:18px 18px 14px}
+.sfv-sp-lead{position:relative;z-index:1;margin:0 0 14px;text-align:center;font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:18px;line-height:1.7;letter-spacing:.04em;color:#3E2433}
+.sfv-sp-lead b{display:block;font-size:21px;color:var(--plum)}
+.cta-sp{bottom:-4px;width:54px;height:90px;opacity:.95}
+.sfv-sp-btn{margin:0 34px;font-size:18px}.sfv-sp-btn small{font-size:15px}
+@media(min-width:960px){.sfv-sp-top{display:none}}
+.sfv-sp-top{line-height:1.4;padding:8px 12px 8px}.sfv-sp-top b{font-size:22px;letter-spacing:.12em;margin:0}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
-<style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
+<style>/* 確認用だけ：下の帯で固定ボタンが隠れないように */.fix{bottom:46px}.totop{bottom:104px}@media(max-width:480px){.fix{bottom:64px}.totop{bottom:122px}}@media(min-width:960px){.totop{bottom:108px}}footer{padding-bottom:140px}</style>
 </head>
 <body id="top">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><radialGradient id="kk-g" cx="0" cy="0" r="165" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F6EEF2"/><stop offset=".18" stop-color="#C9A3C4"/><stop offset=".55" stop-color="#8E5A8C"/><stop offset=".85" stop-color="#6E3F6E"/><stop offset="1" stop-color="#7E4F80"/></radialGradient><radialGradient id="kk-c" cx="0" cy="0" r="30" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFDF6"/><stop offset="1" stop-color="#EBD9E3"/></radialGradient><symbol id="fl-palm" viewBox="0 0 500 500"><path d="M30 470Q170 230 470 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M59.6 422.5Q107.4 424.5 152.7 408.8Q105.4 410.4 59.6 422.5ZM59.6 422.5Q58.4 381.4 42.2 343.5Q46.4 384.0 59.6 422.5ZM70.2 406.9Q120.5 413.5 170.0 402.4Q119.8 399.4 70.2 406.9ZM70.2 406.9Q72.5 364.3 60.0 323.4Q60.6 365.7 70.2 406.9ZM81.1 391.4Q135.2 398.3 188.7 388.0Q134.8 384.5 81.1 391.4ZM81.1 391.4Q87.7 346.1 79.7 301.1Q76.1 346.3 81.1 391.4ZM92.4 376.0Q153.0 377.9 211.8 363.3Q151.6 364.7 92.4 376.0ZM92.4 376.0Q99.1 324.9 91.8 274.0Q87.8 325.0 92.4 376.0ZM104.0 360.7Q168.0 373.7 233.1 370.0Q168.9 360.4 104.0 360.7ZM104.0 360.7Q111.3 307.5 104.8 254.3Q100.3 307.5 104.0 360.7ZM116.0 345.6Q180.2 356.7 245.1 351.8Q180.8 343.8 116.0 345.6ZM116.0 345.6Q113.0 291.7 96.8 240.2Q102.5 293.6 116.0 345.6ZM128.4 330.5Q197.6 339.5 267.0 332.9Q197.8 327.0 128.4 330.5ZM128.4 330.5Q125.2 272.5 109.3 216.6Q115.0 274.2 128.4 330.5ZM141.1 315.6Q205.9 331.8 272.8 332.8Q207.6 319.6 141.1 315.6ZM141.1 315.6Q149.0 261.7 144.3 207.5Q139.0 261.4 141.1 315.6ZM154.2 300.7Q220.4 307.6 286.4 299.9Q220.3 295.9 154.2 300.7ZM154.2 300.7Q162.8 245.9 159.3 190.4Q153.1 245.4 154.2 300.7ZM167.6 286.0Q240.4 294.9 313.5 289.5Q240.7 283.5 167.6 286.0ZM167.6 286.0Q173.3 225.4 167.2 164.9Q163.9 225.4 167.6 286.0ZM181.4 271.4Q251.8 284.0 323.4 282.8Q252.7 272.9 181.4 271.4ZM181.4 271.4Q188.6 213.0 184.4 154.4Q179.5 212.8 181.4 271.4ZM195.5 256.9Q258.9 265.6 322.8 260.9Q259.3 254.9 195.5 256.9ZM195.5 256.9Q208.0 205.2 209.6 152.1Q199.2 204.1 195.5 256.9ZM210.0 242.5Q277.9 257.5 347.3 259.6Q279.2 247.1 210.0 242.5ZM210.0 242.5Q222.4 187.1 224.1 130.4Q213.9 186.1 210.0 242.5ZM224.8 228.2Q289.5 244.0 355.9 247.3Q290.9 234.0 224.8 228.2ZM224.8 228.2Q237.9 175.7 240.8 121.6Q229.7 174.5 224.8 228.2ZM240.0 214.1Q303.7 233.9 369.9 241.6Q305.8 224.2 240.0 214.1ZM240.0 214.1Q254.6 162.4 259.3 108.9Q246.8 161.0 240.0 214.1ZM255.6 200.0Q314.1 217.2 374.9 222.8Q315.9 207.9 255.6 200.0ZM255.6 200.0Q262.3 151.3 259.4 102.2Q254.7 151.0 255.6 200.0ZM271.5 186.1Q328.3 200.6 386.9 204.1Q329.7 191.7 271.5 186.1ZM271.5 186.1Q277.5 138.9 274.4 91.5Q270.2 138.7 271.5 186.1ZM287.8 172.2Q334.4 187.0 383.2 191.2Q336.1 178.5 287.8 172.2ZM287.8 172.2Q296.3 133.7 296.0 94.3Q289.3 133.0 287.8 172.2ZM304.4 158.5Q347.1 173.6 392.1 178.5Q348.9 165.4 304.4 158.5ZM304.4 158.5Q319.3 125.2 326.2 89.3Q312.9 123.1 304.4 158.5ZM321.4 144.9Q364.2 163.1 409.9 171.6Q366.5 155.3 321.4 144.9ZM321.4 144.9Q332.1 109.6 335.0 72.8Q325.8 108.4 321.4 144.9ZM338.7 131.4Q379.6 145.2 422.5 149.8Q381.2 137.8 338.7 131.4ZM338.7 131.4Q348.4 98.1 350.6 63.4Q342.4 97.0 338.7 131.4ZM356.4 118.0Q389.1 132.2 424.4 137.7Q391.2 125.2 356.4 118.0ZM356.4 118.0Q366.9 91.6 370.4 63.3Q361.3 90.1 356.4 118.0ZM374.4 104.7Q403.8 120.7 436.4 128.5Q406.3 114.2 374.4 104.7ZM374.4 104.7Q384.5 80.5 387.9 54.4Q379.2 79.0 374.4 104.7ZM392.8 91.6Q416.6 100.6 442.0 101.7Q417.9 94.3 392.8 91.6ZM392.8 91.6Q400.4 72.5 401.7 52.1Q395.4 71.4 392.8 91.6ZM411.6 78.5Q428.6 90.0 448.6 94.2Q431.0 84.2 411.6 78.5ZM411.6 78.5Q417.8 63.8 418.0 47.8Q413.0 62.8 411.6 78.5ZM430.7 65.6Q439.5 72.0 450.4 71.5Q441.2 66.5 430.7 65.6ZM430.7 65.6Q435.6 58.4 434.9 49.8Q431.2 57.2 430.7 65.6ZM450.2 52.7Q450.7 56.4 453.3 53.8Q452.4 51.3 450.2 52.7ZM450.2 52.7Q453.2 52.5 451.2 50.3Q449.2 50.9 450.2 52.7Z"/></symbol><symbol id="fl-banana" viewBox="0 0 220 640"><path d="M110 13.5L110 36.7L131.8 4.0Q137.8 4.0 131.8 4.0ZM110 39.7L110 60.8L138.9 16.3Q141.5 10.2 131.8 4.0ZM110 63.8L110 110.5L162.1 66.0Q157.3 41.2 138.9 16.3ZM110 113.5L110 137.2L172.3 92.7Q173.4 79.3 162.1 66.0ZM110 140.2L110 168.1L182.3 123.6Q183.5 108.1 172.3 92.7ZM110 171.1L110 204.1L191.6 159.6Q193.3 141.6 182.3 123.6ZM110 207.1L110 257.5L201.0 213.0Q203.0 186.3 191.6 159.6ZM110 260.5L110 282.4L203.5 237.9Q208.4 225.5 201.0 213.0ZM110 285.4L110 320.6L205.0 276.1Q210.6 257.0 203.5 237.9ZM110 323.6L110 362.4L203.4 317.9Q210.6 297.0 205.0 276.1ZM110 365.4L110 416.2L196.3 371.7Q206.5 344.8 203.4 317.9ZM110 419.2L110 467.7L184.3 423.2Q196.9 397.4 196.3 371.7ZM110 470.7L110 520.8L166.8 476.3Q182.2 449.7 184.3 423.2ZM110 523.8L110 552.8L153.4 508.3Q166.4 492.3 166.8 476.3ZM110 555.8L110 584.5L137.6 540.0Q151.9 524.1 153.4 508.3ZM110 13.5L110 45.4L88.2 4.0Q82.2 4.0 88.2 4.0ZM110 48.4L110 99.2L62.6 54.7Q68.3 29.4 88.2 4.0ZM110 102.2L110 155.7L41.5 111.2Q45.2 83.0 62.6 54.7ZM110 158.7L110 183.2L33.5 138.7Q31.3 124.9 41.5 111.2ZM110 186.2L110 211.5L26.7 167.0Q23.9 152.8 33.5 138.7ZM110 214.5L110 241.9L21.2 197.4Q17.7 182.2 26.7 167.0ZM110 244.9L110 272.3L17.4 227.8Q13.0 212.6 21.2 197.4ZM110 275.3L110 311.7L15.1 267.2Q9.9 247.5 17.4 227.8ZM110 314.7L110 354.9L16.1 310.4Q9.1 288.8 15.1 267.2ZM110 357.9L110 386.4L19.1 341.9Q11.4 326.1 16.1 310.4ZM110 389.4L110 408.5L22.4 364.0Q14.6 353.0 19.1 341.9ZM110 411.5L110 445.6L29.9 401.1Q19.8 382.6 22.4 364.0ZM110 448.6L110 480.9L39.5 436.4Q28.4 418.8 29.9 401.1ZM110 483.9L110 523.3L54.2 478.8Q40.4 457.6 39.5 436.4ZM110 526.3L110 579.6L79.7 535.1Q60.0 506.9 54.2 478.8Z"/><path d="M110 6L110 636" stroke="currentColor" stroke-width="3" fill="none"/></symbol><symbol id="fl-sprig" viewBox="0 0 260 400"><path d="M20 380C80 300 120 200 200 20" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="57.0" cy="354.2" rx="21.1" ry="16.4" transform="rotate(25 57.0 354.2)"/><ellipse cx="20.9" cy="324.0" rx="20.2" ry="15.7" transform="rotate(-25 20.9 324.0)"/><ellipse cx="82.3" cy="293.9" rx="19.2" ry="15.0" transform="rotate(25 82.3 293.9)"/><ellipse cx="51.8" cy="263.7" rx="18.3" ry="14.3" transform="rotate(-25 51.8 263.7)"/><ellipse cx="109.6" cy="233.5" rx="17.4" ry="13.6" transform="rotate(25 109.6 233.5)"/><ellipse cx="84.2" cy="203.3" rx="16.5" ry="12.9" transform="rotate(-25 84.2 203.3)"/><ellipse cx="138.2" cy="173.1" rx="15.6" ry="12.2" transform="rotate(25 138.2 173.1)"/><ellipse cx="117.6" cy="142.9" rx="14.7" ry="11.4" transform="rotate(-25 117.6 142.9)"/><ellipse cx="167.7" cy="112.8" rx="13.8" ry="10.7" transform="rotate(25 167.7 112.8)"/><ellipse cx="151.9" cy="82.6" rx="12.8" ry="10.0" transform="rotate(-25 151.9 82.6)"/><ellipse cx="197.9" cy="52.4" rx="11.9" ry="9.3" transform="rotate(25 197.9 52.4)"/></symbol></defs></svg>
@@ -1982,21 +2005,24 @@ body{line-height:2}
 <!-- 0 ファーストビュー（仮：Gemini の完成イメージ画像） -->
 <section class="sfv-mock" id="fv">
   <!-- PC：Gemini の完成イメージ画像（文字入り）。SP：文字なしの写真（12/16 大村さん）＋HTMLの文字（小さすぎた上の横文字を大きく） -->
+  <p class="sfv-sp-top">長岡京市の、大人女性のための<br><b>シニアエステ</b></p>
   <div class="sfv-sp">
     <img class="sfv-sp-bg" src="images/fv-sp-photo.jpg" width="1100" height="1956" fetchpriority="high" alt="施術室でほほえむ大人の女性">
-    <div class="sfv-sp-badge"><p class="sfv-sp-logo">Senior Esthetic</p><p class="sfv-sp-area">長岡京市の<br>大人女性のための<br>シニアエステ</p></div>
+    <p class="sfv-sp-logo"><span class="sfv-sp-orn" aria-hidden="true"><svg viewBox="0 0 200 70"><path d="M18 44Q60 30 100 38Q140 30 182 44" fill="none" stroke="#7FA07C" stroke-width="2"/><g transform="translate(96 40) rotate(-160)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(104 40) rotate(-20)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(62 40) rotate(-170) scale(.8)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(138 40) rotate(-10) scale(.8)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><ellipse cx="28" cy="42" rx="9" ry="5" fill="#8E5A8C"/><ellipse cx="172" cy="42" rx="9" ry="5" fill="#8E5A8C"/><use href="#fl-hibiscus" x="70" y="0" width="60" height="60"/></svg></span>Senior Esthetic</p>
     <div class="sfv-sp-txt">
-      <h1><span>いくつになっても、</span><span>美しく健やかに。</span><span class="big">シニアエステ</span></h1>
-      <p class="sub"><span>しわ・たるみ・肩こりに。</span><span>年齢や体調に合わせた、やさしいエステです。</span></p>
+      <div class="sfv-sp-ttl">
+        <span class="kk kk1" aria-hidden="true"><svg viewBox="0 0 360 360"><use href="#fl-hibiscus" width="360" height="360"/></svg></span><span class="kk kk2" aria-hidden="true"><svg viewBox="0 0 360 360"><use href="#fl-hibiscus" width="360" height="360"/></svg></span><span class="kk kk3" aria-hidden="true"><svg viewBox="0 0 360 360"><use href="#fl-hibiscus" width="360" height="360"/></svg></span>
+        <h1><span class="l1">いくつになっても、</span><span class="l2">美しく健やかに。</span><span class="bar" aria-hidden="true"></span><span class="big">シニアエステ</span></h1>
+      </div>
     </div>
-    <p class="sfv-sp-tk">初回お試し 45分<b>3,900<small>円（税込）</small></b></p>
+    <p class="sfv-sp-tk"><span class="kk tk1" aria-hidden="true"><svg viewBox="0 0 360 360"><use href="#fl-hibiscus" width="360" height="360"/></svg></span><span class="kk tk2" aria-hidden="true"><svg viewBox="0 0 360 360"><use href="#fl-hibiscus" width="360" height="360"/></svg></span>初回お試し 45分<b>3,900<small>円（税込）</small></b></p>
   </div>
   <div class="sfv-mock-img"><picture>
     <source media="(min-width:960px)" srcset="images/fv-mock-pc.jpg?v=3" width="2000" height="1125">
     <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="2000" height="1125" alt="シニアエステ。いくつになっても、美しく健やかに。長岡京市のシニアエステ（大人女性のエステ）。しわ・たるみ・肩こりに。年齢や体調に合わせた、やさしいエステです。初回お試し45分 3,900円（税込）">
   </picture>
   <a class="sfv-mock-tel" href="tel:0752022472" aria-label="お電話でのご予約・お問い合わせ 075-202-2472"></a></div>
-  <div class="sfv-sp-cta"><a class="sfv-sp-btn" href="tel:0752022472"><small>まずはお気軽にご相談ください</small><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>お電話でご予約・ご相談</span></a></div>
+  <div class="sfv-sp-cta"><span class="cta-sp cta-l" aria-hidden="true"><svg viewBox="0 0 120 200"><path d="M60 198C56 150 50 110 40 70M44 120C60 100 74 86 88 60" fill="none" stroke="#7FA07C" stroke-width="2.4" stroke-linecap="round"/><g transform="translate(50 150) rotate(-60)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(52 120) rotate(-140) scale(.9)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(46 96) rotate(-50) scale(.8)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(70 90) rotate(-120) scale(.75)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><use href="#fl-hibiscus" x="6" y="22" width="68" height="68"/><use href="#fl-hibiscus" x="64" y="28" width="48" height="48"/><ellipse cx="34" cy="128" rx="7" ry="11" fill="#8E5A8C" transform="rotate(-25 34 128)"/></svg></span><span class="cta-sp cta-r" aria-hidden="true"><svg viewBox="0 0 120 200"><path d="M60 198C56 150 50 110 40 70M44 120C60 100 74 86 88 60" fill="none" stroke="#7FA07C" stroke-width="2.4" stroke-linecap="round"/><g transform="translate(50 150) rotate(-60)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(52 120) rotate(-140) scale(.9)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(46 96) rotate(-50) scale(.8)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><g transform="translate(70 90) rotate(-120) scale(.75)"><path d="M0 0C10 -14 30 -16 44 -8C30 2 12 4 0 0Z" fill="#8DAE8A"/></g><use href="#fl-hibiscus" x="6" y="22" width="68" height="68"/><use href="#fl-hibiscus" x="64" y="28" width="48" height="48"/><ellipse cx="34" cy="128" rx="7" ry="11" fill="#8E5A8C" transform="rotate(-25 34 128)"/></svg></span><p class="sfv-sp-lead"><b>しわ・たるみ・肩こりに。</b>年齢や体調に合わせた、<br>やさしいエステです。</p><a class="sfv-sp-btn" href="tel:0752022472"><small>まずはお気軽にご相談ください</small><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>お電話でご予約・ご相談</span></a></div>
   <p class="sfv-mock-line"><a class="js-line" href="#">公式LINEでのご予約・ご相談はこちら ›</a></p>
 </section>
 
