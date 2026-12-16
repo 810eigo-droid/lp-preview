@@ -2037,6 +2037,17 @@ body{line-height:2}
 .sfv-sp-ttl::after{display:none}
 /* 大きい桔梗（担当・料金の後ろ）は紫が強いので、小さく・うすく */
 .flora.dk{opacity:.4;filter:saturate(.55);transform:scale(.7)}
+/* 12/16 大村さん「金の帯は合わない・ベタ塗りはきらい」→ アイボリーの和紙風（白→ほんのりピンク＋うすい紙の質感）。?band=blush で淡いピンク版 */
+.sfv-sp-top{color:#5A3A34;text-shadow:none;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .42 0 0 0 0 .38 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+  radial-gradient(ellipse 70% 120% at 50% 0%,rgba(255,255,255,.9),rgba(255,255,255,0) 70%),
+  linear-gradient(180deg,#FFFDF9 0%,#FBF4EE 60%,#F7E9E6 100%);
+ box-shadow:inset 0 -1px 0 #D9B3A2,0 1px 0 rgba(201,150,130,.35),0 3px 8px rgba(150,100,90,.08)}
+.sfv-sp-top::before,.sfv-sp-top::after{color:#D2A58E;text-shadow:none}
+.sfv-sp-top b{color:#A9566C;text-shadow:none}
+.band-blush .sfv-sp-top{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .35 0 0 0 0 .35 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+  radial-gradient(ellipse 70% 120% at 50% 0%,rgba(255,250,248,.75),rgba(255,250,248,0) 70%),
+  linear-gradient(180deg,#FBEDEC 0%,#F6DFE0 100%)}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
@@ -2598,5 +2609,6 @@ var FAQS = [
 </script>
 <script>/* 12/11 白いポイントの帯は、1つ目の項目と同じタイミングで出す */
 (function(){function s(){var p=document.querySelector('.fv .pts'),l=p&&p.querySelector('li');var d=l&&l.style.getPropertyValue('--pd');if(d)p.style.setProperty('--pd0','calc('+d+' - .15s)')}s();document.addEventListener('DOMContentLoaded',s)})();
-</script><div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
+</script><script>if(/[?&]band=blush/.test(location.search))document.documentElement.classList.add("band-blush")</script>
+<div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
 </html>
