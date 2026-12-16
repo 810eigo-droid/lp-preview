@@ -2083,6 +2083,9 @@ body{line-height:2}
 .fix{bottom:0;padding:4px 10px calc(4px + env(safe-area-inset-bottom))}
 .fix .btn{min-height:44px;padding-top:0;padding-bottom:0}
 .totop{bottom:62px}
+/* 12/16 大村さん：上に戻るが下のバーと重なって押せない → iPhone の下のすきま（safe-area）の分も上げる・前面に */
+.totop{bottom:calc(66px + env(safe-area-inset-bottom))!important;z-index:45}
+html.at-rs .totop{bottom:calc(16px + env(safe-area-inset-bottom))!important}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
