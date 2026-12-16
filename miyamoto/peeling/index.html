@@ -301,6 +301,69 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 }
 @media(min-width:960px){.cn-grid>.cn-ph{order:0}}
 @media(max-width:959px){.cn2-f2{bottom:-46px;width:56px}.cn2 .in{padding-bottom:20px}}
+/* ===== FV（12/16 参考画像に合わせて作り直し）===== */
+.fv2{position:relative;overflow:hidden;padding:58px 0 0;background:#F3F2EC}
+.fv2-bg{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:0}
+.fv2-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;display:block}
+.fv2-veil{position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(180deg,#F7F6F1 0%,#F7F6F1 36%,rgba(247,246,241,.55) 46%,rgba(247,246,241,0) 56%,rgba(247,246,241,0) 74%,rgba(247,246,241,.55) 86%,rgba(247,246,241,.85) 100%)}
+.fv2-f1,.fv2-f2{position:absolute;z-index:2;pointer-events:none}
+.fv2-f1 img,.fv2-f2 img{width:100%;height:auto;display:block}
+.fv2-f1{right:-18px;top:44px;width:128px;transform:scaleY(-1)}
+.fv2-f2{left:-16px;bottom:-14px;width:120px}
+.fv2-in{position:relative;z-index:3;padding:26px 22px 30px}
+.fv2 .fv-en{display:flex;align-items:flex-end;gap:6px;font-size:24px}
+.fv2-ic{width:22px;height:auto}
+.fv2 .fv-area{font-size:15px}
+.fv2 h1{font-size:31px;margin:12px 0}
+.fv2 .fv-sub{font-size:16px;line-height:1.9}
+.fv2 .fv-pts{display:flex;justify-content:space-between;gap:8px;margin:20px 0 0}
+.fv2 .fv-pts li{flex:1;aspect-ratio:1;max-width:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1.5;padding:0;background:radial-gradient(circle at 50% 40%,rgba(255,255,255,.96),rgba(244,249,246,.92));border:1px solid rgba(201,170,110,.45);box-shadow:0 10px 24px -18px rgba(40,70,60,.5)}
+.fv2-sp{height:clamp(150px,44vw,230px)}
+.fv2 .tk{position:relative;z-index:3;margin:0}
+.fv2 .tk>p{background:rgba(255,255,255,.9)}
+.fv2 .tk-l{background:linear-gradient(180deg,rgba(255,244,239,.95),rgba(251,227,218,.95))}
+.fv2 .kari{text-align:center;color:#6E6250}
+.fv2 .btns{margin-top:14px}
+@media(min-width:960px){
+  .fv2{padding:72px 0 0;min-height:max(660px,calc(100vh - 0px));display:flex;align-items:center}
+  .fv2-bg{top:0;height:auto}
+  .fv2-bg img{object-position:60% 30%}
+  .fv2-veil{background:linear-gradient(90deg,rgba(248,247,242,.94) 0%,rgba(248,247,242,.86) 36%,rgba(248,247,242,.35) 52%,rgba(248,247,242,0) 62%)}
+  .fv2-in{width:min(600px,46vw);margin-left:max(40px,8vw);padding:40px 0 56px}
+  .fv2 h1{font-size:44px}
+  .fv2 .fv-sub{font-size:17px}
+  .fv2 .fv-pts{gap:12px}
+  .fv2 .fv-pts li{aspect-ratio:auto;max-width:none;border-radius:14px;padding:12px 6px;font-size:14.5px}
+  .fv2-sp{display:none}
+  .fv2 .tk{margin-top:22px}
+  .fv2 .kari{text-align:left}
+  .fv2 .btns{grid-template-columns:1fr 1fr}
+  .fv2-f1{width:200px;top:60px;right:-10px}
+  .fv2-f2{width:190px}
+}
+.fv2 .tk>.tk-l{background:linear-gradient(180deg,rgba(255,244,239,.96),rgba(251,227,218,.96))}
+@media(max-width:959px){.fv2-bg{height:58%}.fv2-bg img{object-position:64% 0}}
+@media(max-width:959px){
+  .fv2-bg{top:auto;bottom:auto;height:auto;top:0;height:100%}
+  .fv2-bg img{position:absolute;left:0;width:100%;top:calc(var(--fvtop,470px));height:min(440px,112vw);object-position:64% 0;
+   -webkit-mask:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
+  .fv2-veil{background:none}
+  .fv2-sp{height:150px}
+}
+/* スマホ：写真は見出し・丸のあとに置く（中身の長さが変わっても顔が丸と料金のあいだに来るように） */
+@media(max-width:959px){
+  .fv2-bg-pc{display:none}
+  .fv2-sp{position:relative;height:150px;z-index:0}
+  .fv2-sp img{position:absolute;left:-22px;width:calc(100% + 44px);top:-70px;height:430px;object-fit:cover;object-position:64% 0;z-index:-1;
+   -webkit-mask:linear-gradient(180deg,transparent 0,#000 16%,#000 80%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 16%,#000 80%,transparent 100%)}
+  .fv2 .fv-pts{position:relative;z-index:1}
+  .fv2-in{isolation:isolate}
+}
+@media(max-width:370px){.fv2 .fv-pts li{max-width:94px;font-size:13.5px}.fv2-sp{height:110px}.fv2 h1{font-size:28px}}
+@media(min-width:960px){.fv2-sp{display:none}}
+@media(max-width:959px){.fv2-sp{z-index:auto}}
+@media(max-width:959px){.fv2-sp img{max-width:none!important;left:-22px!important;width:calc(100% + 44px)!important}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -308,24 +371,25 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 <header class="hdr"><div class="in"><a class="logo" href="#top"><small>NAGAOKAKYO</small><b>みやもと鍼灸整骨院</b></a><a class="hdr-tel" href="tel:0752022472"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>075-202-2472</a></div></header>
 <main id="top">
 
-<section class="fv">
-  <div class="fv-wrap">
-    <figure class="ph fv-ph" data-img="fv"><img alt="頬にふれて、ほほえむ女性" hidden></figure>
-    <div class="tk tk-fv"><p class="tk-l">初回お試し<small>お試しだけでもOK</small></p><p class="tk-r"><em>3,900</em>円</p></div>
-    <div class="fv-body">
-      <span class="fl" style="right:-10px;top:-30px;transform:rotate(190deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
-      <p class="fv-en">White Snow Peel</p>
-      <p class="fv-area">長岡京市のピーリング（フェイシャルエステ）</p>
-      <h1>やさしい角質ケアで、<br><em>透明感あるツヤ肌へ。</em></h1>
-      <p class="fv-sub">乳酸ピーリング「ホワイトスノーピール」。<br>お肌の表面にたまった古い角質をやさしくオフして、明るい印象のお肌に整えます。</p>
-      <ul class="fv-pts"><li>メイクのまま<br>ご来院OK</li><li>施術のあと<br>すぐメイクOK</li><li>お顔のほか<br>からだにも</li></ul>
-      <div class="tk"><p class="tk-l">初回お試し<small>お試しだけでもOK</small></p><p class="tk-r"><em>3,900</em>円</p></div>
-      <p class="kari">料金は改定を予定しています（確認用の表示です）。</p>
-      <div class="btns">
+<section class="fv fv2">
+  <!-- FV：大村さんの参考画像（PC c02ceba39b86bd73・SP fa02fe166b3d4675・12/16）に合わせる。写真は文字なしの f33b8e1604859634 を左右反転して使う。文字は HTML -->
+  <picture class="fv2-bg fv2-bg-pc"><img src="images/fv-pc.jpg" alt="" width="2000" height="1125" fetchpriority="high"></picture>
+  <span class="fv2-veil" aria-hidden="true"></span>
+  <span class="fv2-f1" aria-hidden="true"><img src="images/su/cornerR.png" alt="" width="696" height="697"></span>
+  <span class="fv2-f2" aria-hidden="true"><img src="images/su/cornerL.png" alt="" width="698" height="695"></span>
+  <div class="fv2-in">
+    <p class="fv-en"><img class="fv2-ic" src="images/su/s1.png" alt="" width="404" height="665">White Snow Peel</p>
+    <p class="fv-area">長岡京市のピーリング（フェイシャルエステ）</p>
+    <h1>やさしい角質ケアで、<br><em>透明感あるツヤ肌へ。</em></h1>
+    <p class="fv-sub">乳酸ピーリング「ホワイトスノーピール」。<br>お肌の表面にたまった古い角質をやさしくオフして、明るい印象のお肌に整えます。</p>
+    <ul class="fv-pts"><li>メイクのまま<br>ご来院OK</li><li>施術のあと<br>すぐメイクOK</li><li>お顔のほか<br>からだにも</li></ul>
+    <div class="fv2-sp"><img src="images/fv-pc.jpg" alt="頬にふれて、ほほえむ女性" width="2000" height="1125"></div>
+    <div class="tk"><p class="tk-l">初回お試し<small>お試しだけでもOK</small></p><p class="tk-r"><em>3,900</em>円</p></div>
+    <p class="kari">料金は改定を予定しています（確認用の表示です）。</p>
+    <div class="btns">
   <a class="btn btn-tel" href="tel:0752022472"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>お電話でご予約・ご相談<small>075-202-2472</small></span></a>
   <a class="btn btn-line" href="https://line.me/R/ti/p/%40pba7855n" target="_blank" rel="noopener"><svg class="ic ic-f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.2 3 11.2c0 2.3 1.3 4.3 3.4 5.6L6 20l3.6-2.1c.8.2 1.6.3 2.4.3 5 0 9-3.2 9-7.1S17 4 12 4z"/></svg><span>公式LINEでご予約・ご相談</span></a>
 </div>
-    </div>
   </div>
 </section>
 
