@@ -262,6 +262,16 @@ html.dr-open .drw{max-height:100vh}
 .fix .f-line .ic,.fix .f-line .ic-f{fill:#3E6656;stroke:none}
 body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 .sec.alt{background:linear-gradient(180deg,#EEF4F6 0%,#EAF3EE 100%)}
+/* 12/16 大村さん：差し色はやわらかいコーラル（アプリコットピンク）。予約ボタン・料金・キャンペーンの札だけに使う */
+:root{--coral:#F2A38C;--coral-l:#F7C3B0;--coral-d:#D9705A}
+.btn-tel,.fix .f-tel{background:linear-gradient(180deg,#F4AC95 0%,#E8876F 100%)!important;color:#fff;text-shadow:0 1px 1px rgba(160,70,50,.35);box-shadow:0 12px 22px -14px rgba(200,100,80,.75)}
+.tk-r em,.pr-row dd,.pr-row dd em{color:var(--coral-d)}
+.tk-r{color:var(--coral-d)}
+.tk>p{border-color:#F2BBA9}
+.tk-l{background:linear-gradient(180deg,#FFF4EF,#FBE3DA)}
+.pr-row.first{background:linear-gradient(180deg,#FFF6F2,#FCE7DF)}
+.pace{border-color:#F2C9BA;background:linear-gradient(180deg,#FFFCFA,#FFF3EE)}
+.pace b{color:var(--coral-d)}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
