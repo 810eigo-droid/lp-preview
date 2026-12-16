@@ -2623,6 +2623,14 @@ var FAQS = [
 </script>
 <script>/* 12/11 白いポイントの帯は、1つ目の項目と同じタイミングで出す */
 (function(){function s(){var p=document.querySelector('.fv .pts'),l=p&&p.querySelector('li');var d=l&&l.style.getPropertyValue('--pd');if(d)p.style.setProperty('--pd0','calc('+d+' - .15s)')}s();document.addEventListener('DOMContentLoaded',s)})();
-</script><script>if(/[?&]band=blush/.test(location.search))document.documentElement.classList.add("band-blush")</script>
+</script><script>(function(){var R=document.documentElement,dr=document.getElementById('drawer'),rs=document.getElementById('reserve');
+function t(){return document.querySelector(innerWidth<960?'.sfv-sp-btn':'.sfv-mock-tel')||document.getElementById('fv')}
+function u(){var b=t(),past=b&&b.getBoundingClientRect().bottom<0,near=rs&&rs.getBoundingClientRect().top<innerHeight*.6&&rs.getBoundingClientRect().bottom>0;
+R.classList.toggle('past-fv',!!past);R.classList.toggle('at-rs',!!near);R.classList.toggle('dr-open',!!(dr&&dr.classList.contains('open')))}
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);document.addEventListener('click',function(){setTimeout(u,30)});u()})()</script>
+<style>html:not(.past-fv) .fix,html.at-rs .fix{transform:translateY(110%)!important}html.past-fv:not(.at-rs) .fix{transform:none!important}
+html:not(.past-fv) .totop{opacity:0!important;pointer-events:none!important}html.past-fv .totop{opacity:1!important;pointer-events:auto!important}
+html:not(.past-fv):not(.dr-open) #menu-btn{opacity:0!important;pointer-events:none!important}html.past-fv #menu-btn,html.dr-open #menu-btn{opacity:1!important;pointer-events:auto!important;transform:none!important}</style>
+<script>if(/[?&]band=blush/.test(location.search))document.documentElement.classList.add("band-blush")</script>
 <div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body>
 </html>
