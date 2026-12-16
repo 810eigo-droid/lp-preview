@@ -277,6 +277,30 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
 .fl img{width:100%;height:100%;object-fit:contain}
 .fl{opacity:.95}
 .fv-body>.fl{width:64px;height:106px;top:-64px!important;right:6px!important;transform:none!important;z-index:4}
+/* 01 Skin Concerns：大村さんの参考画像（6bbd3a74230a739d・12/16）に合わせる。写真左・文字右、チェックの白いカード1枚、最後の一文に金の下線 */
+.cn2{position:relative;overflow:hidden;background:radial-gradient(ellipse 70% 60% at 85% 10%,rgba(214,232,226,.7),transparent 70%),radial-gradient(ellipse 60% 50% at 10% 95%,rgba(220,234,240,.8),transparent 70%),linear-gradient(180deg,#FAFCFB,#F1F7F5)}
+.cn2-f1,.cn2-f2{position:absolute;pointer-events:none;z-index:0}
+.cn2-f1 img,.cn2-f2 img{width:100%;height:auto;display:block}
+.cn2-f1{right:-8px;top:-10px;width:78px}
+.cn2-f2{left:-14px;bottom:-12px;width:70px;transform:scaleX(-1)}
+.cn-grid{display:flex;flex-direction:column;gap:20px}
+.cn-tx{display:contents}
+.cn-tx>.hd{order:1}.cn-ph{order:2}.cn-tx>.lead{order:3}.cn-list{order:4}.cn-note{order:5}
+.cn-ph{aspect-ratio:1108/1200;border-radius:18px;box-shadow:0 18px 36px -26px rgba(40,70,60,.55)}
+.cn-list{background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(248,252,250,.94));border:1px solid #D6E6DE;border-radius:16px;padding:14px 18px;gap:0;box-shadow:0 14px 30px -24px rgba(40,70,60,.5)}
+.cn-list li{background:none;box-shadow:none;border-radius:0;padding:9px 0 9px 32px;font-size:16.5px;font-weight:700;border-bottom:1px dashed #DDE8E2}
+.cn-list li:last-child{border-bottom:none}
+.cn-list li::before{left:2px;top:50%;width:16px;height:9px;margin-top:-7px;border:0;border-left:2.5px solid #5E8C7A;border-bottom:2.5px solid #5E8C7A;border-radius:0;background:none;transform:rotate(-45deg)}
+.cn-note{font-size:16.5px;line-height:2}
+.cn-note b{font-weight:700;background:linear-gradient(transparent 82%,rgba(201,170,110,.55) 82%,rgba(201,170,110,.55) 92%,transparent 92%)}
+@media(min-width:960px){
+  .cn-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+  .cn-tx{display:block}
+  .cn-list{grid-template-columns:1fr;margin-top:18px}
+  .cn2-f1{width:130px}.cn2-f2{width:110px}
+}
+@media(min-width:960px){.cn-grid>.cn-ph{order:0}}
+@media(max-width:959px){.cn2-f2{bottom:-46px;width:56px}.cn2 .in{padding-bottom:20px}}
 </style>
 <style>/* 確認用だけ：下の帯で固定ボタンが隠れないように *//* 12/16 大村さん：下のバーの下にすきまを作らない → 確認用の帯はページのいちばん下（フッターの下）に置く */.taf-mihon-band{position:static!important}</style>
 </head>
@@ -305,16 +329,17 @@ body{background:linear-gradient(180deg,#FBFAF7,#F7FAF8)}
   </div>
 </section>
 
-<section class="sec" id="concern">
-  <span class="fl" style="left:-18px;bottom:20px;transform:rotate(-20deg)"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
+<section class="sec cn2" id="concern">
+  <span class="cn2-f1" aria-hidden="true"><img src="images/su/s3.png" alt="" width="379" height="674" loading="lazy"></span>
+  <span class="cn2-f2" aria-hidden="true"><img src="images/su/s1.png" alt="" width="404" height="665" loading="lazy"></span>
   <div class="in">
-    <div class="hd "><p class="hd-num"><span class="n">01</span><span class="en">Skin Concerns</span></p><h2>鏡の前で、<br>気になること。</h2></div>
     <div class="cn-grid">
-      <figure class="ph " data-img="concern"><img alt="手鏡でお肌を見る女性" hidden></figure>
-      <div>
+      <figure class="ph cn-ph" data-img="concern"><img alt="手鏡でお肌を見る女性" hidden></figure>
+      <div class="cn-tx">
+        <div class="hd "><p class="hd-num"><span class="n">01</span><span class="en">Skin Concerns</span></p><h2>鏡の前で、<br>気になること。</h2></div>
         <p class="lead">毎日のお手入れだけでは落としきれない、古い角質。少しずつたまると、くすみやざらつきの原因になります。</p>
-        <ul class="cn-list"><li class="rv">しみ・くすみが気になる</li><li class="rv">顔全体を、ワントーン明るく見せたい</li><li class="rv">色むらが気になる</li><li class="rv">毛穴の黒ずみ・ざらつき</li><li class="rv">お肌のハリやツヤがほしい</li><li class="rv">年齢を問わず、透明感のあるお肌をめざしたい</li></ul>
-        <p class="cn-note">ひとつでも当てはまる方は、まずは初回お試しで、お肌との相性をご確認ください。</p>
+        <ul class="cn-list"><li>しみ・くすみが気になる</li><li>顔全体を、ワントーン明るく見せたい</li><li>色むらが気になる</li><li>毛穴の黒ずみ・ざらつき</li><li>お肌のハリやツヤがほしい</li><li>年齢を問わず、透明感のあるお肌をめざしたい</li></ul>
+        <p class="cn-note">ひとつでも当てはまる方は、<b>まずは初回お試しで、お肌との相性をご確認ください。</b></p>
       </div>
     </div>
   </div>
