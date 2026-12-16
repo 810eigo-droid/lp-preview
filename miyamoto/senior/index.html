@@ -2086,6 +2086,10 @@ body{line-height:2}
 /* 12/16 大村さん：上に戻るが下のバーと重なって押せない → iPhone の下のすきま（safe-area）の分も上げる・前面に */
 .totop{bottom:calc(66px + env(safe-area-inset-bottom))!important;z-index:45}
 html.at-rs .totop{bottom:calc(16px + env(safe-area-inset-bottom))!important}
+/* 12/16 大村さん：お試し料金をもう少し下へ */
+.sfv-sp-tk{bottom:15%}
+@media(max-width:370px){.sfv-sp-tk{bottom:12.5%}}
+@media(min-width:410px){.sfv-sp-tk{bottom:20%}}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
