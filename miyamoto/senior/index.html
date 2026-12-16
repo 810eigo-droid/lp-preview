@@ -1983,6 +1983,11 @@ body{line-height:2}
 .sfv-sp-txt h1 .l1,.sfv-sp-txt h1 .l2{font-size:29px}
 .sfv-sp-txt h1 .big{font-size:42px}
 .sfv-sp-tk{bottom:3%;right:3%}
+/* 12/16 上の帯を華やかに：プラムのグラデーション＋クリームの文字＋金の細線 */
+.sfv-sp-top{position:relative;background:linear-gradient(135deg,#5E2A49 0%,#7E4060 55%,#9A5878 100%);color:#FBF3EC;border-bottom:none;box-shadow:inset 0 -2px 0 #C6A660,inset 0 -4px 0 rgba(198,166,96,.35);padding:10px 12px 12px}
+.sfv-sp-top::before,.sfv-sp-top::after{content:"✦";position:absolute;top:50%;transform:translateY(-50%);color:#E2C27A;font-size:13px}
+.sfv-sp-top::before{left:16px}.sfv-sp-top::after{right:16px}
+.sfv-sp-top b{background:linear-gradient(90deg,#E9D29A,#F7E7BC 50%,#D6B36A);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
