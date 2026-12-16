@@ -2062,6 +2062,23 @@ body{line-height:2}
 .sfv-sp-tk{bottom:24%}
 @media(max-width:370px){.sfv-sp-tk{bottom:21%}}
 @media(min-width:410px){.sfv-sp-tk{bottom:30%}}
+/* 12/16 大村さん：上の帯を低く（文字は少し小さく）、見出しを上へ、料金とのあいだにすきま */
+.sfv-sp-top{font-size:15px;line-height:1.3;padding:5px 12px 6px}
+.sfv-sp-top b{font-size:18px}
+.sfv-sp-txt{top:2.6%}
+.sfv-sp-tk{bottom:21%}
+@media(max-width:370px){.sfv-sp-tk{bottom:18%}}
+@media(min-width:410px){.sfv-sp-tk{bottom:27%}}
+/* 12/16 大村さん：いちばん上のバーを少し濃いピンクに（ベタ塗りにしない・スマホ） */
+@media(max-width:959px){
+  .hd{background:linear-gradient(115deg,#C27C8A 0%,#B56A7C 45%,#C98C92 100%)}
+  .hd::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,rgba(232,201,140,0),rgba(232,201,140,.9),rgba(232,201,140,0))}
+  .hd .brand small{color:rgba(255,246,238,.85)}
+  .hd .brand b{color:#FFF8F1}
+  .hd .hd-line{background:rgba(255,255,255,.12);border-color:rgba(255,246,238,.75);color:#FFF8F1}
+  .hd .hd-line span{border-color:rgba(255,246,238,.75);color:#FFF8F1}
+  .hd .icbtn[href^="tel"]{background:rgba(255,255,255,.12);border-color:rgba(255,246,238,.75);color:#FFF8F1}
+}
 
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('ta-js')</script>
