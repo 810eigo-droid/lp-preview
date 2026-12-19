@@ -34,6 +34,8 @@
   - 2026-12-10 修正（宮本様の回答）：契約の期間「お支払いの日から1か月」・持ち物「特になし」を入れた。お客様の声（Googleの口コミ）はメンズの口コミしかないため、セクションごと外した（評価4.9・口コミへのボタンも）
   - 目印：TAF-2026-12-09-AC8796
 - セルフエステ・脱毛ページ V1（ボツ・2026-12-09）：https://810eigo-droid.github.io/lp-preview/miyamoto/zz-boto/selfesthe-v1/ （産後と同じ骨格・モーヴ。V2で作り直し）
+- **メンズセルフ脱毛 ラフ V1（2026-12-19・C デニム×サンド）**：https://810eigo-droid.github.io/lp-preview/miyamoto/mens/ （目印 TAF-2026-12-19-80864B）
+  - 宮本様が色の見本で C を選択 → 大村さん「C案でありながらもかっこいいデザイン」。文章はすべて入れた・写真は枠だけ（12/29 撮影）。元：taf-client drafts/mens-lp/build-mens.py（料金は PRICE）
 - **メンズセルフ脱毛 色の見本（2026-12-19）**：https://810eigo-droid.github.io/lp-preview/miyamoto/mens/colors/ （目印 TAF-2026-12-19-80864B）
   - A スレート×オレンジ／B チャコール×ライム／C デニム×サンド。宮本様に選んでもらう用。元：taf-client drafts/mens-lp/swatch.html。LP 本体は miyamoto/mens/ に置く予定
 - **シニアエステ V1（2026-12-15）**：https://810eigo-droid.github.io/lp-preview/miyamoto/senior/ （目印 TAF-2026-12-15-217AA3）
