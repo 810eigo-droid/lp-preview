@@ -59,7 +59,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;backgroun
 .st b{display:block;font-family:var(--num);font-weight:600;font-size:32px;line-height:1.1;color:#fff}
 .st b small{font-family:var(--sans);font-size:12px;margin-left:2px}
 .st span{display:block;font-size:11.5px;line-height:1.5;margin-top:4px;color:#cfe1dc}
-.fv-c{padding:22px 0 34px}
+.fv-c{padding:22px 0 34px}.fv-c1{display:none}
 .b-line{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 14px;border-radius:999px;color:#fff;font-weight:700;font-size:15.5px;white-space:nowrap;background:linear-gradient(135deg,#2bc36b,#13a85a);box-shadow:0 6px 18px rgba(19,168,90,.22)}
 .b-line .li{width:23px;height:23px;flex:none}
 .fv-c p{text-align:center;font-size:12px;color:var(--mute);margin-top:8px}
@@ -113,25 +113,50 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;backgroun
 .more b{display:block;font-family:var(--serif);font-size:16px;color:var(--ink);margin-bottom:6px}
 .stick{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
 .stick.show{transform:none}.stick .b-line{max-width:452px;margin:0 auto;padding:13px}
-@media(min-width:1000px){body{display:grid;grid-template-columns:1fr 480px}.side{display:flex}.wrap{margin:0}.stick{left:auto;width:480px}}
-.side{display:none;flex-direction:column;justify-content:center;gap:22px;position:sticky;top:0;height:100vh;padding:0 7vw}
-.side img{height:54px;width:auto;align-self:flex-start}
-.side h2{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1.45;color:var(--g)}
-.side p{font-size:14px;color:var(--mute)}
-</style><style>.stick{bottom:48px}.more{padding-bottom:160px}</style>
+.in{max-width:1120px;margin:0 auto}
+@media(min-width:960px){
+ body{background:#fff}
+ .wrap{max-width:none;box-shadow:none}
+ .hd{padding:14px max(40px,calc((100% - 1120px)/2))}
+ .hd-b img{height:42px}.hd-b b{font-size:19px}.hd-l{font-size:14px;padding:10px 22px}
+ .fv{padding:64px 40px 0}
+ .fv-g{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
+ .fv h1 .s{font-size:30px}.fv h1 .l{font-size:92px}.fv h1 .m{font-size:60px}
+ .fv-lead{font-size:17px;margin-top:26px}
+ .fv-c1{display:block}.fv-c2{display:none}.fv-c{padding:30px 0 0}.fv-c .b-line{display:inline-flex;padding:18px 34px;font-size:16.5px}.fv-c p{text-align:left}
+ .mz-h{margin-top:6px}
+ .st+.fv-c2{display:none}
+ .mz{grid-template-columns:1fr 1fr 1fr;gap:20px 14px}
+ .mz-t{font-size:14px}
+ .st{margin:56px -40px 0;padding:26px max(40px,calc((100% - 1120px)/2))}
+ .st b{font-size:46px}.st span{font-size:13px}.st span br{display:none}
+ .ch{border-top:0}
+ .ch-h{padding:34px max(40px,calc((100% - 1120px)/2))}
+ .ch-n{font-size:96px}.ch-h h2{font-size:32px}.ch-h h2 br{display:none}.ch-k{font-size:13px}
+ .ch-b{max-width:1120px;margin:0 auto;padding:44px 40px 72px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"now side" "pl side" "vt side" "learn side";column-gap:48px;align-items:start}
+ .now{grid-area:now}.pl{grid-area:pl}.vt{grid-area:vt;font-size:22px}.learn{grid-area:learn}
+ .ch-r{grid-area:side;position:sticky;top:96px}
+ .ch-r .sub:first-child{margin-top:0}
+ .cta{grid-template-columns:1fr}
+ .more{padding:48px 40px 80px}
+ .stick{display:none}
+}
+</style><style>@media(max-width:959px){.stick{bottom:48px}.more{padding-bottom:160px}}</style>
 </head><body>
-<aside class="side"><img src="https://sukoyaka-kanpo.com/wp-content/uploads/2026/10/sukoyaka-logo.png" alt="漢方スコヤカ薬局"><h2>子宮筋腫の<br>悩み別 動画ガイド</h2><p>子宮筋腫専門　漢方スコヤカ薬局（東京・駒込）</p></aside>
 <div class="wrap">
 <header class="hd"><div class="hd-b"><img src="https://sukoyaka-kanpo.com/wp-content/uploads/2026/10/sukoyaka-logo.png" alt=""><p><small>子宮筋腫専門</small><b>漢方スコヤカ薬局</b></p></div><a class="hd-l" href="https://s.lmes.jp/landing-qr/2000667483-hqbfpvTM?uLand=0vngRY" data-ev="vg_line_click" data-pos="header">LINEで相談</a></header>
 <main>
-<section class="fv">
+<section class="fv"><div class="fv-g"><div class="fv-l">
  <p class="fv-k"><i></i>子宮筋腫専門の薬局がまとめました</p>
  <h1><span class="s">子宮筋腫の</span><span class="l"><em>悩み</em>別</span><span class="m">動画ガイド</span></h1>
  <p class="fv-lead">これまでに公開してきた解説動画から、<br><b>お悩み別に、まず見ていただきたい動画</b>を<br>選びました。気になる場面から再生できます。</p>
+ <div class="fv-c fv-c1"><a class="b-line" href="https://s.lmes.jp/landing-qr/2000667483-hqbfpvTM?uLand=0vngRY" data-ev="vg_line_click" data-pos="fv"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.4 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s6-3.5 8.2-6.1c1.5-1.6 2.2-3.2 2.2-4.9C22 6.6 17.5 3 12 3Z"/></svg><span>筋腫の悩みを軽くするLINEに登録</span></a><p>登録は無料です。全国どこからでもご相談いただけます。</p></div>
+ </div><div class="fv-r">
  <div class="mz-h"><p>いまの状況に近いものは？</p><span>押すとその章へ</span></div>
  <ol class="mz"><li><a href="#c01" data-ev="vg_nav" data-ch="01"><span class="mz-im"><img src="https://i.ytimg.com/vi/7mcQKd4J90c/mqdefault.jpg" alt="" loading="eager"><b>01</b></span><span class="mz-t">漢方で小さくしたい</span></a></li><li><a href="#c02" data-ev="vg_nav" data-ch="02"><span class="mz-im"><img src="https://i.ytimg.com/vi/cPiPN3r0Kyc/mqdefault.jpg" alt="" loading="eager"><b>02</b></span><span class="mz-t">大きい・手術を迷う</span></a></li><li><a href="#c03" data-ev="vg_nav" data-ch="03"><span class="mz-im"><img src="https://i.ytimg.com/vi/28KjoqbZSx0/mqdefault.jpg" alt="" loading="eager"><b>03</b></span><span class="mz-t">閉経まで逃げ切りたい</span></a></li><li><a href="#c04" data-ev="vg_nav" data-ch="04"><span class="mz-im"><img src="https://i.ytimg.com/vi/7Pqs34xCK3Q/mqdefault.jpg" alt="" loading="eager"><b>04</b></span><span class="mz-t">レルミナなど薬のあと</span></a></li><li><a href="#c05" data-ev="vg_nav" data-ch="05"><span class="mz-im"><img src="https://i.ytimg.com/vi/zb9qY1jzQdQ/mqdefault.jpg" alt="" loading="eager"><b>05</b></span><span class="mz-t">症状が心配</span></a></li><li><a href="#c06" data-ev="vg_nav" data-ch="06"><span class="mz-im"><img src="https://i.ytimg.com/vi/qQW6JhpKofk/mqdefault.jpg" alt="" loading="eager"><b>06</b></span><span class="mz-t">筋腫がたくさんある（多発性）</span></a></li></ol>
+ </div></div>
  <div class="st"><div><b>13<small>本</small></b><span>子宮筋腫の<br>解説動画</span></div><div><b>12<small>か所</small></b><span>場面から<br>すぐ再生</span></div><div><b>6,200<small>人</small></b><span>YouTube<br>登録者（約）</span></div></div>
- <div class="fv-c"><a class="b-line" href="https://s.lmes.jp/landing-qr/2000667483-hqbfpvTM?uLand=0vngRY" data-ev="vg_line_click" data-pos="fv"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.4 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s6-3.5 8.2-6.1c1.5-1.6 2.2-3.2 2.2-4.9C22 6.6 17.5 3 12 3Z"/></svg><span>筋腫の悩みを軽くするLINEに登録</span></a><p>登録は無料です。全国どこからでもご相談いただけます。</p></div>
+ <div class="fv-c fv-c2"><a class="b-line" href="https://s.lmes.jp/landing-qr/2000667483-hqbfpvTM?uLand=0vngRY" data-ev="vg_line_click" data-pos="fv"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.4 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s6-3.5 8.2-6.1c1.5-1.6 2.2-3.2 2.2-4.9C22 6.6 17.5 3 12 3Z"/></svg><span>筋腫の悩みを軽くするLINEに登録</span></a><p>登録は無料です。全国どこからでもご相談いただけます。</p></div>
 </section>
 <section class="ch" id="c01" data-ch="01">
 <header class="ch-h"><span class="ch-n">01</span><div><p class="ch-k">お悩み 1／6　・　動画 3本</p><h2>漢方で筋腫を<br>小さくしたい方へ</h2></div></header>
@@ -140,6 +165,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;backgroun
 <div class="pl" data-yt="7mcQKd4J90c" data-title="【子宮筋腫】漢方で小さくなる？大きい筋腫ほど治しやすい理由"><button type="button" class="pl-f" aria-label="おすすめ動画を再生"><img src="https://i.ytimg.com/vi/7mcQKd4J90c/hqdefault.jpg" alt="" loading="lazy"><span class="pl-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="pl-d">10:28</span><span class="pl-tag">おすすめ動画</span></button></div>
 <h3 class="vt">【子宮筋腫】漢方で小さくなる？<br>大きい筋腫ほど治しやすい理由</h3>
 <div class="learn"><p class="sub">この動画で分かること</p><ul><li>一般的な漢方では難しい理由</li><li>筋腫を小さくする4つの視点</li><li>大きさが変わらなくても楽になる理由</li></ul></div>
+<div class="ch-r">
 <div class="scn"><p class="sub">気になる場面から見る<small>押すと、その場面から再生します</small></p><ol>
 <li><button type="button" class="sb" data-t="220" data-label="小さくする4つの視点"><span class="sb-t">3:40</span><span class="sb-l">小さくする4つの視点</span><span class="sb-p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button></li>
 <li><button type="button" class="sb" data-t="307" data-label="2割が3回で体積はほぼ半分"><span class="sb-t">5:07</span><span class="sb-l">2割が3回で体積はほぼ半分</span><span class="sb-p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button></li>
@@ -150,19 +176,20 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;backgroun
 <li><button type="button" class="rb" data-yt="b0mDwuzkLCw" data-title="30cm程度の巨大子宮筋腫が改善されたお話をします"><span class="rb-im"><img src="https://i.ytimg.com/vi/b0mDwuzkLCw/mqdefault.jpg" alt="" loading="lazy"><span class="rb-d">7:06</span><span class="rb-p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></span><span class="rb-tx"><span class="rb-t">30cm程度の巨大子宮筋腫が改善されたお話をします</span><span class="rb-v">3.6万回視聴</span></span></button></li>
 </ul></div>
 <div class="cta"><a class="b-line" href="https://s.lmes.jp/landing-qr/2000667483-hqbfpvTM?uLand=0vngRY" data-ev="vg_line_click" data-pos="chapter"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.4 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s6-3.5 8.2-6.1c1.5-1.6 2.2-3.2 2.2-4.9C22 6.6 17.5 3 12 3Z"/></svg><span>この悩みをLINEで相談する</span></a><a class="b-tx" href="https://sukoyaka-kanpo.com/lp/kanpo-lp/" data-ev="vg_consult_click" data-pos="chapter">子宮筋腫の漢方相談について詳しく見る<svg class="ar" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a></div>
-</div></section><section class="ch" id="c02" data-ch="02">
+</div></div></section><section class="ch" id="c02" data-ch="02">
 <header class="ch-h"><span class="ch-n">02</span><div><p class="ch-k">お悩み 2／6　・　動画 3本</p><h2>大きいと言われた・<br>手術を迷っている方へ</h2></div></header>
 <div class="ch-b">
 <div class="now"><span class="now-k">再生する動画</span><span class="now-t" data-main="【子宮筋腫】10cmを超えたら、もう手術しかない？">【子宮筋腫】10cmを超えたら、もう手術しかない？</span></div>
 <div class="pl" data-yt="cPiPN3r0Kyc" data-title="【子宮筋腫】10cmを超えたら、もう手術しかない？"><button type="button" class="pl-f" aria-label="おすすめ動画を再生"><img src="https://i.ytimg.com/vi/cPiPN3r0Kyc/hqdefault.jpg" alt="" loading="lazy"><span class="pl-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="pl-d">12:26</span><span class="pl-tag">おすすめ動画</span></button></div>
 <h3 class="vt">【子宮筋腫】10cmを超えたら、<br>もう手術しかない？</h3>
 <div class="learn"><p class="sub">この動画で分かること</p><ul><li>10cmを超えた筋腫をどう考えるか</li><li>手術を検討する際に知っておきたいこと</li><li>大きな筋腫に対する漢方の考え方</li></ul></div>
+<div class="ch-r">
 <div class="rel"><p class="sub">あわせて見たい動画<small>この場所で再生します</small></p><ul>
 <li><button type="button" class="rb" data-yt="skQWrRc0M2I" data-title="手術をせずに閉経まで待てる人の条件はコレ！"><span class="rb-im"><img src="https://i.ytimg.com/vi/skQWrRc0M2I/mqdefault.jpg" alt="" loading="lazy"><span class="rb-d">5:23</span><span class="rb-p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></span><span class="rb-tx"><span class="rb-t">手術をせずに閉経まで待てる人の条件はコレ！</span><span class="rb-v">4万回視聴</span></span></button></li>
 <li><button type="button" class="rb" data-yt="n1P4beGHk2E" data-title="手術を決める前に観て！後悔しないために大事なこと"><span class="rb-im"><img src="https://i.ytimg.com/vi/n1P4beGHk2E/mqdefault.jpg" alt="" loading="lazy"><span class="rb-d">10:48</span><span class="rb-p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></span><span class="rb-tx"><span class="rb-t">手術を決める前に観て！後悔しないために大事なこと</span><span class="rb-v">2万回視聴</span></span></button></li>
 </ul></div>
 <div class="cta"><a class="b-line" href="https://s.lmes.jp/landing-qr/2000667483-hqbfpvTM?uLand=0vngRY" data-ev="vg_line_click" data-pos="chapter"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.4 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s6-3.5 8.2-6.1c1.5-1.6 2.2-3.2 2.2-4.9C22 6.6 17.5 3 12 3Z"/></svg><span>この悩みをLINEで相談する</span></a><a class="b-tx" href="https://sukoyaka-kanpo.com/lp/kanpo-lp/" data-ev="vg_consult_click" data-pos="chapter">子宮筋腫の漢方相談について詳しく見る<svg class="ar" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a></div>
-</div></section>
+</div></div></section>
 <section class="more"><b>このあと 03〜06 の章が続きます</b>（ファーストビューと動画紹介部分の確認用です）</section>
 </main></div>
 <div class="stick"><a class="b-line" href="https://s.lmes.jp/landing-qr/2000667483-hqbfpvTM?uLand=0vngRY" data-ev="vg_line_click" data-pos="sticky"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.4 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s6-3.5 8.2-6.1c1.5-1.6 2.2-3.2 2.2-4.9C22 6.6 17.5 3 12 3Z"/></svg><span>筋腫の悩みを軽くするLINEに登録</span></a></div>
@@ -193,7 +220,7 @@ document.querySelectorAll('.rb').forEach(function(b){b.addEventListener('click',
  s.querySelectorAll('.sb,.rb').forEach(function(x){x.classList.remove('on')});b.classList.add('on');toPlayer(s);
  play(s,b.dataset.yt,b.dataset.title,0);ev('vg_related_click',{chapter:s.dataset.ch,video_id:b.dataset.yt,video_title:b.dataset.title});});});
 document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('click',function(){var s=a.closest('.ch');ev(a.dataset.ev,{chapter:a.dataset.ch||(s?s.dataset.ch:'top'),position:a.dataset.pos||'',link_url:a.href||''});});});
-var st=document.querySelector('.stick'),fv=document.querySelector('.fv-c .b-line');
+var st=document.querySelector('.stick'),fv=[].filter.call(document.querySelectorAll('.fv-c .b-line'),function(b){return b.offsetParent})[0];
 function chk(){st.classList.toggle('show',fv.getBoundingClientRect().bottom<0);}addEventListener('scroll',chk,{passive:true});chk();
 })();
 </script><div class="taf-mihon-band" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:rgba(36,55,43,.88);color:#fff;font:700 12px/1.6 sans-serif;padding:7px 12px;text-align:center;pointer-events:none">確認用の見本ページです。完成版は納品時にお渡しします。© TAF Design</div></body></html>
