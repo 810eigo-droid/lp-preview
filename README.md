@@ -6,7 +6,7 @@
 
 | プレビュー | URL |
 |---|---|
-| スコヤカ薬局様 子宮筋腫の悩み別 動画ガイドLP（V2・2026-12-20・FVと動画部分だけ・大村さんの社内確認用。お客様にはご入金後。V1 は sukoyaka/video-guide/zz-boto/v1/） | https://810eigo-droid.github.io/lp-preview/sukoyaka/video-guide/ |
+| スコヤカ薬局様 子宮筋腫の悩み別 動画ガイドLP（V2・2026-12-20・全6章・薬局紹介まで。お客様にはご入金後。V1 は sukoyaka/video-guide/zz-boto/v1/） | https://810eigo-droid.github.io/lp-preview/sukoyaka/video-guide/ |
 | 水谷工業様（空と水・12/14） | https://810eigo-droid.github.io/lp-preview/mizutani-kogyo-fv-v7/ |
 | みやもと鍼灸整骨院様 産後骨盤矯正ページ（V2。V1 は zz-boto/sango-v1/） | https://810eigo-droid.github.io/lp-preview/miyamoto/ |
 | みやもと鍼灸整骨院様 マタニティページ（V1・2026-12-08。イラストは準備中・「要確認」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/matanity/ |
