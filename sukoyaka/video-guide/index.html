@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html data-taf-id="TAF-2026-12-20-232275" data-sample lang="ja"><head>
-<!-- TAF-2026-12-20-232275 ／ © TAF Design。お客様への確認用の見本（2026-12-20）。複製・転用はご遠慮ください。 -->
+<!-- TAF-2026-12-20-232275 ／ © TAF Design。お客様への確認用の見本（2026-12-23）。複製・転用はご遠慮ください。 -->
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="author" content="TAF Design"><meta name="copyright" content="TAF Design TAF-2026-12-20-232275">
 <!--
 【著作権について】
@@ -346,16 +346,21 @@ function ev(name,p){var o={event:name};for(var k in p)o[k]=p[k];window.dataLayer
 var apiP=null,P={};
 function api(){if(apiP)return apiP;apiP=new Promise(function(r){window.onYouTubeIframeAPIReady=r;var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);});return apiP;}
 function chOf(el){return el.closest('.ch');}
-function info(sec){return {chapter:sec.dataset.ch,video_id:sec._vid,video_title:sec._title};}
-function play(sec,vid,title,start){
+function info(sec){var o={chapter:sec.dataset.ch,video_id:sec._vid,video_title:sec._title},ss=sec._ss;if(ss){o.start_type=ss.type;o.start_time=ss.at;o.scene_label=ss.label;}return o;}
+/* 視聴率：再生位置で数える。再生中に通過した地点だけ送る（場面指定・シークで飛び越えた地点は送らない）。各地点は1回の訪問で1本につき1回 */
+var sent={},MS=[25,50,75];
+function tick(sec,pl){var ss=sec._ss;if(!ss||!pl.getCurrentTime)return;var t=pl.getCurrentTime(),du=pl.getDuration();if(!du)return;
+ var d=t-ss.last;if(d>0&&d<3){MS.forEach(function(m){var at=du*m/100,key=sec._vid+':'+m;if(ss.last<at&&t>=at&&!sent[key]){sent[key]=1;var o=info(sec);o.video_percent=m;o.video_duration=Math.round(du);ev('vg_video_progress',o);}});}
+ ss.last=t;}
+function play(sec,vid,title,start,label){
   var k=sec.dataset.ch,pl=sec.querySelector('.pl');for(var x in P){if(x!==k&&P[x]&&P[x].pauseVideo)try{P[x].pauseVideo()}catch(e){}}
-  sec._vid=vid;sec._title=title;sec._start=start||0;sec.querySelector('.now-t').textContent=title;var ofb=pl.querySelector('.fb');if(ofb)ofb.remove();
+  sec._vid=vid;sec._title=title;sec._start=start||0;sec._ss={type:start?'scene':'top',at:start||0,label:label||'',last:start||0,begun:0};sec.querySelector('.now-t').textContent=title;var ofb=pl.querySelector('.fb');if(ofb)ofb.remove();
   if(P[k]&&P[k].loadVideoById){if(P[k].getVideoData&&P[k].getVideoData().video_id===vid){P[k].seekTo(start||0,true);P[k].playVideo();}else{P[k].loadVideoById({videoId:vid,startSeconds:start||0});}return;}
   if(P[k]===null)return;P[k]=null;var box=document.createElement('div');pl.innerHTML='';pl.appendChild(box);
-  api().then(function(){var started={};P[k]=new YT.Player(box,{videoId:vid,playerVars:{autoplay:1,start:start||0,rel:0,playsinline:1},
-   events:{onReady:function(e){e.target.playVideo();},onStateChange:function(e){var d=info(sec);
-    if(e.data===1&&!started[d.video_id]){started[d.video_id]=1;ev('vg_video_start',d);}
-    if(e.data===0){ev('vg_video_complete',d);}},
+  api().then(function(){P[k]=new YT.Player(box,{videoId:vid,playerVars:{autoplay:1,start:start||0,rel:0,playsinline:1},
+   events:{onReady:function(e){e.target.playVideo();},onStateChange:function(e){var d=info(sec),ss=sec._ss,pl=e.target;clearInterval(sec._iv);
+    if(e.data===1){if(ss&&!ss.begun){ss.begun=1;ss.last=pl.getCurrentTime();ev('vg_video_start',d);}sec._iv=setInterval(function(){tick(sec,pl);},500);}
+    if(e.data===0&&!sent[d.video_id+':100']){sent[d.video_id+':100']=1;d.video_percent=100;d.video_duration=Math.round(pl.getDuration()||0);ev('vg_video_complete',d);}},
     onError:function(e){fallback(sec,e.data);}}});});
 }
 function fallback(sec,code){var pl=sec.querySelector('.pl'),vid=sec._vid,t=sec._start||0;if(pl.querySelector('.fb'))return;
@@ -370,7 +375,7 @@ document.querySelectorAll('.pl-f').forEach(function(b){b.addEventListener('click
 function toPlayer(s){var r=s.querySelector('.pl').getBoundingClientRect();if(r.top<70||r.bottom>innerHeight)window.scrollTo({top:scrollY+r.top-110,behavior:'smooth'});}
 document.querySelectorAll('.sb').forEach(function(b){b.addEventListener('click',function(){var s=chOf(b),pl=s.querySelector('.pl');
  s.querySelectorAll('.sb,.rb').forEach(function(x){x.classList.remove('on')});b.classList.add('on');toPlayer(s);
- play(s,pl.dataset.yt,pl.dataset.title,+b.dataset.t);ev('vg_scene_click',{chapter:s.dataset.ch,video_id:pl.dataset.yt,scene_time:+b.dataset.t,scene_label:b.dataset.label});});});
+ play(s,pl.dataset.yt,pl.dataset.title,+b.dataset.t,b.dataset.label);ev('vg_scene_click',{chapter:s.dataset.ch,video_id:pl.dataset.yt,scene_time:+b.dataset.t,scene_label:b.dataset.label});});});
 document.querySelectorAll('.rb').forEach(function(b){b.addEventListener('click',function(){var s=chOf(b);
  s.querySelectorAll('.sb,.rb').forEach(function(x){x.classList.remove('on')});b.classList.add('on');toPlayer(s);
  play(s,b.dataset.yt,b.dataset.title,0);ev('vg_related_click',{chapter:s.dataset.ch,video_id:b.dataset.yt,video_title:b.dataset.title});});});
