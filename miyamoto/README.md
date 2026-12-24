@@ -55,6 +55,9 @@
   - ピンク版（v3）に足したもの：英字を手書きの字（Caveat）に・見出しの下に手書きの線（見えたらスッと描く）と小さな手書きのしるし・FVの「手」に手書きの丸・メニュー写真をやわらかい丸い形に（ゆっくり形が変わる）＋うしろにずらした影・カードに手縫いのステッチ・背景にぬくもりの丸（ゆっくり呼吸）・紙の質感・手書きのひとこと（Klee One）
   - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v5/`（v3 の index.html に v5-over.css と v5.js を足す・build-v5.py）
   - ※ 12/11 一度まちがえて esthe/v4/（ラベンダーの V4）に上書きしてしまい、すぐ元に戻した
+- **エステ／リラクゼーション 決定版：ピンク版・動画なし（2026-12-24 宮本様が決定）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v3/no-video/ （目印 TAF-2026-12-11-4FD949）
+  - 12/24 宮本様の修正17項目・写真17枚・新料金・脱毛料金表・キャンペーン2つ（初回＋回数券）を反映。写真はこの版だけの `no-video/images/`。回数券のキャンペーン金額は確認中
+  - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/final/`
 - エステ／リラクゼーション **ピンク版（2026-12-11・宮本様のご希望で産後骨盤矯正・マタニティのトンマナに）**：https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v3/ （目印 TAF-2026-12-11-4FD949）
   - 中身・写真・イラストは下のネイビー版と同じ。色だけ変えた（ネイビー→クリーム・ピンク、金→ローズ、見出しは Zen Maru Gothic）。バッジ・アイコン・初回お試しのイラストは色を変えた別ファイル（images/*-v3.*）。ネイビー版（esthe/ 直下）はそのまま残してある
   - 元のファイル：taf-client `clients/miyamoto-esthe/drafts/esthe/v3/`（retone.py・v3-over.css・build-v3.sh で v2 の src.html から作る）
