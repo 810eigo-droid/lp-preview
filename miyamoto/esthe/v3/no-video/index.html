@@ -1533,6 +1533,88 @@ footer p{color:var(--w6)}
 .pf-il{-webkit-mask-image:none!important;mask-image:none!important;width:180px!important;background:radial-gradient(closest-side,rgba(242,201,182,.55),rgba(242,201,182,.25) 70%,transparent 100%) 50% 55%/100% 90% no-repeat}
 @media(min-width:768px){.pf-il{width:300px!important}}
 </style>
+<style>
+/* ===== 2026-12-24 宮本様の修正 ===== */
+.pc-br{display:none}@media(min-width:960px){.pc-br{display:inline}}
+/* キャンペーン2つめ（回数券） */
+.camp-ttl2{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 10px;margin:8px 0 16px;padding:10px 14px;border-radius:14px;background:rgba(242,201,182,.42);font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:clamp(16px,4.2vw,20px);line-height:1.4;color:#3B302C}
+.camp-ttl2[hidden]{display:none}
+.camp-ttl2 .c2-and{align-self:center;padding:2px 12px;border-radius:999px;background:#A8503F;color:#fff;font-size:13px;letter-spacing:.08em}
+.camp-ttl2 s{font-weight:500;font-size:.85em;color:rgba(59,48,44,.72)}
+@media(max-width:959px){.camp-ttl2{gap:2px 7px;padding:9px 6px}.camp-ttl2 em{font-size:1.55em!important}.camp-ttl2 .c2-and{font-size:12px;padding:2px 9px}}
+.camp-ttl2 b{white-space:nowrap}.camp-ttl2 em{font-style:normal;font-size:1.85em;line-height:1.1;color:#A8503F;margin-right:2px}
+/* ひとことメッセージ */
+.msg-h{display:block;margin-bottom:4px;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;color:#A8503F}
+/* 機器・クリームの写真：枠いっぱいに */
+.t2 .tool-img{aspect-ratio:3/4;background:none}
+.t2 .tool-img img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
+@media(max-width:959px){.t2 .tool-img{width:min(74%,250px);margin:0 auto}}
+.cream-tx{margin-top:22px;font-size:15px;line-height:2;color:#3B302C}.cream-tx p+p{margin-top:10px}
+@media(min-width:960px){.cream-tx{font-size:17px;margin-top:30px}}
+/* 流れ */
+.flow-lead{margin:-18px 0 30px;color:#3B302C;font-size:15px;line-height:2}.flow-lead .fl-note{margin-top:4px;font-size:13px;color:rgba(59,48,44,.8)}
+.flow-lead+.flow-cap{margin-top:0}
+@media(min-width:960px){.flow-lead{font-size:17px}.flow-lead .fl-note{font-size:14px}}
+/* 料金表：4列 */
+.pt-first{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 18px;margin:18px 0 0;padding:14px 12px;border-radius:14px;background:rgba(242,201,182,.42);font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:17px;color:#3B302C}
+.pt-first b{font-size:30px;line-height:1.2;color:#A8503F}.pt-first i{font-style:normal;font-size:.55em;margin-left:2px}
+.ptable.p4{margin-top:14px}.ptable.p4 th,.ptable.p4 td{white-space:nowrap;padding-left:2px;padding-right:2px}
+.ptable.p4 thead th{font-size:13px;letter-spacing:.04em;line-height:1.5;vertical-align:middle}
+.ptable.p4 tbody th{font-size:16px;letter-spacing:.02em}.ptable.p4 td{font-size:12px}
+.ptable.p4 td b{font-size:19px}.ptable.p4 td.k b{font-size:21px;background:var(--gold-g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ptable.p4 td.u{color:#3B302C!important}.ptable.p4 td.u b{font-size:17px;background:none;color:#3B302C}
+@media(min-width:960px){.pt-first{font-size:22px}.pt-first b{font-size:42px}.ptable.p4 thead th{font-size:17px}.ptable.p4 tbody th{font-size:24px}.ptable.p4 td{font-size:17px}.ptable.p4 td b{font-size:30px}.ptable.p4 td.k b{font-size:34px}.ptable.p4 td.u b{font-size:26px}}
+/* 脱毛メニュー */
+.hair .hair-box{padding-bottom:24px}
+.hair-ph,.hair-ph.rv{margin-bottom:36px}
+.hair-ph img{object-position:70% 30%}
+.hp,.hp.rv{display:grid;gap:18px;max-width:none;margin:0;padding:0 18px 56px;color:#3B302C}
+.hp ul{list-style:none;margin:0;padding:0}
+.hp-c{min-width:0;border-radius:18px;background:#fff;box-shadow:0 0 0 1px rgba(208,112,90,.35);overflow:hidden}
+.hp h3{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:18px;letter-spacing:.06em;line-height:1.5}
+.hp-c h3{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 10px;padding:11px 12px;background:#F6E0D6}
+.hp-c h3 small{font-size:13px;font-weight:500;letter-spacing:.04em}
+.hp-c ul{padding:4px 16px}
+.hp-c li{display:grid;align-items:center;padding:14px 0}.hp-c li+li{border-top:1px solid rgba(168,80,63,.22)}
+.hp .yen{white-space:nowrap;font-size:14px;text-align:right;font-family:'Zen Maru Gothic',sans-serif;font-weight:700}.hp .yen b{font-size:23px;letter-spacing:.01em;margin-right:1px;color:#A8503F}
+.hp-parts li{grid-template-columns:62px 1fr;gap:2px 14px}
+.hp-parts .sz{grid-row:1/3;width:62px;height:62px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;line-height:1.2;font-family:'Zen Maru Gothic',sans-serif;font-weight:700}
+.hp-parts .sz b{font-size:23px;line-height:1.05}.sz-s{background:#F9D9D3}.sz-m{background:#FBE6C8}.sz-l{background:#DCE8DF}
+.hp-parts .yen{text-align:left}.hp-parts .w{font-size:14px;line-height:1.7}.hp-parts .w i{font-style:normal;white-space:nowrap}
+.hp-sets li{grid-template-columns:1fr auto 92px;gap:10px}
+.hp-sets .n{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:16px;line-height:1.45}.hp-sets .n small{display:block;font-size:12.5px;font-weight:500}
+.hp .tm{white-space:nowrap;padding:1px 9px;border-radius:999px;border:1px solid rgba(168,80,63,.45);font-size:12.5px}
+.hp-ask{padding:18px 18px;border-radius:18px;background:#FBEFEA}
+.hp-ask p{font-size:15px;line-height:1.9;color:#3B302C}.hp-ask b{background:linear-gradient(transparent 60%,rgba(233,160,140,.5) 60%)}.hp-ask .s{font-size:13.5px;margin-top:4px}
+.hp-ok{display:grid;gap:8px}.hp-ok li{position:relative;padding-left:28px;font-size:15px;line-height:1.7}
+.hp-ok li::before{content:"";position:absolute;left:4px;top:.42em;width:13px;height:7px;border:solid #A8503F;border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.hp .sm{font-size:14px;line-height:1.9;color:rgba(59,48,44,.85)}
+@media(min-width:960px){
+  .hair .hair-box{padding:80px 40px 40px;align-self:center;background:none}
+  .hair-ph,.hair-ph.rv{width:300px;margin:64px 0 40px}
+  .hp,.hp.rv{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:24px;padding:0 40px 80px}
+  .hp h3{font-size:21px}.hp-c h3{padding:14px}.hp-c h3 small{font-size:14px}.hp-c ul{padding:8px 26px}
+  .hp-parts{display:flex;flex-direction:column;height:calc(100% - 60px)}.hp-parts li{flex:1;grid-template-columns:78px 118px 1fr;gap:20px;align-content:center}
+  .hp-parts .sz{grid-row:auto;width:78px;height:78px;font-size:13px}.hp-parts .sz b{font-size:29px}.hp-parts .w{font-size:16px}
+  .hp .yen{font-size:16px}.hp .yen b{font-size:29px}
+  .hp-sets li{grid-template-columns:1fr auto 126px;gap:18px}.hp-sets .n{font-size:18px}.hp-sets .n small{display:inline;font-size:14.5px}.hp .tm{font-size:14px;padding:2px 13px}
+  .hp-men,.hp-ask,.hp-ok,.hp>.sm{grid-column:1/-1}
+  .hp-men ul{display:grid;grid-template-columns:repeat(3,1fr);padding:18px 0}
+  .hp-men li{grid-template-columns:1fr;justify-items:center;gap:8px;padding:4px 10px}.hp-men li+li{border-top:0;border-left:1px solid rgba(168,80,63,.22)}
+  .hp-men .n{text-align:center}.hp-men .n small{display:block}
+  .hp-ask{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;padding:22px 34px}.hp-ask p{font-size:16px}.hp-ask .s{font-size:14.5px}
+  .hp-ok{grid-template-columns:repeat(3,auto);justify-content:space-between}.hp-ok li{font-size:16px}
+  .hp .sm{text-align:center}
+}
+/* 締め：お部屋の写真（四角い写真を地になじませる） */
+.close-ph::before{display:none}
+.close-ph img{object-fit:cover;object-position:30% 60%}
+@media(max-width:959px){.close-ph{height:300px;margin:-120px -22px 14px;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 72%,transparent 100%)}}
+@media(min-width:960px){
+  .close-ph{right:0;top:0;bottom:0;height:auto;width:50%;-webkit-mask-image:linear-gradient(90deg,transparent 2%,rgba(0,0,0,.35) 20%,#000 46%);mask-image:linear-gradient(90deg,transparent 2%,rgba(0,0,0,.35) 20%,#000 46%)}
+  .close-ph img{object-position:30% 60%}
+}
+</style>
 </head>
 <body id="top">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="fl-palm" viewBox="0 0 500 500"><path d="M30 470Q170 230 470 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M59.6 422.5Q107.4 424.5 152.7 408.8Q105.4 410.4 59.6 422.5ZM59.6 422.5Q58.4 381.4 42.2 343.5Q46.4 384.0 59.6 422.5ZM70.2 406.9Q120.5 413.5 170.0 402.4Q119.8 399.4 70.2 406.9ZM70.2 406.9Q72.5 364.3 60.0 323.4Q60.6 365.7 70.2 406.9ZM81.1 391.4Q135.2 398.3 188.7 388.0Q134.8 384.5 81.1 391.4ZM81.1 391.4Q87.7 346.1 79.7 301.1Q76.1 346.3 81.1 391.4ZM92.4 376.0Q153.0 377.9 211.8 363.3Q151.6 364.7 92.4 376.0ZM92.4 376.0Q99.1 324.9 91.8 274.0Q87.8 325.0 92.4 376.0ZM104.0 360.7Q168.0 373.7 233.1 370.0Q168.9 360.4 104.0 360.7ZM104.0 360.7Q111.3 307.5 104.8 254.3Q100.3 307.5 104.0 360.7ZM116.0 345.6Q180.2 356.7 245.1 351.8Q180.8 343.8 116.0 345.6ZM116.0 345.6Q113.0 291.7 96.8 240.2Q102.5 293.6 116.0 345.6ZM128.4 330.5Q197.6 339.5 267.0 332.9Q197.8 327.0 128.4 330.5ZM128.4 330.5Q125.2 272.5 109.3 216.6Q115.0 274.2 128.4 330.5ZM141.1 315.6Q205.9 331.8 272.8 332.8Q207.6 319.6 141.1 315.6ZM141.1 315.6Q149.0 261.7 144.3 207.5Q139.0 261.4 141.1 315.6ZM154.2 300.7Q220.4 307.6 286.4 299.9Q220.3 295.9 154.2 300.7ZM154.2 300.7Q162.8 245.9 159.3 190.4Q153.1 245.4 154.2 300.7ZM167.6 286.0Q240.4 294.9 313.5 289.5Q240.7 283.5 167.6 286.0ZM167.6 286.0Q173.3 225.4 167.2 164.9Q163.9 225.4 167.6 286.0ZM181.4 271.4Q251.8 284.0 323.4 282.8Q252.7 272.9 181.4 271.4ZM181.4 271.4Q188.6 213.0 184.4 154.4Q179.5 212.8 181.4 271.4ZM195.5 256.9Q258.9 265.6 322.8 260.9Q259.3 254.9 195.5 256.9ZM195.5 256.9Q208.0 205.2 209.6 152.1Q199.2 204.1 195.5 256.9ZM210.0 242.5Q277.9 257.5 347.3 259.6Q279.2 247.1 210.0 242.5ZM210.0 242.5Q222.4 187.1 224.1 130.4Q213.9 186.1 210.0 242.5ZM224.8 228.2Q289.5 244.0 355.9 247.3Q290.9 234.0 224.8 228.2ZM224.8 228.2Q237.9 175.7 240.8 121.6Q229.7 174.5 224.8 228.2ZM240.0 214.1Q303.7 233.9 369.9 241.6Q305.8 224.2 240.0 214.1ZM240.0 214.1Q254.6 162.4 259.3 108.9Q246.8 161.0 240.0 214.1ZM255.6 200.0Q314.1 217.2 374.9 222.8Q315.9 207.9 255.6 200.0ZM255.6 200.0Q262.3 151.3 259.4 102.2Q254.7 151.0 255.6 200.0ZM271.5 186.1Q328.3 200.6 386.9 204.1Q329.7 191.7 271.5 186.1ZM271.5 186.1Q277.5 138.9 274.4 91.5Q270.2 138.7 271.5 186.1ZM287.8 172.2Q334.4 187.0 383.2 191.2Q336.1 178.5 287.8 172.2ZM287.8 172.2Q296.3 133.7 296.0 94.3Q289.3 133.0 287.8 172.2ZM304.4 158.5Q347.1 173.6 392.1 178.5Q348.9 165.4 304.4 158.5ZM304.4 158.5Q319.3 125.2 326.2 89.3Q312.9 123.1 304.4 158.5ZM321.4 144.9Q364.2 163.1 409.9 171.6Q366.5 155.3 321.4 144.9ZM321.4 144.9Q332.1 109.6 335.0 72.8Q325.8 108.4 321.4 144.9ZM338.7 131.4Q379.6 145.2 422.5 149.8Q381.2 137.8 338.7 131.4ZM338.7 131.4Q348.4 98.1 350.6 63.4Q342.4 97.0 338.7 131.4ZM356.4 118.0Q389.1 132.2 424.4 137.7Q391.2 125.2 356.4 118.0ZM356.4 118.0Q366.9 91.6 370.4 63.3Q361.3 90.1 356.4 118.0ZM374.4 104.7Q403.8 120.7 436.4 128.5Q406.3 114.2 374.4 104.7ZM374.4 104.7Q384.5 80.5 387.9 54.4Q379.2 79.0 374.4 104.7ZM392.8 91.6Q416.6 100.6 442.0 101.7Q417.9 94.3 392.8 91.6ZM392.8 91.6Q400.4 72.5 401.7 52.1Q395.4 71.4 392.8 91.6ZM411.6 78.5Q428.6 90.0 448.6 94.2Q431.0 84.2 411.6 78.5ZM411.6 78.5Q417.8 63.8 418.0 47.8Q413.0 62.8 411.6 78.5ZM430.7 65.6Q439.5 72.0 450.4 71.5Q441.2 66.5 430.7 65.6ZM430.7 65.6Q435.6 58.4 434.9 49.8Q431.2 57.2 430.7 65.6ZM450.2 52.7Q450.7 56.4 453.3 53.8Q452.4 51.3 450.2 52.7ZM450.2 52.7Q453.2 52.5 451.2 50.3Q449.2 50.9 450.2 52.7Z"/></symbol><symbol id="fl-banana" viewBox="0 0 220 640"><path d="M110 13.5L110 36.7L131.8 4.0Q137.8 4.0 131.8 4.0ZM110 39.7L110 60.8L138.9 16.3Q141.5 10.2 131.8 4.0ZM110 63.8L110 110.5L162.1 66.0Q157.3 41.2 138.9 16.3ZM110 113.5L110 137.2L172.3 92.7Q173.4 79.3 162.1 66.0ZM110 140.2L110 168.1L182.3 123.6Q183.5 108.1 172.3 92.7ZM110 171.1L110 204.1L191.6 159.6Q193.3 141.6 182.3 123.6ZM110 207.1L110 257.5L201.0 213.0Q203.0 186.3 191.6 159.6ZM110 260.5L110 282.4L203.5 237.9Q208.4 225.5 201.0 213.0ZM110 285.4L110 320.6L205.0 276.1Q210.6 257.0 203.5 237.9ZM110 323.6L110 362.4L203.4 317.9Q210.6 297.0 205.0 276.1ZM110 365.4L110 416.2L196.3 371.7Q206.5 344.8 203.4 317.9ZM110 419.2L110 467.7L184.3 423.2Q196.9 397.4 196.3 371.7ZM110 470.7L110 520.8L166.8 476.3Q182.2 449.7 184.3 423.2ZM110 523.8L110 552.8L153.4 508.3Q166.4 492.3 166.8 476.3ZM110 555.8L110 584.5L137.6 540.0Q151.9 524.1 153.4 508.3ZM110 13.5L110 45.4L88.2 4.0Q82.2 4.0 88.2 4.0ZM110 48.4L110 99.2L62.6 54.7Q68.3 29.4 88.2 4.0ZM110 102.2L110 155.7L41.5 111.2Q45.2 83.0 62.6 54.7ZM110 158.7L110 183.2L33.5 138.7Q31.3 124.9 41.5 111.2ZM110 186.2L110 211.5L26.7 167.0Q23.9 152.8 33.5 138.7ZM110 214.5L110 241.9L21.2 197.4Q17.7 182.2 26.7 167.0ZM110 244.9L110 272.3L17.4 227.8Q13.0 212.6 21.2 197.4ZM110 275.3L110 311.7L15.1 267.2Q9.9 247.5 17.4 227.8ZM110 314.7L110 354.9L16.1 310.4Q9.1 288.8 15.1 267.2ZM110 357.9L110 386.4L19.1 341.9Q11.4 326.1 16.1 310.4ZM110 389.4L110 408.5L22.4 364.0Q14.6 353.0 19.1 341.9ZM110 411.5L110 445.6L29.9 401.1Q19.8 382.6 22.4 364.0ZM110 448.6L110 480.9L39.5 436.4Q28.4 418.8 29.9 401.1ZM110 483.9L110 523.3L54.2 478.8Q40.4 457.6 39.5 436.4ZM110 526.3L110 579.6L79.7 535.1Q60.0 506.9 54.2 478.8Z"/><path d="M110 6L110 636" stroke="currentColor" stroke-width="3" fill="none"/></symbol><symbol id="fl-sprig" viewBox="0 0 260 400"><path d="M20 380C80 300 120 200 200 20" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="57.0" cy="354.2" rx="21.1" ry="16.4" transform="rotate(25 57.0 354.2)"/><ellipse cx="20.9" cy="324.0" rx="20.2" ry="15.7" transform="rotate(-25 20.9 324.0)"/><ellipse cx="82.3" cy="293.9" rx="19.2" ry="15.0" transform="rotate(25 82.3 293.9)"/><ellipse cx="51.8" cy="263.7" rx="18.3" ry="14.3" transform="rotate(-25 51.8 263.7)"/><ellipse cx="109.6" cy="233.5" rx="17.4" ry="13.6" transform="rotate(25 109.6 233.5)"/><ellipse cx="84.2" cy="203.3" rx="16.5" ry="12.9" transform="rotate(-25 84.2 203.3)"/><ellipse cx="138.2" cy="173.1" rx="15.6" ry="12.2" transform="rotate(25 138.2 173.1)"/><ellipse cx="117.6" cy="142.9" rx="14.7" ry="11.4" transform="rotate(-25 117.6 142.9)"/><ellipse cx="167.7" cy="112.8" rx="13.8" ry="10.7" transform="rotate(25 167.7 112.8)"/><ellipse cx="151.9" cy="82.6" rx="12.8" ry="10.0" transform="rotate(-25 151.9 82.6)"/><ellipse cx="197.9" cy="52.4" rx="11.9" ry="9.3" transform="rotate(25 197.9 52.4)"/></symbol></defs></svg>
@@ -1550,7 +1632,7 @@ footer p{color:var(--w6)}
     <button class="icbtn" id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="メニューを開く"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 15h11"/></svg><span>menu</span></button>
   </div>
   <div class="drawer" id="drawer">
-    <nav aria-label="ページ内（メニュー）"><a href="#worry">からだのサイン</a><a href="#about">ハンドエステとは</a><a href="#menu">できること</a><a href="#staff">エステティシャン</a><a href="#tools">機械とクリーム</a><a href="#ba">ビフォーアフター</a><a href="#flow">施術の流れ</a><a href="#price">料金</a><a href="#voice">お客様の声</a><a href="#faq">よくある質問</a><a href="#hair">女性スタッフの脱毛</a><a href="#reserve">ご予約</a></nav>
+    <nav aria-label="ページ内（メニュー）"><a href="#worry">いつも家族を優先するあなたへ</a><a href="#about">ハンドエステとは</a><a href="#menu">できること</a><a href="#staff">エステティシャン</a><a href="#tools">美容機器とクリーム</a><a href="#ba">ビフォーアフター</a><a href="#flow">施術の流れ</a><a href="#price">料金</a><a href="#voice">お客様の声</a><a href="#faq">よくある質問</a><a href="#hair">女性スタッフの脱毛</a><a href="#reserve">ご予約</a></nav>
   </div>
 </header>
 
@@ -1574,15 +1656,15 @@ footer p{color:var(--w6)}
     <div class="fv-photos">
       <p class="fv-ghost" aria-hidden="true">Quiet<br>Bloom.</p>
       <p class="fv-catch-pc">産後のお腹まわり、<br>むくみや疲れに。</p>
-      <figure class="fv-ph p-a"><span class="gold-frame" aria-hidden="true"></span><div class="ph-in"><img src="../../images/fv-leg.jpg" alt="エステティシャンがお客様のふくらはぎをハンドで流している様子" width="1206" height="804" fetchpriority="high"></div></figure>
-      <figure class="fv-ph p-b"><div class="ph-in"><img data-real="fv-sub" src="../../images/flow2.jpg" alt="うつ伏せでの背中のハンド施術" width="658" height="440"></div></figure>
+      <figure class="fv-ph p-a"><span class="gold-frame" aria-hidden="true"></span><div class="ph-in"><img src="images/fv-a.jpg" alt="エステティシャンがふくらはぎをハンドで流している様子" width="1500" height="750" fetchpriority="high"></div></figure>
+      <figure class="fv-ph p-b"><div class="ph-in"><img src="images/fv-b.jpg" alt="うつ伏せでの背中のハンド施術" width="1500" height="1000"></div></figure>
       <svg class="hb hb1 sway d2" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
       <span class="fv-side en" aria-hidden="true">Nagaokakyo · Kyoto</span>
     </div>
     <div class="fv-txt">
       <p class="fv-label"><span class="en">Hand Esthetic &amp; Relaxation</span><span class="lb-pill">ハンドエステ・リラクゼーション</span></p>
       <p class="gold-orn" aria-hidden="true"><i></i><svg viewBox="0 0 40 16"><path d="M20 8c-4-6-12-6-12 0s8 6 12 0c4-6 12-6 12 0s-8 6-12 0z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><i></i></p>
-      <h1><span class="l1">エステティシャンの<b>手</b>で、</span><span class="l2">からだを<em>ゆるめる</em>時間を。</span></h1>
+      <h1><span class="l1">忙しい毎日に、</span><span class="l2">ほっと一息つける<em>時間</em>を。</span></h1>
       <p class="fv-sub"><span class="s1">産後のお腹まわり<span class="pc-ten">、</span><br class="sp-br">むくみや疲れに。</span><br><span class="s2">お子様といっしょに通えるエステです。</span></p>
       <ul class="pts">
         <li><img class="pt-bd" src="../../images/badge-1-v3.png" alt="" width="300" height="304"><span class="pt-tx">歴15年セラピスト</span></li>
@@ -1634,6 +1716,7 @@ footer p{color:var(--w6)}
       <div class="camp-pop" id="camp-pop" hidden><img id="camp-pop-img" src="" alt=""></div>
       <p class="cp-period" id="camp-period"></p>
       <p class="camp-ttl"><span id="camp-offer">初回お試し</span><em id="camp-price">3,900</em><span class="yen">円</span></p>
+      <p class="camp-ttl2" id="camp-2" hidden><span class="c2-and">さらに</span><span id="camp-offer2"></span><s id="camp-reg2" hidden></s><span id="camp-arr2" hidden aria-hidden="true">→</span><b><em id="camp-price2"></em>円</b></p>
       <div class="cp-row">
         <span id="camp-target">新しいご予約の方</span><i id="camp-sep" aria-hidden="true"></i>
         <div id="camp-left"><p class="camp-pill">先着<span class="num" id="camp-num"></span>名様</p><p class="camp-few">残りわずかです</p></div>
@@ -1650,14 +1733,14 @@ footer p{color:var(--w6)}
   <span class="lux-deco" aria-hidden="true"></span>
   <div class="in wy">
     <div class="wy-l">
-      <div class="hdg"><span class="num" aria-hidden="true">01</span><p class="en">Body Signs</p><h2>がんばりすぎた、<br>からだのサイン。</h2></div>
+      <div class="hdg"><span class="num" aria-hidden="true">01</span><p class="en">For You</p><h2>いつも家族を<br class="sp-br">優先する<br class="pc-br">あなたへ</h2></div>
       <figure class="wy-ph rv"><img data-real="mama" src="../../images/mama-sample.jpg" alt="赤ちゃんを抱っこして、やさしく見つめるお母さん" width="900" height="960" loading="lazy"></figure>
     </div>
     <ul class="wy-list">
       <li style="--i:0"><span>産後のお腹のたるみ</span></li>
-      <li style="--i:1"><span>育児の疲れが抜けにくい</span></li>
-      <li style="--i:2"><span>体重が戻りにくい</span></li>
-      <li style="--i:3"><span>肩こり・寝不足・頭痛</span></li>
+      <li style="--i:1"><span>以前より疲れが抜けにくい</span></li>
+      <li style="--i:2"><span>体型が戻りにくい</span></li>
+      <li style="--i:3"><span>肩こり・不眠・頭痛</span></li>
       <li style="--i:4"><span>脚や顔のむくみ</span></li>
       <li style="--i:5"><span>からだの冷え</span></li>
       <li style="--i:6"><span>お肌のしわ・はり</span></li>
@@ -1667,7 +1750,7 @@ footer p{color:var(--w6)}
   <div class="wy-band">
     <svg class="wy-hb" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
     <svg class="wy-hb wy-hb2" aria-hidden="true"><use href="#fl-hibiscus"/></svg>
-    <p class="worry-to rv">そんな方に、<b>エステティシャンの手</b>で<br>ゆっくりほぐす時間を<br class="sp-br">おすすめしています。</p>
+    <p class="worry-to rv">そんな方に、<br class="sp-br">限られた自分の時間だからこそ、<br><b>心もからだも安らぐひととき</b>を<br class="sp-br">お過ごしください。</p>
   </div>
 </section>
 
@@ -1706,12 +1789,12 @@ footer p{color:var(--w6)}
   <div class="in">
     <div class="hdg"><span class="num" aria-hidden="true">03</span><p class="en">Menu</p><h2>エステでできること</h2></div>
     <div class="menu ed">
-      <article class="mn rv"><div class="mn-ph"><img data-real="menu-slim" src="../../images/menu-slim-sample.jpg" alt="お腹に手をあてて立つ女性" width="576" height="642" loading="lazy"></div><p class="no">No.01</p><p class="w" aria-hidden="true">Slimming</p><h3>痩身</h3><p>お腹・腰まわり・脚など、<br>気になるところを集中して</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
-      <article class="mn rv d1"><div class="mn-ph"><img data-real="menu-skin" src="../../images/menu-skin-sample.jpg" alt="頬に手をそえてほほえむ女性" width="576" height="642" loading="lazy"></div><p class="no">No.02</p><p class="w" aria-hidden="true">Skin</p><h3>美肌</h3><p>お肌のはり・つやのケア</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
-      <article class="mn rv d2"><div class="mn-ph"><img data-real="menu-contour" src="../../images/menu-contour-sample.jpg" alt="脚に機器をあてる施術" width="576" height="642" loading="lazy"></div><p class="no">No.03</p><p class="w" aria-hidden="true">Contour</p><h3>たるみ・セルライト</h3><p>ハンドと機器で、<br>かたくなったお肉をほぐす</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
-      <article class="mn rv"><div class="mn-ph"><img data-real="menu-facial" src="../../images/menu-facial-sample.jpg" alt="お顔のフェイシャル施術" width="576" height="642" loading="lazy"></div><p class="no">No.04</p><p class="w" aria-hidden="true">Facial</p><h3>フェイシャル</h3><p>お顔まわりのむくみ・<br>引きしめケア</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
-      <article class="mn rv d1"><div class="mn-ph"><img data-real="menu-relax" src="../../images/menu-relax-sample.jpg" alt="肩をやさしくほぐしてもらう女性" width="576" height="642" loading="lazy"></div><p class="no">No.05</p><p class="w" aria-hidden="true">Relax</p><h3>リラクゼーション</h3><p>全身をゆっくりほぐして、<br>疲れをいやす時間に</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
-      <article class="mn rv d2"><div class="mn-ph"><img data-real="menu-bridal" src="../../images/menu-bridal-sample.jpg" alt="" width="576" height="642" loading="lazy"></div><p class="no">No.06</p><p class="w" aria-hidden="true">Bridal</p><h3>ブライダル</h3><p>結婚式・前撮りに向けた<br>からだとお肌の準備</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
+      <article class="mn rv"><div class="mn-ph"><img src="images/menu-slim.jpg" alt="うつ伏せでハンドの施術を受ける女性" width="1188" height="1300" style="object-position:35% 50%" loading="lazy"></div><p class="no">No.01</p><p class="w" aria-hidden="true">Slimming</p><h3>痩身</h3><p>お腹・腰まわり・脚など、<br>気になるところを集中ケア</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
+      <article class="mn rv d1"><div class="mn-ph"><img src="images/menu-skin.jpg" alt="頬に手をそえてほほえむ女性" width="1188" height="1300" style="object-position:50% 40%" loading="lazy"></div><p class="no">No.02</p><p class="w" aria-hidden="true">Skin</p><h3>美肌</h3><p>ハリ・ツヤ・透明感・毛穴ケア</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
+      <article class="mn rv d2"><div class="mn-ph"><img src="images/menu-contour.jpg" alt="お腹に機器をあてる施術" width="1500" height="844" style="object-position:62% 50%" loading="lazy"></div><p class="no">No.03</p><p class="w" aria-hidden="true">Contour</p><h3>たるみ・セルライト</h3><p>ハンドと機器で気になる部分をケアし、<br>柔らかくハリのある肌へ。</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
+      <article class="mn rv"><div class="mn-ph"><img src="images/menu-facial.jpg" alt="お顔のフェイシャル施術" width="1448" height="1086" style="object-position:48% 50%" loading="lazy"></div><p class="no">No.04</p><p class="w" aria-hidden="true">Facial</p><h3>フェイシャル</h3><p>むくみ・たるみ・<br>フェイスラインの引き締めケア</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
+      <article class="mn rv d1"><div class="mn-ph"><img src="images/menu-relax.jpg" alt="背中をハンドでほぐす施術" width="1500" height="844" style="object-position:45% 50%" loading="lazy"></div><p class="no">No.05</p><p class="w" aria-hidden="true">Relax</p><h3>リラクゼーション</h3><p>肩・首のこり・全身の疲れをケアし、<br>心もからだもリラックス。</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
+      <article class="mn rv d2"><div class="mn-ph"><img src="images/menu-bridal.jpg" alt="ウェディングドレスの女性" width="1188" height="1300" style="object-position:50% 40%" loading="lazy"></div><p class="no">No.06</p><p class="w" aria-hidden="true">Bridal</p><h3>ブライダル</h3><p>結婚式・前撮りに向け、<br>ドレス姿をより美しく。<br>二の腕・背中・デコルテ・美肌ケア</p><svg class="leaf" aria-hidden="true"><use href="#fl-sprig"/></svg></article>
     </div>
     <p class="menu-hint en">Swipe</p>
     <p class="menu-note">マタニティエステ・シニアエステも受けられます（くわしいページは準備中です）。</p>
@@ -1726,7 +1809,7 @@ footer p{color:var(--w6)}
   <div class="in staff">
     <div class="staff-photo rv">
       <span class="arch-line" aria-hidden="true"></span>
-      <div class="arch"><img data-real="staff" src="../../images/asami.jpg" alt="エステティシャンのあさみさん" width="270" height="330" loading="lazy"></div>
+      <div class="arch"><img src="images/staff.jpg" alt="エステティシャンのあさみさん" width="1065" height="1300" loading="lazy"></div>
       <span class="staff-name" aria-hidden="true">Asami</span>
     </div>
     <div class="staff-tx rv d1">
@@ -1737,7 +1820,7 @@ footer p{color:var(--w6)}
         <li>痩身エステ部門で全国2位のサロンで活躍</li>
         <li>セラピスト歴15年</li>
       </ul>
-      <p class="msg">ひとことメッセージ<span class="tag-q">要確認</span><br>（あさみさんから、お客様へのメッセージをいただけたら入れます）</p>
+      <p class="msg"><b class="msg-h">ひとことメッセージ</b>一人ひとりのお悩みに寄り添い、皆さまが毎日を元気に笑顔で過ごせるようお手伝いできれば嬉しいです。<br>ちょっとしたお悩みやお疲れのときにも、気軽にお越しください。</p>
     </div>
   </div>
 </section>
@@ -1746,11 +1829,11 @@ footer p{color:var(--w6)}
 <div class="cut-deco" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="rb" d="M0.0,100.00 L2.5,96.40 L5.0,92.84 L7.5,89.32 L10.0,85.89 L12.5,82.55 L15.0,79.34 L17.5,76.26 L20.0,73.34 L22.5,70.59 L25.0,68.00 L27.5,65.59 L30.0,63.34 L32.5,61.26 L35.0,59.34 L37.5,57.55 L40.0,55.89 L42.5,54.32 L45.0,52.84 L47.5,51.40 L50.0,50.00 L52.5,48.60 L55.0,47.16 L57.5,45.68 L60.0,44.11 L62.5,42.45 L65.0,40.66 L67.5,38.74 L70.0,36.66 L72.5,34.41 L75.0,32.00 L77.5,29.41 L80.0,26.66 L82.5,23.74 L85.0,20.66 L87.5,17.45 L90.0,14.11 L92.5,10.68 L95.0,7.16 L97.5,3.60 L100.0,0.00 L100.0,14.00 L97.5,17.60 L95.0,21.16 L92.5,24.68 L90.0,28.11 L87.5,31.45 L85.0,34.66 L82.5,37.74 L80.0,40.66 L77.5,43.41 L75.0,46.00 L72.5,48.41 L70.0,50.66 L67.5,52.74 L65.0,54.66 L62.5,56.45 L60.0,58.11 L57.5,59.68 L55.0,61.16 L52.5,62.60 L50.0,64.00 L47.5,65.40 L45.0,66.84 L42.5,68.32 L40.0,69.89 L37.5,71.55 L35.0,73.34 L32.5,75.26 L30.0,77.34 L27.5,79.59 L25.0,82.00 L22.5,84.59 L20.0,87.34 L17.5,90.26 L15.0,93.34 L12.5,96.55 L10.0,99.89 L7.5,100.00 L5.0,100.00 L2.5,100.00 L0.0,100.00 Z"/><path class="ln" d="M0.0,101.50 L2.5,97.90 L5.0,94.34 L7.5,90.82 L10.0,87.39 L12.5,84.05 L15.0,80.84 L17.5,77.76 L20.0,74.84 L22.5,72.09 L25.0,69.50 L27.5,67.09 L30.0,64.84 L32.5,62.76 L35.0,60.84 L37.5,59.05 L40.0,57.39 L42.5,55.82 L45.0,54.34 L47.5,52.90 L50.0,51.50 L52.5,50.10 L55.0,48.66 L57.5,47.18 L60.0,45.61 L62.5,43.95 L65.0,42.16 L67.5,40.24 L70.0,38.16 L72.5,35.91 L75.0,33.50 L77.5,30.91 L80.0,28.16 L82.5,25.24 L85.0,22.16 L87.5,18.95 L90.0,15.61 L92.5,12.18 L95.0,8.66 L97.5,5.10 L100.0,1.50"/><path class="wv" d="M0.0,121.46 L2.5,121.62 L5.0,121.42 L7.5,120.82 L10.0,119.80 L12.5,118.34 L15.0,116.45 L17.5,114.11 L20.0,111.32 L22.5,108.10 L25.0,104.46 L27.5,100.41 L30.0,95.99 L32.5,91.22 L35.0,86.12 L37.5,80.75 L40.0,75.13 L42.5,69.31 L45.0,63.33 L47.5,57.23 L50.0,51.08 L52.5,44.90 L55.0,38.76 L57.5,32.70 L60.0,26.76 L62.5,20.99 L65.0,15.45 L67.5,10.16 L70.0,5.16 L72.5,0.50 L75.0,-3.79 L77.5,-7.70 L80.0,-11.18 L82.5,-14.24 L85.0,-16.85 L87.5,-19.01 L90.0,-20.71 L92.5,-21.97 L95.0,-22.79 L97.5,-23.19 L100.0,-23.20"/></svg></div>
 <section class="sec nv-d cut" id="tools">
   <div class="in">
-    <div class="hdg"><span class="num" aria-hidden="true">05</span><p class="en">Machine &amp; Cream</p><h2>使う機械とクリーム</h2></div>
+    <div class="hdg"><span class="num" aria-hidden="true">05</span><p class="en">Machine &amp; Cream</p><h2>使用する美容機器と<br class="sp-br">クリーム</h2></div>
     <div class="tools t2">
       <article class="tool rv">
         <div class="tool-top">
-          <div class="tool-img"><img data-ph="machine" src="../../images/machine.jpg" alt="業務用美容機器 CELLZERO SMART" width="300" height="410" loading="lazy"></div>
+          <div class="tool-img"><img src="images/machine.jpg" alt="業務用美容機器 CELLZERO SMART" width="977" height="1300" loading="lazy"></div>
           <div><span class="kind">Professional Device</span><h3>CELLZERO<br>SMART</h3><p class="catch">1台で10通りのケアができる、<br>ボディにもお顔にも使える機器です。</p></div>
         </div>
         <div class="grp"><img class="grp-ic" src="../../images/ic-body-v3.png" alt="" width="192" height="260" loading="lazy"><div class="grp-b"><p class="grp-h"><span class="ja">ボディ</span>BODY</p>
@@ -1772,8 +1855,8 @@ footer p{color:var(--w6)}
       </article>
       <article class="tool rv d1">
         <div class="tool-top">
-          <div class="tool-img"><img data-ph="cream" src="../../images/cream.jpg" alt="マッコイ ノンエフエナジークリーム プレミアム" width="510" height="560" loading="lazy"></div>
-          <div><span class="kind">Cream</span><h3 class="ja">マッコイ<br>ノンエフエナジー<br>クリーム</h3><p class="catch">体質に合わせて使います。</p></div>
+          <div class="tool-img"><img src="images/cream.jpg" alt="マッコイ ノンエフエナジークリーム プレミアム" width="975" height="1300" loading="lazy"></div>
+          <div><span class="kind">Cream</span><h3 class="ja">マッコイ<br>ノンエフエナジー<br>クリーム</h3></div>
         </div>
         <ul class="fn fn-ic">
           <li><img class="li-ic" src="../../images/ic-laurel-v3.png" alt="" loading="lazy"><span>エステの痩身部門で殿堂入りしたクリーム</span></li>
@@ -1781,6 +1864,10 @@ footer p{color:var(--w6)}
           <li><img class="li-ic" src="../../images/ic-leaf-v3.png" alt="" loading="lazy"><span>糖化・酸化を考えたエイジングケアにも</span></li>
           <li><img class="li-ic" src="../../images/ic-mama-v3.png" alt="" loading="lazy"><span>授乳中の方にも使えるものを選んでいます</span></li>
         </ul>
+        <div class="cream-tx">
+          <p>浸透型ミネラルと豊富な美容成分を配合した、サロン専売のボディケアクリームを使用。<br>マッサージと組み合わせることで、すっきりとしたボディラインと、ハリのあるなめらかな肌へ導きます。</p>
+          <p>ご希望の方は、ご自宅でのケア用としてもご購入いただけます。</p>
+        </div>
         <img class="cream-hand" src="../../images/cream-woman.png" alt="" width="942" height="768" loading="lazy">
       </article>
     </div>
@@ -1808,15 +1895,16 @@ footer p{color:var(--w6)}
 <section class="sec lux r cut rev" id="flow">
   <span class="lux-deco" aria-hidden="true"></span>
   <div class="in">
-    <div class="hdg"><span class="num" aria-hidden="true">07</span><p class="en">Flow</p><h2 data-ta="shift">ハンドエステの流れ</h2></div>
+    <div class="hdg"><span class="num" aria-hidden="true">07</span><p class="en">Flow</p><h2 data-ta="shift">エステの流れ</h2></div>
+    <div class="flow-lead"><p>気になる箇所やお身体の調子、足先から頭まで、ご希望に合わせて施術していきます。</p><p class="fl-note">※施術箇所は、コースのお時間やカウンセリングでうかがったご希望に合わせて調整いたします。</p></div>
     <p class="flow-cap">オールハンド全身（60分）の例</p>
     <div class="flow">
-      <article class="st rv"><p class="st-no">01</p><div class="st-img"><img data-real="flow1" src="../../images/flow1.jpg" alt="エステティシャンがカウンセリングをしている様子" width="657" height="441" loading="lazy"></div>
-        <h3>カウンセリング</h3><p>気になるところ・お体の調子・ご希望をうかがいます。</p></article>
-      <article class="st rv d1"><p class="st-no">02</p><div class="st-img"><img data-real="flow2" src="../../images/flow2.jpg" alt="うつ伏せでの背中の施術" width="658" height="440" loading="lazy"></div>
-        <h3>うつ伏せ</h3><p>足の裏から背中・肩まで、背面ぜんぶをほぐします。</p></article>
-      <article class="st rv d2"><p class="st-no">03</p><div class="st-img"><img data-real="flow3" src="../../images/flow3.jpg" alt="仰向けでの首まわりの施術" width="658" height="440" loading="lazy"></div>
-        <h3>仰向け</h3><p>足先から鎖骨・首・頭まで、ゆっくりほぐします。</p></article>
+      <article class="st rv"><p class="st-no">01</p><div class="st-img"><img src="images/flow1.jpg" alt="エステティシャンがカウンセリングをしている様子" width="1500" height="1000" loading="lazy"></div>
+        <h3>カウンセリング</h3></article>
+      <article class="st rv d1"><p class="st-no">02</p><div class="st-img"><img src="images/flow2.jpg" alt="うつ伏せでの背中の施術" width="1500" height="1000" loading="lazy"></div>
+        <h3>うつ伏せ</h3></article>
+      <article class="st rv d2"><p class="st-no">03</p><div class="st-img"><img src="images/flow3.jpg" alt="仰向けでの首まわりの施術" width="1500" height="1000" loading="lazy"></div>
+        <h3>仰向け</h3></article>
     </div>
   </div>
 </section>
@@ -1839,12 +1927,13 @@ footer p{color:var(--w6)}
       </div>
     </div>
     <p class="pt-cap rv"><span>施術料金</span></p>
-    <table class="ptable rv">
-      <thead><tr><th scope="col">時間</th><th scope="col">1回</th><th scope="col">5回券</th></tr></thead>
+    <p class="pt-first rv"><span>初回お試し（45分）</span><b>3,900<i>円</i></b></p>
+    <table class="ptable p4 rv">
+      <thead><tr><th scope="col">時間</th><th scope="col">1回</th><th scope="col">5回券</th><th scope="col">5回券<br>1回あたり</th></tr></thead>
       <tbody>
-        <tr><th scope="row">30分</th><td><b>6,050</b>円</td><td><b>27,500</b>円<small>1回あたり 5,500円</small></td></tr>
-        <tr><th scope="row">45分</th><td><b>7,975</b>円</td><td><b>35,750</b>円<small>1回あたり 7,150円</small></td></tr>
-        <tr><th scope="row">60分</th><td><b>9,900</b>円</td><td><b>44,000</b>円<small>1回あたり 8,800円</small></td></tr>
+        <tr><th scope="row">30分</th><td><b>6,700</b>円</td><td class="k"><b>30,300</b>円</td><td class="u"><b>6,060</b>円</td></tr>
+        <tr><th scope="row">45分</th><td><b>8,800</b>円</td><td class="k"><b>39,300</b>円</td><td class="u"><b>7,860</b>円</td></tr>
+        <tr><th scope="row">60分</th><td><b>10,900</b>円</td><td class="k"><b>48,400</b>円</td><td class="u"><b>9,680</b>円</td></tr>
       </tbody>
     </table>
     <p class="note" style="margin-top:10px;text-align:right">すべて税込</p>
@@ -1862,7 +1951,7 @@ footer p{color:var(--w6)}
           <div><p class="t">5回コース</p><p class="v">44,000<span>円</span></p><p class="s">（1回あたり 8,800円）</p></div>
         </div>
       </div>
-      <figure class="peel-ph"><img data-real="peel" src="../../images/peel-sample.jpg" alt="お顔にピーリング剤をぬる施術" width="815" height="723" loading="lazy"></figure>
+      <figure class="peel-ph"><img src="images/peel.jpg" alt="お顔にピーリング剤をぬる施術" width="1326" height="1186" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -1894,25 +1983,33 @@ footer p{color:var(--w6)}
 <section class="hair cut rev" id="hair">
  <div class="hair-wrap">
   <div class="hair-box rv">
-    <p class="kind">For Women</p>
-    <h2 data-ta="down"><span class="ta-w">女性スタッフによる脱毛</span><span class="only">女性専用</span></h2>
-    <p>ご自分でするセルフ脱毛のほかに、女性スタッフが施術する脱毛もご用意しています。女性の方だけのメニューです。</p>
-    <p class="h-sc-hint" aria-hidden="true">← 横にスクロールできます →</p>
-    <div class="htable-sc" tabindex="0" role="region" aria-label="脱毛の料金表">
-    <table class="htable">
-      <thead><tr><th scope="col">時間</th><th scope="col" class="l">内容</th><th scope="col">1回</th><th scope="col">5回</th></tr></thead>
-      <tbody>
-        <tr><td>30分</td><td class="l">初回<span class="tag-q">範囲 要確認</span></td><td><b>3,900円</b></td><td>—</td></tr>
-        <tr><td>15分</td><td class="l">1か所</td><td><b>3,500円</b></td><td><b>15,000円</b></td></tr>
-        <tr><td>30分</td><td class="l">VIO・顔・口まわりなど<span class="tag-q">要確認</span></td><td><b>5,500円</b></td><td><b>25,000円</b></td></tr>
-        <tr><td>45分</td><td class="l">全身</td><td><b>7,250円</b></td><td><b>32,500円</b></td></tr>
-        <tr><td>60分</td><td class="l">全身＋VIO・顔・口まわり</td><td><b>9,000円</b></td><td><b>40,000円</b></td></tr>
-      </tbody>
-    </table>
-    </div>
-    <p class="sm">税込<span class="tag-q">要確認</span>／ご予約は公式LINE・お電話で<span class="tag-q">要確認</span><br>ご自分のペースで通い放題のセルフ脱毛は<br class="sp-br"><a class="js-self" href="#">セルフエステ・脱毛のページ →</a></p>
+    <p class="kind">Hair Removal</p>
+    <h2 data-ta="down"><span class="ta-w">女性スタッフによる脱毛</span></h2>
+    <p>ご自分でするセルフ脱毛のほかに、女性スタッフが施術する脱毛もご用意しています。</p>
   </div>
-  <figure class="hair-ph rv d1"><span class="hair-ring" aria-hidden="true"></span><img data-real="hair-staff" src="../../images/hair-staff-sample.jpg" alt="受付でほほえむ女性スタッフ" width="676" height="910" loading="lazy"></figure>
+  <figure class="hair-ph rv d1"><span class="hair-ring" aria-hidden="true"></span><img src="images/hair-staff.jpg" alt="ご案内する女性スタッフ" width="964" height="1300" loading="lazy"></figure>
+  <div class="hp rv">
+    <section class="hp-c"><h3>部位別脱毛<small>1回／税込</small></h3><ul class="hp-parts">
+      <li><span class="sz sz-s"><b>S</b>パーツ</span><span class="yen"><b>1,900</b>円</span><span class="w"><i>わき・</i><wbr><i>鼻下・</i><wbr><i>額・</i><wbr><i>あご・</i><wbr><i>手の甲・</i><wbr><i>足の甲・</i><wbr><i>指 など</i></span></li>
+      <li><span class="sz sz-m"><b>M</b>パーツ</span><span class="yen"><b>3,900</b>円</span><span class="w"><i>ひじ上・</i><wbr><i>ひじ下・</i><wbr><i>二の腕・</i><wbr><i>ひざ上・</i><wbr><i>ひざ下 など</i></span></li>
+      <li><span class="sz sz-l"><b>L</b>パーツ</span><span class="yen"><b>5,900</b>円</span><span class="w"><i>背中（上・</i><wbr><i>下）・</i><wbr><i>お腹・</i><wbr><i>胸・</i><wbr><i>ヒップ・</i><wbr><i>太もも など</i></span></li>
+    </ul></section>
+    <section class="hp-c"><h3>セットメニュー<small>1回／税込</small></h3><ul class="hp-sets">
+      <li><span class="n">顔全体<small></small></span><span class="tm">約30分</span><span class="yen"><b>4,900</b>円</span></li>
+      <li><span class="n">上半身<small>（顔なし）</small></span><span class="tm">約45分</span><span class="yen"><b>7,300</b>円</span></li>
+      <li><span class="n">下半身<small>（VIOなし）</small></span><span class="tm">約45分</span><span class="yen"><b>7,300</b>円</span></li>
+      <li><span class="n">全身<small>（顔・VIOなし）</small></span><span class="tm">約75分</span><span class="yen"><b>13,300</b>円</span></li>
+      <li><span class="n">全身<small>（顔込み・VIOなし）</small></span><span class="tm">約90分</span><span class="yen"><b>15,700</b>円</span></li>
+    </ul></section>
+    <section class="hp-c hp-men"><h3>メンズ脱毛（ヒゲ）<small>1回／税込</small></h3><ul class="hp-sets">
+      <li><span class="n">ヒゲ1部位<small>（鼻下・あご・あご下）</small></span><span class="tm">約15分</span><span class="yen"><b>2,200</b>円</span></li>
+      <li><span class="n">ヒゲ3部位<small>（鼻下・あご・あご下）</small></span><span class="tm">約20分</span><span class="yen"><b>3,900</b>円</span></li>
+      <li><span class="n">ヒゲ全体<small>（頬・もみあげ含む）</small></span><span class="tm">約30分</span><span class="yen"><b>5,900</b>円</span></li>
+    </ul></section>
+    <div class="hp-ask"><h3>ご来院前のお願い</h3><div><p>施術をスムーズに行うため、施術部位の<b>シェービング（自己処理）</b>をお願いします。</p><p class="s">※背中・うなじなど、ご自身でのシェービングが難しい部位は、当院で対応いたします。</p></div></div>
+    <ul class="hp-ok"><li>都度払いでご利用いただけます</li><li>VIOの施術は行っておりません</li><li>お着替え・準備の時間を含む目安です</li></ul>
+    <p class="sm">ご予約は公式LINE・お電話で<br>ご自分のペースで通い放題のセルフ脱毛は<br class="sp-br"><a class="js-self" href="#">セルフエステ・脱毛のページ →</a></p>
+  </div>
  </div>
 </section>
 
@@ -1934,7 +2031,7 @@ footer p{color:var(--w6)}
   <div class="flora dk p1 sway" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="flora dk p2 sway d2" aria-hidden="true"><svg><use href="#fl-hibiscus"/></svg></div>
   <div class="flora dk p3 sway d3" aria-hidden="true"><svg><use href="#fl-banana"/></svg></div>
-  <figure class="close-ph" aria-hidden="true"><img data-real="close-woman" src="../../images/close-woman-sample.png" alt="" width="900" height="811" loading="lazy"></figure>
+  <figure class="close-ph" aria-hidden="true"><img src="images/close-room.jpg" alt="" width="1368" height="1026" loading="lazy"></figure>
   <div class="in">
     <p class="en">Reservation</p>
     <p class="close-big rv" aria-hidden="true">Take a breath.</p>
@@ -1979,8 +2076,11 @@ var CAMPAIGN = {
   pop: '',                        // POP画像（空なら出さない）
   offer: '初回お試し 45分',         // 何が
   price: '3,900',                 // いくら（円）
-  target: '新しいご予約の方',       // だれが
-  start: '2027-01-05',            // 開始日（期間のとき）
+  target: '',                     // だれが（空なら出さない。産後と同じ）
+  offer2: '5回券',                 // 2つめ（回数券）。空なら出さない
+  reg2: '',                       // 2つめのふだんの金額（例：39,300。線を引いて出す。空なら出さない）
+  price2: '○○,○○○',             // 2つめのキャンペーンの金額【宮本様に確認中】
+  start: '2027-01-06',            // 開始日（期間のとき）
   end: '2027-01-31',              // 終了日（この日の23:59まで表示）
   endLabel: '',                   // 祝日など表記を変えたいとき（空なら自動）
   announce: '',                   // 予告を出しはじめる日（空なら開始日の14日前から）
@@ -2064,6 +2164,11 @@ var FAQS = [
     if(C.pop){$('#camp-pop-img').src=C.pop;$('#camp-pop-img').alt=C.name||'キャンペーンのお知らせ';$('#camp-pop').hidden=false}
     if(C.offer) $('#camp-offer').textContent=C.offer;
     if(C.price) $('#camp-price').textContent=C.price;
+    if(C.offer2&&C.price2){
+      $('#camp-offer2').textContent=C.offer2;$('#camp-price2').textContent=C.price2;
+      if(C.reg2){$('#camp-reg2').textContent=C.reg2+'円';$('#camp-reg2').hidden=false;$('#camp-arr2').hidden=false}
+      $('#camp-2').hidden=false;
+    }
     if(C.target) $('#camp-target').textContent=C.target; else {$('#camp-target').hidden=true;$('#camp-sep').hidden=true}
     if(period) $('#camp-period').textContent=period; else $('#camp-period').hidden=true;
     if(!useLimit){$('#camp-left').hidden=true;$('#camp-sep').hidden=true}
