@@ -1606,6 +1606,17 @@ footer p{color:var(--w6)}
   .hp-ok{grid-template-columns:repeat(3,auto);justify-content:space-between}.hp-ok li{font-size:16px}
   .hp .sm{text-align:center}
 }
+/* ほかのエステの案内（12/25） */
+.gd{padding:26px 16px 84px;background:#FBF7F2}
+.gd-h{text-align:center;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:15px;letter-spacing:.08em;color:#3B302C;margin-bottom:12px}
+.gd-l{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:760px;margin:0 auto}
+.gd-a{display:flex;align-items:center;gap:8px;min-width:0;padding:10px 10px;border-radius:16px;background:#fff;border:1px solid rgba(208,112,90,.4);color:#3B302C;text-decoration:none}
+.gd-a img{flex:none;width:30px;height:38px;object-fit:contain}
+.gd-t{min-width:0;flex:1}.gd-t b{display:block;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:15px;line-height:1.4;white-space:nowrap}
+.gd-t small{display:block;font-size:11.5px;line-height:1.5;color:rgba(59,48,44,.78);white-space:nowrap}
+.gd-go::before{content:"→";font-size:18px;color:#A8503F}
+.gd-a.soon .gd-t small::after{content:"（ページ準備中）";display:block}.gd-a.soon .gd-go{display:none}
+@media(min-width:960px){.gd{padding:38px 32px 170px}.gd-h{font-size:18px;margin-bottom:16px}.gd-l{gap:20px}.gd-a{padding:14px 26px;gap:20px}.gd-a img{width:42px;height:52px}.gd-t b{font-size:20px}.gd-t small{font-size:14px}.gd-a.soon .gd-t small::after{display:inline}}
 /* 締め：お部屋の写真（四角い写真を地になじませる） */
 .close-ph::before{display:none}
 .close-ph img{object-fit:cover;object-position:30% 60%}
@@ -1699,6 +1710,14 @@ footer p{color:var(--w6)}
   <span>Hand Esthetic<i>✦</i>Body Shaping<i>✦</i>Skin Care<i>✦</i>Facial<i>✦</i>Relaxation<i>✦</i>Bridal<i>✦</i></span>
 </div></div>
 
+<!-- ほかのエステの案内（12/25 宮本様のご質問：ページの上の方からピーリング・シニアエステへ） -->
+<nav class="gd" aria-label="ほかのエステのページ">
+  <p class="gd-h">こちらのエステもあります</p>
+  <div class="gd-l">
+    <a class="gd-a js-peel" href="#"><img src="../../images/ic-face-v3.png" alt="" width="182" height="250"><span class="gd-t"><b>ピーリング</b><small>お肌のトーン・毛穴に</small></span><span class="gd-go" aria-hidden="true"></span></a>
+    <a class="gd-a js-senior" href="#"><img src="../../images/ic-leaf-v3.png" alt="" width="120" height="120"><span class="gd-t"><b>シニアエステ</b><small>60代からの方に</small></span><span class="gd-go" aria-hidden="true"></span></a>
+  </div>
+</nav>
 <!-- 1 キャンペーン（内容・期間・残り人数は下の CAMPAIGN で設定。産後と同じ仕組み） -->
 <section class="camp" id="campaign" hidden>
   <div class="cp rv">
@@ -1897,7 +1916,6 @@ footer p{color:var(--w6)}
   <div class="in">
     <div class="hdg"><span class="num" aria-hidden="true">07</span><p class="en">Flow</p><h2 data-ta="shift">エステの流れ</h2></div>
     <div class="flow-lead"><p>気になる箇所やお身体の調子、足先から頭まで、ご希望に合わせて施術していきます。</p><p class="fl-note">※施術箇所は、コースのお時間やカウンセリングでうかがったご希望に合わせて調整いたします。</p></div>
-    <p class="flow-cap">オールハンド全身（60分）の例</p>
     <div class="flow">
       <article class="st rv"><p class="st-no">01</p><div class="st-img"><img src="images/flow1.jpg" alt="エステティシャンがカウンセリングをしている様子" width="1500" height="1000" loading="lazy"></div>
         <h3>カウンセリング</h3></article>
@@ -1985,7 +2003,7 @@ footer p{color:var(--w6)}
   <div class="hair-box rv">
     <p class="kind">Hair Removal</p>
     <h2 data-ta="down"><span class="ta-w">女性スタッフによる脱毛</span></h2>
-    <p>ご自分でするセルフ脱毛のほかに、女性スタッフが施術する脱毛もご用意しています。</p>
+    <p>ご自分でするセルフ脱毛のほかに、女性スタッフが施術する脱毛もご用意しています。<br>女性は各部位の脱毛、男性はヒゲ脱毛のみ対応しております。</p>
   </div>
   <figure class="hair-ph rv d1"><span class="hair-ring" aria-hidden="true"></span><img src="images/hair-staff.jpg" alt="ご案内する女性スタッフ" width="964" height="1300" loading="lazy"></figure>
   <div class="hp rv">
@@ -2064,13 +2082,15 @@ footer p{color:var(--w6)}
 var LINKS = {
   line: 'https://line.me/R/ti/p/%40pba7855n',
   sango: 'https://kyotomiyamoto.com/treatment/sango/',
-  self: 'https://kyotomiyamoto.com/selfesthe/'
+  self: 'https://kyotomiyamoto.com/selfesthe/',
+  peel: '',      // ピーリングのページができたら URL を入れる（空の間は「ページ準備中」と出る）
+  senior: ''     // シニアエステのページができたら URL を入れる
 };
 /* 本番の写真：../../images/ に同じ名前で置くと、自動でその写真に切りかわる（なければ仮の写真のまま） */
 var REAL_DIR = '../../images/';
 /* キャンペーン（産後LPと同じ項目。WordPress では管理画面から変えられるようにする予定） */
 var CAMPAIGN = {
-  show: true,                     // false にするとキャンペーンを出さない
+  show: false,                    // false にするとキャンペーンを出さない（12/25 宮本様「今のところなしで」。ほかのページができてから）
   type: 'both',                   // 'period'＝期間だけ ／ 'limit'＝先着だけ ／ 'both'＝期間＋先着
   name: 'ハンドエステ<br>初回体験キャンペーン',     // キャンペーンの名前（空なら出さない）
   pop: '',                        // POP画像（空なら出さない）
@@ -2126,6 +2146,7 @@ var FAQS = [
 
   function link(sel,url){$$(sel).forEach(function(a){a.href=url;if(/^https?:/.test(url)&&sel==='.js-line'){a.target='_blank';a.rel='noopener'}})}
   link('.js-line',LINKS.line);link('.js-sango',LINKS.sango);link('.js-self',LINKS.self);
+  [['.js-peel',LINKS.peel],['.js-senior',LINKS.senior]].forEach(function(x){if(x[1])link(x[0],x[1]);else $$(x[0]).forEach(function(a){a.removeAttribute('href');a.classList.add('soon')})});
 
   // 本番の写真があれば切りかえ（../../images/名前.jpg）
   $$('img[data-real]').forEach(function(img){
