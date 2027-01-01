@@ -323,6 +323,53 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 @media(max-width:959px){.fv::after{font-size:118px;right:-6px;bottom:-14px;-webkit-text-stroke-color:rgba(47,74,110,.17)}.fv-body{padding-bottom:56px}}
 @media(min-width:960px){.fv-wrap{position:relative}.fv::after{font-size:240px;left:-10px;bottom:-30px}
   .fw-grid{grid-template-columns:1.05fr 1fr}.fw-ph{aspect-ratio:1.14/1}.fw-ph img{object-position:60% 50%}}
+/* 最初の画面の写真をめくる */
+.ph .pg{z-index:1}.fv-ph .pg{object-position:50% 40%}
+.pg-curl,.pg-shade{position:absolute;inset:0;pointer-events:none}
+.pg-shade{display:none;z-index:4;filter:drop-shadow(14px 0 16px rgba(22,39,63,.5))}
+.pg-curl{background:linear-gradient(97deg,#d9d2c6 calc(var(--x) + 1%),#fffdf9 calc(var(--x) + var(--w)*.45),#f1ebe1 calc(var(--x) + var(--w)*.7),#c9c0b2 calc(var(--x) + var(--w)))}
+.pg-dots{position:absolute;z-index:6;display:flex}
+.pg-dots button{width:26px;height:32px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.pg-dots button::before{content:"";width:9px;height:9px;border-radius:50%;background:#fff;border:1.5px solid var(--denim-d)}
+.pg-dots button[aria-current=true]::before{background:var(--terra);border-color:var(--terra)}
+@media(min-width:960px){.pg-sp{display:none}.pg-pc{right:28px;bottom:64px}}
+@media(max-width:959px){.pg-pc{display:none}.pg-sp{left:10px;top:calc(74.36vw - 34px)}}
+/* めくっている間も見出しを隠さない */
+.fv-ph,.fv-sph{isolation:isolate}.fv-body{z-index:2}
+/* こんなメンズに：3つのグループ（2027-01-01 大村さんの見本 gpt-forwho-pc／sp） */
+.fg-hd{position:relative}
+.fg-hd .hd{z-index:1}
+.ph.fg-ph{position:absolute;background:none;border-radius:0;aspect-ratio:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%,#000 93%,transparent),linear-gradient(transparent,#000 6%,#000 78%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 26%,#000 93%,transparent),linear-gradient(transparent,#000 6%,#000 78%,transparent);mask-composite:intersect}
+.fg{display:grid;gap:22px}
+.fg h3{display:flex;align-items:center;gap:14px;background:rgba(194,94,54,.13);border-radius:8px;padding:9px 16px;font-size:21px;font-weight:900;line-height:1.4;letter-spacing:.04em;color:var(--denim-d)}
+.fg h3 svg{flex:none;width:32px;height:32px;fill:none;stroke:var(--terra);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg h3 span{border-left:1.5px solid var(--terra);padding-left:14px}
+.fg ul{list-style:none;padding:0 6px}
+.fg li{position:relative;padding:11px 4px 11px 40px;border-bottom:1px solid rgba(30,51,80,.2)}
+.fg li:last-child{border-bottom:0}
+.fg li::before{content:"";position:absolute;left:10px;top:17px;width:17px;height:9px;border-left:3px solid var(--terra);border-bottom:3px solid var(--terra);transform:rotate(-48deg)}
+.fg b{display:block;font-size:17px;line-height:1.55;color:var(--denim-d)}
+.fg li span{display:block;font-size:14.5px;line-height:1.65;color:var(--ink2);margin-top:2px}
+@media(max-width:959px){
+  .fg-hd{margin:0 -22px;padding:0 22px}.fg-hd .hd{margin-bottom:24px}.fg-hd h2{font-size:34px;line-height:1.3}.fg-hd .hd-sub{font-size:15px;line-height:1.65}
+  .fg-ph{top:-26px;right:0;bottom:-14px;width:65%}.fg-ph img{object-position:50% 40%}
+  .fg li span{display:none}.fg-g:last-child li:last-child span{display:block}
+}
+@media(min-width:960px){
+  #forwho br.sp{display:none}
+  .fg-hd{min-height:250px;display:flex;align-items:center}.fg-hd .hd{margin-bottom:34px}.fg-hd h2{font-size:52px}
+  .fg-ph{top:-70px;right:-10px;bottom:-6px;width:58%}.fg-ph img{object-position:50% 30%}
+  .fg{grid-template-columns:repeat(3,1fr);gap:0}.fg-g{padding:0 20px}.fg-g:first-child{padding-left:0}.fg-g:last-child{padding-right:0}.fg-g+.fg-g{border-left:1px solid rgba(30,51,80,.22)}
+  .fg ul{padding:8px 0 0}.fg li{padding:15px 0 15px 38px}.fg li::before{left:6px;top:21px}
+}
+@media(min-width:960px) and (max-width:1130px){.fg h3{font-size:18px;padding:9px 10px;gap:10px}.fg h3 span{padding-left:10px}.fg b{font-size:15.5px}.fg-g{padding:0 12px}}
+.fg h3{background:rgba(190,158,112,.26)}.fg li b,.fg li span{letter-spacing:0}.fg li b{word-break:auto-phrase}
+@media(max-width:959px){.ph.fg-ph{-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 6%,#000 78%,transparent);mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 6%,#000 78%,transparent)}.fg-ph img{object-position:82% 40%}}
+@media(max-width:375px){.fg b{font-size:16.5px}}
+@media(min-width:1131px){.fg-g{padding:0 14px}.fg li{padding-left:33px}.fg li::before{left:3px}}
+@media(min-width:960px){.fg-ph img{object-position:50% 0}}
+.fg li span{text-wrap:balance}
+.fg li i{font-style:normal;display:inline-block}
 
 </style>
 <style>/* 確認用だけ：帯はページのいちばん下 */.taf-mihon-band{position:static!important}</style></head>
@@ -332,8 +379,8 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 
 <section class="fv">
   <div class="fv-wrap">
-    <figure class="ph fv-ph" data-img="fv"><img alt="脱毛器をあごに当てて笑う男性" hidden></figure>
-    <figure class="ph fv-sph" data-img="fv-sp"><img alt="脱毛器をあごに当てて笑う男性" hidden></figure>
+    <figure data-slides="fv2,fv3" class="ph fv-ph" data-img="fv"><img alt="脱毛器をあごに当てて笑う男性" hidden></figure>
+    <figure data-slides="fv2-sp,fv3-sp" class="ph fv-sph" data-img="fv-sp"><img alt="脱毛器をあごに当てて笑う男性" hidden></figure>
     <div class="fv-body">
       <div class="fv-top">
       <p class="fv-en">MEN'S SELF HAIR REMOVAL</p>
@@ -359,11 +406,11 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 
 <section class="sec sand" id="forwho">
   <div class="in">
-    <div class="hd"><p class="hd-en">FOR MEN</p><h2>こんなメンズに</h2><p class="hd-sub">ひとつでも当てはまったら、まずは30分のお試しから。</p></div>
-    <div class="fw-grid">
-      <figure class="ph fw-ph" data-img="forwho"><img alt="鏡を見ながら、ほほに脱毛器を当てる男性" hidden></figure>
-      <ul class="fw-list"><li class="rv"><b>誰かに見られるのは、恥ずかしい</b><span>個室で、ご自身で当てるセルフ脱毛です。</span></li><li class="rv"><b>朝のヒゲ剃りを、ラクにしたい</b><span>毎朝の手間を減らしたい方に。</span></li><li class="rv"><b>清潔感を手に入れたい</b><span>お仕事でも、プライベートでも。</span></li><li class="rv"><b>短い期間で、お手頃に続けたい</b><span>月額の通い放題なので、通うほどお得です。</span></li><li class="rv"><b>脱毛サロンには、入りにくい</b><span>接骨院なので、気軽に出入りしていただけます。</span></li><li class="rv"><b>強引な勧誘が苦手</b><span>月額プランのご案内は、ご希望の方にだけ。</span></li><li class="rv"><b>ハーフパンツを、堂々とはきたい</b><span>すね毛・うで毛にも。</span></li><li class="rv"><b>脱毛は、はじめて</b><span>初回にスタッフが使い方をご説明します。</span></li><li class="rv"><b>介護脱毛を考えている</b><span>将来の介護にそなえて、VIO（デリケートゾーン）の脱毛を。40〜50代の方にも。</span></li></ul>
+    <div class="fg-hd">
+      <figure class="ph fg-ph" data-img="forwho"><img alt="鏡を見ながら、ほほに脱毛器を当てる男性" hidden></figure>
+      <div class="hd"><p class="hd-en">FOR MEN</p><h2>こんな<br class="sp">メンズに</h2><p class="hd-sub">ひとつでも当てはまったら、<br class="sp">まずは30分のお試しから。</p></div>
     </div>
+    <div class="fg"><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="3" width="18" height="7" rx="2"/><path d="M10 6.5h12M12 10l2 5-2.5 12a2 2 0 0 0 4 .8L19 15l1-5"/></svg><span>身だしなみ</span></h3><ul><li><b>朝のヒゲ剃りを、ラクにしたい</b><span>毎朝の手間を減らしたい方に。</span></li><li><b>清潔感を手に入れたい</b><span>お仕事でも、プライベートでも。</span></li><li><b>ハーフパンツを、堂々とはきたい</b><span>すね毛・うで毛にも。</span></li></ul></div><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20l3 7H3zM5 12v15h22V12M13 27v-8h6v8"/></svg><span>通いやすさ</span></h3><ul><li><b>誰かに見られるのは、恥ずかしい</b><span>個室で、ご自身で当てるセルフ脱毛です。</span></li><li><b>短い期間で、お手頃に続けたい</b><span>月額の通い放題なので、通うほどお得です。</span></li><li><b>脱毛サロンには、入りにくい</b><span>接骨院なので、<i>気軽に</i><i>出入りして</i>いただけます。</span></li></ul></div><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10" r="6"/><path d="M4 28c0-6 5-9 12-9s12 3 12 9z"/></svg><span>初めて・将来のケア</span></h3><ul><li><b>脱毛は、はじめて</b><span>初回にスタッフが使い方をご説明します。</span></li><li><b>強引な勧誘が苦手</b><span>月額プランのご案内は、ご希望の方にだけ。</span></li><li><b>介護脱毛を考えている</b><span>将来の介護にそなえて、VIO（デリケートゾーン）の脱毛を。40〜50代の方にも。</span></li></ul></div></div>
   </div>
 </section>
 
@@ -526,6 +573,44 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
   addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();
   if(mb){mb.addEventListener('click',function(){var o=R.classList.toggle('dr-open');mb.setAttribute('aria-expanded',o);mb.querySelector('span').textContent=o?'CLOSE':'MENU'});
     document.querySelectorAll('.drw a').forEach(function(a){a.addEventListener('click',function(){R.classList.remove('dr-open');mb.setAttribute('aria-expanded','false');mb.querySelector('span').textContent='MENU'})})}
+})();
+/* 最初の画面の写真：ページをめくるように自動で切りかえ（data-slides）。消すときは build-mens.py の data-slides を外すだけ */
+(function(){
+  var HOLD=4500,TURN=1300,SL=9,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  document.querySelectorAll('.ph[data-slides]').forEach(function(f){
+    var first=f.querySelector('img'),names=f.getAttribute('data-slides').split(','),pg=[first],now=0,busy=false,stop=still,timer,
+        curl=document.createElement('i'),shade=document.createElement('i'),dots=document.createElement('div'),started=false;
+    curl.className='pg-curl';shade.className='pg-shade';dots.className='pg-dots';
+    function P(x,d){return (x+(d||0)).toFixed(2)+'%'}
+    function start(){
+      if(started||!f.offsetParent)return;started=true;var left=names.length;
+      names.forEach(function(n){var i=new Image();i.alt='';i.className='pg';i.onload=i.onerror=function(){if(!--left)ready()};i.src=(window.IM&&window.IM[n])||'images/'+n+'.jpg';pg.push(i)});
+    }
+    function ready(){
+      pg=pg.filter(function(i){return i===first||i.naturalWidth});if(pg.length<2)return;
+      pg.slice(1).forEach(function(i){i.style.visibility='hidden';f.appendChild(i)});
+      shade.appendChild(curl);f.appendChild(shade);
+      pg.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','写真'+(k+1)+'を見る');b.onclick=function(){stop=true;clearTimeout(timer);if(k!==now)turn(k)};dots.appendChild(b)});
+      f.parentNode.appendChild(dots);dots.classList.add(f.classList.contains('fv-ph')?'pg-pc':'pg-sp');mark();next();
+    }
+    function mark(){[].forEach.call(dots.children,function(b,k){b.setAttribute('aria-current',k===now)})}
+    function next(){clearTimeout(timer);if(!stop)timer=setTimeout(function(){document.hidden||!f.offsetParent?next():turn((now+1)%pg.length)},HOLD)}
+    function turn(k){
+      if(busy)return;busy=true;var a=pg[now],b=pg[k],t0;
+      function end(){a.style.visibility='hidden';a.style.clipPath='';a.style.zIndex='';b.style.zIndex='';shade.style.display='none';now=k;busy=false;mark();next()}
+      b.style.visibility='visible';b.style.zIndex=1;a.style.zIndex=3;now=k;mark();now=pg.indexOf(a);
+      if(still)return end();
+      shade.style.display='block';
+      requestAnimationFrame(function fr(t){
+        t0=t0||t;var p=Math.min(1,(t-t0)/TURN),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,x=100+SL-e*(100+2*SL+26),w=26*Math.sin(Math.PI*Math.min(1,e*.9+.08));
+        a.style.clipPath='polygon(-1% 0,'+P(x,SL)+' 0,'+P(x,-SL)+' 100%,-1% 100%)';
+        curl.style.clipPath='polygon('+P(x,SL)+' 0,'+P(x,SL+w*.8)+' 0,'+P(x,-SL+w)+' 100%,'+P(x,-SL)+' 100%)';
+        curl.style.setProperty('--x',P(x,-SL));curl.style.setProperty('--w',P(w+2*SL));
+        p<1?requestAnimationFrame(fr):end();
+      });
+    }
+    start();addEventListener('resize',start);
+  });
 })();
 
 </script>
