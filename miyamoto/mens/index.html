@@ -375,6 +375,15 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 .ba-bg{position:absolute;right:0;top:42px;width:39vw;height:auto;opacity:.85;mix-blend-mode:multiply;pointer-events:none}
 @media(min-width:600px) and (max-width:959px){.ba-bg{width:260px;top:30px}}
 @media(min-width:960px){.ba-bg{top:auto;bottom:40px;width:min(calc(100vw - 680px),46vw,680px)}}
+/* よくある質問：考えている人の線画の壁紙（2027-01-01 大村さんの案 gpt-faq-kabegami）。PC は質問の横についてくる */
+#faq .in{position:relative;z-index:1}
+.faq-bg{position:absolute;right:0;top:22px;width:39vw;max-width:210px;mix-blend-mode:multiply;opacity:.85;pointer-events:none}
+.faq-bg img{display:block;width:100%;height:auto}
+@media(min-width:960px){
+  .faq-bg{top:90px;bottom:60px;width:min(calc(100vw - 690px),39vw,620px);max-width:none}.faq-bg img{position:sticky;top:60px}
+  .faq{max-width:640px}
+}
+@media(min-width:1180px){.faq{max-width:690px}}
 
 </style>
 <style>/* 確認用だけ：帯はページのいちばん下 */.taf-mihon-band{position:static!important}</style></head>
@@ -529,6 +538,7 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 </section>
 
 <section class="sec sand" id="faq">
+  <div class="faq-bg" aria-hidden="true"><img src="images/faq-bg.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="in">
     <div class="hd"><p class="hd-en">Q &amp; A</p><h2>よくある質問</h2></div>
     <div class="faq"><details><summary>脱毛サロンへ行くのは恥ずかしいのですが…。</summary><p class="a">接骨院なので、男性も気軽に出入りしていただけます。お部屋は個室なので、ほかのお客様と顔を合わせずに使えます。</p></details><details><summary>スタッフなどの女性に、身体を見られることはありませんか？</summary><p class="a">ご自身で使っていただくので、ご安心ください。脱毛しにくい部位は、ご希望であれば男性スタッフ（院長）がお手伝いします（有料：15分 3,000円・30分 5,000円）。</p></details><details><summary>脱毛器の操作が難しそうです。</summary><p class="a">初回のお試しで、操作をご説明します。約6分の説明動画もご用意しています。直感でも操作できるくらい簡単です。</p></details><details><summary>照射もれでムラになったり、やけどをしたりしないか心配です。</summary><p class="a">毎回45分使えるので、あわてずゆっくり当てていただけます。初回に、やけどを防ぐ当て方もご説明します。</p></details><details><summary>医療脱毛とはどう違うのですか？</summary><p class="a">医療脱毛は医療機関で行う、出力の高い脱毛です。当院のセルフ脱毛は、ご自身のペースで、月額の通い放題でお使いいただけます。</p></details><details><summary>セルフの脱毛器は、出力が弱そうですが…。</summary><p class="a">当院の脱毛器 DAISY は 3500W のハイパワーです。濃いヒゲやすね毛にも対応しています。</p></details><details><summary>何回くらい通えばいいですか？</summary><p class="a">個人差はありますが、3〜4回ほどで変化を感じる方が多いです。</p></details><details><summary>太い毛でも大丈夫ですか？</summary><p class="a">院長の僕も、かなり濃いヒゲやすね毛でしたが、脱毛した部分はほとんど生えてこなくなりました（上の BEFORE／AFTER の写真）。※個人の感想です。</p></details><details><summary>ひげ脱毛は痛そうで、がまんできるか心配です。</summary><p class="a">最初は弱めの出力にして、毛が細くなってきたら出力を上げていくのがおすすめです。院長の僕は、出力最弱でもほとんど生えてこなくなりました。※個人の感想です。効果には個人差があります。</p></details><details><summary>通い放題でも、予約が取れなかったら意味がないのでは？</summary><p class="a">2回分ご予約をお取りいただけるので、ほぼご希望どおりの日時でご予約いただけると思います。</p></details><details><summary>何歳から受けられますか？</summary><p class="a">小学生から受けられます。未成年の方は、保護者の方の同意が必要です。</p></details><details><summary>脱毛の前に、毛の処理は必要ですか？</summary><p class="a">はい、事前に毛を剃ってからお越しください。持ち物は特にありません。</p></details></div>
