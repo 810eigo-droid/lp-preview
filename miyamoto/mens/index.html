@@ -418,6 +418,40 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 @media(min-width:600px) and (max-width:959px){.pr-row{grid-template-columns:150px 1fr auto}.pr-box{padding:4px 20px}}
 @media(max-width:599px){.pr-box{padding:4px 10px}.pr-row{grid-template-columns:93px 1fr auto;gap:6px}.pr-row dt b{font-size:14.5px}.pr-row dt small{padding-left:8px;word-break:auto-phrase}.pr-row dd em{font-size:26px}}
 @media(max-width:380px){.pr-row dt small{word-break:normal;padding-left:7px}.pr-row dd em{font-size:24px}}
+/* ===== V11：太字・マーカー・動き（2027-01-01 大村さん） ===== */
+strong{font-weight:900;color:var(--denim-d)}.dark strong,.dark .mk{color:#fff}
+.mk{font-weight:900;color:var(--denim-d);background:linear-gradient(rgba(226,122,80,.42),rgba(226,122,80,.42)) 0 92%/100% .46em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dark .mk{background-image:linear-gradient(rgba(208,113,72,.75),rgba(208,113,72,.75))}
+.vo-c strong,.vo-c .mk{color:var(--denim-d)}
+.mv .mk{background-size:0% .46em;transition:background-size .9s .45s cubic-bezier(.3,.7,.3,1)}.mv .mk.go{background-size:100% .46em}
+.mv .ch{display:inline-block;opacity:0;transform:translateY(-1.3em) rotate(-8deg)}
+.mv .go .ch{animation:mvDrop .62s var(--d) cubic-bezier(.3,.9,.4,1) both}
+@keyframes mvDrop{0%{opacity:0;transform:translateY(-1.3em) rotate(-8deg)}60%{opacity:1;transform:translateY(.1em) rotate(1deg)}80%{transform:translateY(-.04em)}100%{opacity:1;transform:none}}
+.mv .fv h1 em{background-size:0% 100%;background-repeat:no-repeat}.mv .fv h1.go em{animation:mvMark .8s 1.15s ease-out both}
+@keyframes mvMark{from{background-size:0% 100%}to{background-size:100% 100%}}
+.mv .m-left,.mv .m-right,.mv .m-up,.mv .m-drop1,.mv .m-pop{opacity:0;transition:opacity .55s var(--d),transform .75s var(--d) cubic-bezier(.2,.8,.2,1)}
+.mv .m-left{transform:translateX(-38px)}.mv .m-right{transform:translateX(38px)}.mv .m-up{transform:translateY(34px)}.mv .m-drop1{transform:translateY(-34px)}
+.mv .m-pop{transform:scale(.72);transition-timing-function:ease,cubic-bezier(.3,1.6,.5,1)}
+.mv .m-left.go,.mv .m-right.go,.mv .m-up.go,.mv .m-drop1.go,.mv .m-pop.go{opacity:1;transform:none}
+.mv .m-line::before{transform:scaleX(0);transform-origin:0 50%;transition:transform .7s ease}.mv .m-line.go::before{transform:none}
+.mv .m-line2::before,.mv .m-line2::after{transform:scaleX(0);transition:transform .9s ease}.mv .m-line2::before{transform-origin:100% 50%}.mv .m-line2::after{transform-origin:0 50%}.mv .m-line2.go::before,.mv .m-line2.go::after{transform:none}
+.mv .m-line2 span{display:inline-block}.mv .m-line2.go span{animation:mvPop .7s .25s both}
+.mv .go .pr-y em,.mv .tk.go em,.mv .fv-pr>.go em{display:inline-block;animation:mvPop .7s calc(var(--d) + .45s) both}
+@keyframes mvPop{0%{transform:scale(1)}40%{transform:scale(1.22)}100%{transform:scale(1)}}
+.mv .m-open{transition:background-color 0s}.mv .m-open img{clip-path:inset(0 100% 0 0);transform:scale(1.16);transition:clip-path 1s cubic-bezier(.7,0,.2,1),transform 1.7s cubic-bezier(.2,.7,.2,1)}.mv .m-open.go img{clip-path:inset(0);transform:none}
+.mv .pt .ph img{transform:scale(1.18);transition:transform 1.6s calc(var(--d,0s) + .1s) cubic-bezier(.2,.7,.2,1)}.mv .pt .go .ph img{transform:none}
+.mv .m-zoom{opacity:0;transition:opacity 1s}.mv .m-zoom img{transform:scale(1.12);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}.mv .m-zoom.go{opacity:1}.mv .m-zoom.go img{transform:none}
+.mv .m-draw{opacity:0;transition:opacity 1.5s .2s}.mv .m-draw.go{opacity:.85}
+/* 予約ボタン：ときどき光が走る */
+.btn-rsv{position:relative;overflow:hidden}
+.mv .btn-rsv::before{content:"";position:absolute;top:0;bottom:0;left:-40%;width:26%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-18deg);animation:mvShine 5s 2.5s infinite}
+@keyframes mvShine{0%{left:-40%}22%,100%{left:125%}}
+/* ご予約・メニューの背景：紺の部屋 */
+#reserve{background:url(images/rs-bg.jpg) right bottom/auto 62% no-repeat,linear-gradient(160deg,var(--denim-d) 0%,var(--denim-dd) 100%);background-blend-mode:screen,normal}
+.drw{background:url(images/rs-bg.jpg) right bottom/auto 60% no-repeat,#162740;background-blend-mode:screen,normal}
+.acc-p{word-break:auto-phrase}
+@media(min-width:960px){#reserve{background-size:auto 100%,auto}.drw{background-size:auto 100%,auto}.drw nav{max-width:620px}}
+@media(max-width:959px){#reserve{background-image:url(images/rs-bg-sp.jpg),linear-gradient(160deg,var(--denim-d) 0%,var(--denim-dd) 100%)}.drw{background-image:url(images/rs-bg-sp.jpg)}}
 
 </style>
 <style>/* 確認用だけ：帯はページのいちばん下 */.taf-mihon-band{position:static!important}</style></head>
@@ -456,9 +490,9 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
   <div class="in">
     <div class="fg-hd">
       <figure class="ph fg-ph" data-img="forwho"><img alt="鏡を見ながら、ほほに脱毛器を当てる男性" hidden></figure>
-      <div class="hd"><p class="hd-en">FOR MEN</p><h2>こんな<br class="sp">メンズに</h2><p class="hd-sub">ひとつでも当てはまったら、<br class="sp">まずは30分のお試しから。</p></div>
+      <div class="hd"><p class="hd-en">FOR MEN</p><h2>こんな<br class="sp">メンズに</h2><p class="hd-sub">ひとつでも当てはまったら、<br class="sp">まずは<mark class="mk">30分のお試し</mark>から。</p></div>
     </div>
-    <div class="fg"><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="3" width="18" height="7" rx="2"/><path d="M10 6.5h12M12 10l2 5-2.5 12a2 2 0 0 0 4 .8L19 15l1-5"/></svg><span>身だしなみ</span></h3><ul><li><b>朝のヒゲ剃りを、ラクにしたい</b><span>毎朝の手間を減らしたい方に。</span></li><li><b>清潔感を手に入れたい</b><span>お仕事でも、プライベートでも。</span></li><li><b>ハーフパンツを、堂々とはきたい</b><span>すね毛・うで毛にも。</span></li></ul></div><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20l3 7H3zM5 12v15h22V12M13 27v-8h6v8"/></svg><span>通いやすさ</span></h3><ul><li><b>誰かに見られるのは、恥ずかしい</b><span>個室で、ご自身で当てるセルフ脱毛です。</span></li><li><b>短い期間で、お手頃に続けたい</b><span>月額の通い放題なので、通うほどお得です。</span></li><li><b>脱毛サロンには、入りにくい</b><span>接骨院なので、<i>気軽に</i><i>出入りして</i>いただけます。</span></li></ul></div><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10" r="6"/><path d="M4 28c0-6 5-9 12-9s12 3 12 9z"/></svg><span>初めて・将来のケア</span></h3><ul><li><b>脱毛は、はじめて</b><span>初回にスタッフが使い方をご説明します。</span></li><li><b>強引な勧誘が苦手</b><span>月額プランのご案内は、ご希望の方にだけ。</span></li><li><b>介護脱毛を考えている</b><span>将来の介護にそなえて、VIO（デリケートゾーン）の脱毛を。40〜50代の方にも。</span></li></ul></div></div>
+    <div class="fg"><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="3" width="18" height="7" rx="2"/><path d="M10 6.5h12M12 10l2 5-2.5 12a2 2 0 0 0 4 .8L19 15l1-5"/></svg><span>身だしなみ</span></h3><ul><li><b>朝のヒゲ剃りを、ラクにしたい</b><span><strong>毎朝の手間</strong>を減らしたい方に。</span></li><li><b>清潔感を手に入れたい</b><span>お仕事でも、プライベートでも。</span></li><li><b>ハーフパンツを、堂々とはきたい</b><span>すね毛・うで毛にも。</span></li></ul></div><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20l3 7H3zM5 12v15h22V12M13 27v-8h6v8"/></svg><span>通いやすさ</span></h3><ul><li><b>誰かに見られるのは、恥ずかしい</b><span><strong>個室</strong>で、ご自身で当てるセルフ脱毛です。</span></li><li><b>短い期間で、お手頃に続けたい</b><span><strong>月額の通い放題</strong>なので、通うほどお得です。</span></li><li><b>脱毛サロンには、入りにくい</b><span>接骨院なので、<i>気軽に</i><i>出入りして</i>いただけます。</span></li></ul></div><div class="fg-g rv"><h3><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10" r="6"/><path d="M4 28c0-6 5-9 12-9s12 3 12 9z"/></svg><span>初めて・将来のケア</span></h3><ul><li><b>脱毛は、はじめて</b><span><strong>初回にスタッフが</strong>使い方をご説明します。</span></li><li><b>強引な勧誘が苦手</b><span>月額プランのご案内は、ご希望の方にだけ。</span></li><li><b>介護脱毛を考えている</b><span>将来の介護にそなえて、VIO（デリケートゾーン）の脱毛を。40〜50代の方にも。</span></li></ul></div></div>
   </div>
 </section>
 
@@ -468,12 +502,12 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
     <div class="ab-grid">
       <div class="ab-tx">
         <p class="ab-copy">業務用の脱毛器を、<br>ご自身の手で。</p>
-        <p class="lead">セルフメンズ脱毛は、業務用の脱毛器をご自身で使っていただくスタイルです。脱毛したい部位を自分で当てるので、誰にも気をつかわずに脱毛できます。</p>
-        <p class="lead">接骨院なので、気軽に出入りしていただけます。ご自身で届きにくい部位はスタッフにお願いしたり（有料）、ペアプランでご友人や親しい方に当ててもらったりすることもできます。</p>
+        <p class="lead">セルフメンズ脱毛は、業務用の脱毛器をご自身で使っていただくスタイルです。脱毛したい部位を<strong>自分で当てる</strong>ので、<mark class="mk">誰にも気をつかわずに</mark>脱毛できます。</p>
+        <p class="lead"><strong>接骨院なので、気軽に出入り</strong>していただけます。ご自身で届きにくい部位はスタッフにお願いしたり（有料）、ペアプランでご友人や親しい方に当ててもらったりすることもできます。</p>
       </div>
       <figure class="ph ab-ph" data-img="self"><img alt="脱毛器 DAISY とベッドのある個室" hidden></figure>
     </div>
-    <ol class="rs4"><li class="rv"><span class="rs4-n">01</span><p class="rs4-en">Private room</p><b>誰にも会わない、個室</b><p>お部屋は個室です。ほかのお客様と顔を合わせずに、ご自身のペースで使えます。</p></li><li class="rv"><span class="rs4-n">02</span><p class="rs4-en">Easy to visit</p><b>接骨院なので、出入りしやすい</b><p>整骨院の入り口から、ふつうにお入りいただけます。まわりの目を気にせず通えます。</p></li><li class="rv"><span class="rs4-n">03</span><p class="rs4-en">Professional</p><b>業務用の脱毛器をひとり占め</b><p>サロンでも使われている業務用の脱毛器 DAISY を、ご自身の手で。だから月額の通い放題でご利用いただけます。</p></li><li class="rv"><span class="rs4-n">04</span><p class="rs4-en">Support</p><b>届きにくいところは、男性スタッフが</b><p>ご自身で当てにくいところは、ご希望があれば院長（男性）がお手伝いします（有料）。ペアプランで、ご友人に当ててもらうこともできます。</p></li></ol>
+    <ol class="rs4"><li class="rv"><span class="rs4-n">01</span><p class="rs4-en">Private room</p><b>誰にも会わない、個室</b><p>お部屋は個室です。<mark class="mk">ほかのお客様と顔を合わせずに</mark>、ご自身のペースで使えます。</p></li><li class="rv"><span class="rs4-n">02</span><p class="rs4-en">Easy to visit</p><b>接骨院なので、出入りしやすい</b><p>整骨院の入り口から、ふつうにお入りいただけます。<mark class="mk">まわりの目を気にせず</mark>通えます。</p></li><li class="rv"><span class="rs4-n">03</span><p class="rs4-en">Professional</p><b>業務用の脱毛器をひとり占め</b><p>サロンでも使われている業務用の脱毛器 DAISY を、ご自身の手で。だから<mark class="mk">月額の通い放題</mark>でご利用いただけます。</p></li><li class="rv"><span class="rs4-n">04</span><p class="rs4-en">Support</p><b>届きにくいところは、男性スタッフが</b><p>ご自身で当てにくいところは、ご希望があれば<mark class="mk">院長（男性）がお手伝い</mark>します（有料）。ペアプランで、ご友人に当ててもらうこともできます。</p></li></ol>
   </div>
 </section>
 
@@ -508,12 +542,12 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 
 <section class="sec" id="esthe">
   <div class="in">
-    <div class="hd"><p class="hd-en">SELF ESTHE</p><h2>セルフエステも、<br>同じプランで</h2><p class="hd-sub">月額の通い放題で、セルフエステもお使いいただけます。</p></div>
+    <div class="hd"><p class="hd-en">SELF ESTHE</p><h2>セルフエステも、<br>同じプランで</h2><p class="hd-sub"><mark class="mk">月額の通い放題</mark>で、セルフエステもお使いいただけます。</p></div>
     <div class="es-grid">
       <figure class="ph es-ph" data-img="esthe"><img alt="セルフエステの機械 CELLZERO SMART" hidden></figure>
       <div>
         <p class="es-name"><small>セルフエステ</small>CELLZERO SMART</p>
-        <p class="lead">男性の方には、<b>お顔のたるみやシワ</b>が気になるときのケアに、よく使っていただいています。</p>
+        <p class="lead">男性の方には、<strong>お顔のたるみやシワ</strong>が気になるときのケアに、よく使っていただいています。</p>
         <ul class="es-list"><li>突起型RF（ラジオ波）<span>フェイスラインや首・肩まわりのケアに</span></li><li>サーマナイフ<span>高周波を針のように当てる、引き上げ・お肌を整えるケア</span></li><li>EMS × エレクトロポレーション<span>微弱な電流で美容成分をなじませ、表情筋も動かすケア</span></li></ul>
         <p class="note">機能が6種類あるため、はじめての方には当て方の説明（30分 2,000円）をおすすめしています。</p>
       </div>
@@ -524,7 +558,7 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 <section class="sec sand" id="price">
   <div class="in">
     <div class="pr-top">
-    <div class="hd"><p class="hd-en">PRICE</p><h2>料金</h2><p class="hd-sub">1回45分・セルフ脱毛もセルフエステも通い放題</p></div>
+    <div class="hd"><p class="hd-en">PRICE</p><h2>料金</h2><p class="hd-sub">1回45分・<mark class="mk">セルフ脱毛もセルフエステも通い放題</mark></p></div>
     <div class="pr-plans">
       <div class="pr-plan rv"><p class="pr-en">SINGLE</p><b>シングル</b><p class="pr-d">1人で通い放題</p><p class="pr-y">月額 <em>4,000</em>円</p></div>
       <div class="pr-plan rv"><p class="pr-en">PAIR</p><b>ペア</b><p class="pr-d">2人でシェア<br>ご友人・ご夫婦と</p><p class="pr-y">月額 <em>7,000</em>円</p></div>
@@ -547,19 +581,19 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
       <div><dt>同じ部位の間隔</dt><dd>脱毛：2週間に1回<small>エステ：2日に1回（サーマナイフのみ4日に1回）</small></dd></div>
       <div><dt>ご予約</dt><dd>2回分まで先に取れます</dd></div>
       <div><dt>受けられる方</dt><dd>小学生から<small>未成年の方は、保護者の方の同意が必要です</small></dd></div>
-      <div><dt>契約の期間</dt><dd>お支払いの日から1か月<small>続けない月は、ご予約をお取りにならなければ大丈夫です（退会のお手続きは不要です）</small></dd></div>
+      <div><dt>契約の期間</dt><dd>お支払いの日から1か月<small>続けない月は、ご予約をお取りにならなければ大丈夫です（<strong>退会のお手続きは不要</strong>です）</small></dd></div>
     </dl>
   </div>
 </section>
 
 <section class="sec" id="flow">
   <div class="in">
-    <div class="hd"><p class="hd-en">FIRST TIME</p><h2>初めての方の流れ</h2><p class="hd-sub">初回お試しは30分。はじめに使い方をご説明します。</p></div>
+    <div class="hd"><p class="hd-en">FIRST TIME</p><h2>初めての方の流れ</h2><p class="hd-sub">初回お試しは30分。<mark class="mk">はじめに使い方をご説明</mark>します。</p></div>
     <div class="fl-grid">
-      <ol class="steps"><li class="rv"><span class="st-n">1</span><b>同意書の記入</b><p>受付で同意書をご記入いただきます。未成年の方は、保護者の方の同意をお願いしています。</p></li><li class="rv"><span class="st-n">2</span><b>使い方のご説明</b><p>約6分の説明動画をご覧いただき、スタッフが機械の操作をご説明します。</p></li><li class="rv"><span class="st-n">3</span><b>30分のお試し</b><p>個室で、ご自身のペースでお試しください。</p></li><li class="rv"><span class="st-n">4</span><b>お会計</b><p>月額プランのご案内は、ご希望の方にだけ。お試しだけでも大丈夫です。</p></li></ol>
+      <ol class="steps"><li class="rv"><span class="st-n">1</span><b>同意書の記入</b><p>受付で同意書をご記入いただきます。未成年の方は、保護者の方の同意をお願いしています。</p></li><li class="rv"><span class="st-n">2</span><b>使い方のご説明</b><p><strong>約6分の説明動画</strong>をご覧いただき、スタッフが機械の操作をご説明します。</p></li><li class="rv"><span class="st-n">3</span><b>30分のお試し</b><p>個室で、<strong>ご自身のペース</strong>でお試しください。</p></li><li class="rv"><span class="st-n">4</span><b>お会計</b><p>月額プランのご案内は、ご希望の方にだけ。<mark class="mk">お試しだけでも大丈夫</mark>です。</p></li></ol>
       <div class="fl-side">
         <figure class="ph fl-ph" data-img="flow"><img alt="カルテを手にほほえむ院長" hidden></figure>
-        <div class="fl-memo"><p><b>脱毛の前に</b>毛を剃ってからお越しください。</p><p><b>持ち物</b>特にありません。手ぶらでどうぞ。</p></div>
+        <div class="fl-memo"><p><b>脱毛の前に</b><mark class="mk">毛を剃ってから</mark>お越しください。</p><p><b>持ち物</b>特にありません。手ぶらでどうぞ。</p></div>
       </div>
     </div>
   </div>
@@ -577,7 +611,7 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
   <div class="faq-bg" aria-hidden="true"><img src="images/faq-bg.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="in">
     <div class="hd"><p class="hd-en">Q &amp; A</p><h2>よくある質問</h2></div>
-    <div class="faq"><details><summary>脱毛サロンへ行くのは恥ずかしいのですが…。</summary><p class="a">接骨院なので、男性も気軽に出入りしていただけます。お部屋は個室なので、ほかのお客様と顔を合わせずに使えます。</p></details><details><summary>スタッフなどの女性に、身体を見られることはありませんか？</summary><p class="a">ご自身で使っていただくので、ご安心ください。脱毛しにくい部位は、ご希望であれば男性スタッフ（院長）がお手伝いします（有料：15分 3,000円・30分 5,000円）。</p></details><details><summary>脱毛器の操作が難しそうです。</summary><p class="a">初回のお試しで、操作をご説明します。約6分の説明動画もご用意しています。直感でも操作できるくらい簡単です。</p></details><details><summary>照射もれでムラになったり、やけどをしたりしないか心配です。</summary><p class="a">毎回45分使えるので、あわてずゆっくり当てていただけます。初回に、やけどを防ぐ当て方もご説明します。</p></details><details><summary>医療脱毛とはどう違うのですか？</summary><p class="a">医療脱毛は医療機関で行う、出力の高い脱毛です。当院のセルフ脱毛は、ご自身のペースで、月額の通い放題でお使いいただけます。</p></details><details><summary>セルフの脱毛器は、出力が弱そうですが…。</summary><p class="a">当院の脱毛器 DAISY は 3500W のハイパワーです。濃いヒゲやすね毛にも対応しています。</p></details><details><summary>何回くらい通えばいいですか？</summary><p class="a">個人差はありますが、3〜4回ほどで変化を感じる方が多いです。</p></details><details><summary>太い毛でも大丈夫ですか？</summary><p class="a">院長の僕も、かなり濃いヒゲやすね毛でしたが、脱毛した部分はほとんど生えてこなくなりました（上の BEFORE／AFTER の写真）。※個人の感想です。</p></details><details><summary>ひげ脱毛は痛そうで、がまんできるか心配です。</summary><p class="a">最初は弱めの出力にして、毛が細くなってきたら出力を上げていくのがおすすめです。院長の僕は、出力最弱でもほとんど生えてこなくなりました。※個人の感想です。効果には個人差があります。</p></details><details><summary>通い放題でも、予約が取れなかったら意味がないのでは？</summary><p class="a">2回分ご予約をお取りいただけるので、ほぼご希望どおりの日時でご予約いただけると思います。</p></details><details><summary>何歳から受けられますか？</summary><p class="a">小学生から受けられます。未成年の方は、保護者の方の同意が必要です。</p></details><details><summary>脱毛の前に、毛の処理は必要ですか？</summary><p class="a">はい、事前に毛を剃ってからお越しください。持ち物は特にありません。</p></details></div>
+    <div class="faq"><details><summary>脱毛サロンへ行くのは恥ずかしいのですが…。</summary><p class="a"><span>接骨院なので、男性も気軽に出入りしていただけます。<mark class="mk">お部屋は個室</mark>なので、ほかのお客様と顔を合わせずに使えます。</span></p></details><details><summary>スタッフなどの女性に、身体を見られることはありませんか？</summary><p class="a"><span><mark class="mk">ご自身で使っていただく</mark>ので、ご安心ください。脱毛しにくい部位は、ご希望であれば男性スタッフ（院長）がお手伝いします（有料：15分 3,000円・30分 5,000円）。</span></p></details><details><summary>脱毛器の操作が難しそうです。</summary><p class="a"><span>初回のお試しで、操作をご説明します。約6分の説明動画もご用意しています。<mark class="mk">直感でも操作できるくらい簡単</mark>です。</span></p></details><details><summary>照射もれでムラになったり、やけどをしたりしないか心配です。</summary><p class="a"><span>毎回45分使えるので、<mark class="mk">あわてずゆっくり</mark>当てていただけます。初回に、やけどを防ぐ当て方もご説明します。</span></p></details><details><summary>医療脱毛とはどう違うのですか？</summary><p class="a"><span>医療脱毛は医療機関で行う、出力の高い脱毛です。当院のセルフ脱毛は、<mark class="mk">ご自身のペースで、月額の通い放題</mark>でお使いいただけます。</span></p></details><details><summary>セルフの脱毛器は、出力が弱そうですが…。</summary><p class="a"><span>当院の脱毛器 DAISY は <mark class="mk">3500W のハイパワー</mark>です。濃いヒゲやすね毛にも対応しています。</span></p></details><details><summary>何回くらい通えばいいですか？</summary><p class="a"><span>個人差はありますが、3〜4回ほどで変化を感じる方が多いです。</span></p></details><details><summary>太い毛でも大丈夫ですか？</summary><p class="a"><span>院長の僕も、かなり濃いヒゲやすね毛でしたが、脱毛した部分はほとんど生えてこなくなりました（上の BEFORE／AFTER の写真）。※個人の感想です。</span></p></details><details><summary>ひげ脱毛は痛そうで、がまんできるか心配です。</summary><p class="a"><span><mark class="mk">最初は弱めの出力</mark>にして、毛が細くなってきたら出力を上げていくのがおすすめです。院長の僕は、出力最弱でもほとんど生えてこなくなりました。※個人の感想です。効果には個人差があります。</span></p></details><details><summary>通い放題でも、予約が取れなかったら意味がないのでは？</summary><p class="a"><span><mark class="mk">2回分ご予約</mark>をお取りいただけるので、ほぼご希望どおりの日時でご予約いただけると思います。</span></p></details><details><summary>何歳から受けられますか？</summary><p class="a"><span><mark class="mk">小学生から</mark>受けられます。未成年の方は、保護者の方の同意が必要です。</span></p></details><details><summary>脱毛の前に、毛の処理は必要ですか？</summary><p class="a"><span>はい、<mark class="mk">事前に毛を剃ってから</mark>お越しください。持ち物は特にありません。</span></p></details></div>
   </div>
 </section>
 
@@ -586,7 +620,7 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
     <div class="rsv-grid">
       <div>
         <div class="hd"><p class="hd-en">RESERVATION</p><h2>まずは、<br>30分のお試しから</h2></div>
-        <p class="lead">はじめての方は、初回お試し（30分 2,000円）からどうぞ。空き状況やご質問は、公式LINEでお気軽にご相談ください。</p>
+        <p class="lead">はじめての方は、初回お試し（<mark class="mk">30分 2,000円</mark>）からどうぞ。空き状況やご質問は、公式LINEでお気軽にご相談ください。</p>
         <div class="tk"><p class="tk-l">初回お試し<small>30分・はじめての方</small></p><p class="tk-r"><em>2,000</em>円<small>（税込）</small></p></div>
         <div class="btns">
   <a class="btn btn-rsv" href="https://airrsv.net/kyotomiyamoto/calendar" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>ネット予約<small>セルフ専用・空き状況が見られます</small></span></a>
@@ -609,6 +643,41 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="drw" aria-label="メニュー"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 9h16"/><path class="l2" d="M4 15h16"/></svg><span>MENU</span></button><div class="drw" id="drw"><nav aria-label="ページ内"><a href="#forwho">こんなメンズに</a><a href="#self">セルフメンズ脱毛とは</a><a href="#daisy">脱毛器 DAISY</a><a href="#ba">BEFORE／AFTER</a><a href="#esthe">セルフエステ</a><a href="#price">料金・通い放題について</a><a href="#flow">初めての方の流れ</a><a href="#voice">お客様の声</a><a href="#faq">よくある質問</a><a href="#reserve">ご予約</a><div class="drw-b"><a class="btn btn-rsv" href="https://airrsv.net/kyotomiyamoto/calendar" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>ネット予約</span></a><a class="btn btn-line" href="https://line.me/R/ti/p/%40pba7855n" target="_blank" rel="noopener"><svg class="ic ic-f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.2 3 11.2c0 2.3 1.3 4.3 3.4 5.6L6 20l3.6-2.1c.8.2 1.6.3 2.4.3 5 0 9-3.2 9-7.1S17 4 12 4z"/></svg><span>LINEで相談</span></a></div></nav></div><a class="totop" href="#top" aria-label="ページの上にもどる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg></a>
 <div class="fix"><a class="f-rsv" href="https://airrsv.net/kyotomiyamoto/calendar" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>ネット予約</a><a class="f-line" href="https://line.me/R/ti/p/%40pba7855n" target="_blank" rel="noopener"><svg class="ic ic-f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.2 3 11.2c0 2.3 1.3 4.3 3.4 5.6L6 20l3.6-2.1c.8.2 1.6.3 2.4.3 5 0 9-3.2 9-7.1S17 4 12 4z"/></svg>LINE</a><a class="f-tel" href="tel:0752022472" aria-label="電話"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話</a></div>
 <script>
+/* 動き：見出しは上から落ちる・写真は開く／ズーム・カードはポンと出る・マーカーは引かれる。動きを減らす設定の人には出さない */
+(function(){
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  document.documentElement.classList.add('mv');
+  var Q=function(s){return [].slice.call(document.querySelectorAll(s))},all=[];
+  function add(s,k,step){Q(s).forEach(function(e){if(e.classList.contains('mv-i'))return;
+    e.classList.remove('rv');e.classList.add('mv-i',k);
+    var i=step?[].indexOf.call(e.parentNode.children,e):0;e.style.setProperty('--d',(i*(step||0)).toFixed(2)+'s');all.push(e)})}
+  /* 見出し：1文字ずつ上から落とす */
+  Q('.fv h1,.hd h2').forEach(function(h){
+    h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());var n=0;
+    (function walk(p){[].slice.call(p.childNodes).forEach(function(c){
+      if(c.nodeType===1)return walk(c);if(c.nodeType!==3||!c.data.trim())return;
+      var f=document.createDocumentFragment();
+      (c.data.match(/[A-Za-z0-9]+|\s+|[^\sA-Za-z0-9][、。]?/g)||[]).forEach(function(w){
+        if(/^\s+$/.test(w))return f.appendChild(document.createTextNode(' '));
+        var s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.textContent=w;s.style.setProperty('--d',(n++*.045).toFixed(3)+'s');f.appendChild(s)});
+      p.replaceChild(f,c)})})(h);
+    h.classList.add('mv-i','m-drop');all.push(h)});
+  add('.hd-en','m-line');add('.hd-sub','m-left');
+  add('.fv-tag','m-left');add('.fv-pr>p','m-pop',.18);add('.fv-pts li','m-drop1',.12);
+  add('.fg-g','m-up',.14);add('.fg li','m-left',.12);
+  add('.rs4 li','m-drop1',.14);add('.ab-copy,.es-name','m-left');add('.lead','m-up');
+  add('.dz-list li','m-pop',.12);add('.pt li','m-up',.14);
+  add('.ba-i:first-child','m-left');add('.ba-i:last-child','m-right');add('.ba-cond div','m-pop',.12);
+  add('.es-list li','m-right',.12);
+  add('.pr-plan','m-pop',.18);add('.pr-free','m-line2');add('.pr-row','m-left',.09);add('.ru div','m-right',.07);
+  add('.steps li','m-left',.14);add('.fl-memo','m-up');add('.vo-c','m-pop',.14);
+  add('.faq details','m-up',.04);add('.tk','m-pop');add('.acc','m-right');
+  add('.ab-ph,.fl-ph','m-open');add('.es-ph,.dz-ph','m-pop');add('.fg-ph,.pr-ph','m-zoom');add('.ba-bg,.faq-bg','m-draw');
+  Q('.mk').forEach(function(e){e.classList.add('mv-i');all.push(e)});
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('go');io.unobserve(x.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  requestAnimationFrame(function(){requestAnimationFrame(function(){all.forEach(function(e){io.observe(e)})})});
+  addEventListener('beforeprint',function(){all.forEach(function(e){e.classList.add('go')})});
+})();
 (function(){
   document.querySelectorAll('.ph[data-img]').forEach(function(f){
     var img=f.querySelector('img'),src='images/'+f.getAttribute('data-img')+'.jpg',t=new Image();
@@ -617,9 +686,8 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
   var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in-v');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})}
   else els.forEach(function(e){e.classList.add('in-v')});
-  setTimeout(function(){els.forEach(function(e){e.classList.add('in-v')})},3000);
   var R=document.documentElement,rs=document.getElementById('reserve'),mb=document.getElementById('mbtn');
-  function trg(){var b=document.querySelectorAll('.fv .btns a');return b.length?b[b.length-1]:document.querySelector('.fv')}
+  function trg(){var b=[].filter.call(document.querySelectorAll('.fv .btns a'),function(x){return x.offsetParent});/* 隠れているボタンは目印にしない */return b.length?b[b.length-1]:document.querySelector('.fv')}
   function u(){var b=trg(),past=b&&b.getBoundingClientRect().bottom<0,r=rs&&rs.getBoundingClientRect(),near=r&&r.top<innerHeight*.6&&r.bottom>0;
     R.classList.toggle('past-fv',!!past);R.classList.toggle('at-rs',!!near)}
   addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u();
