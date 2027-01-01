@@ -370,6 +370,11 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 @media(min-width:960px){.fg-ph img{object-position:50% 0}}
 .fg li span{text-wrap:balance}
 .fg li i{font-style:normal;display:inline-block}
+/* 院長の BEFORE/AFTER：横顔の線画の壁紙（2027-01-01 大村さんの案 gpt-ba-kabegami） */
+#ba .in{position:relative;z-index:1}
+.ba-bg{position:absolute;right:0;top:42px;width:39vw;height:auto;opacity:.85;mix-blend-mode:multiply;pointer-events:none}
+@media(min-width:600px) and (max-width:959px){.ba-bg{width:260px;top:30px}}
+@media(min-width:960px){.ba-bg{top:auto;bottom:40px;width:min(calc(100vw - 680px),46vw,680px)}}
 
 </style>
 <style>/* 確認用だけ：帯はページのいちばん下 */.taf-mihon-band{position:static!important}</style></head>
@@ -442,6 +447,7 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 </section>
 
 <section class="sec sand" id="ba">
+  <img class="ba-bg" src="images/ba-bg.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
   <div class="in">
     <div class="hd"><p class="hd-en">BEFORE / AFTER</p><h2>院長のヒゲで、<br>ためしました</h2></div>
     <div class="ba">
