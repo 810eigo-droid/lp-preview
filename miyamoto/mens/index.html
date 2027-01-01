@@ -317,6 +317,12 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 }
 @media(max-width:959px){.fv-sph,.fv-sph img{border-radius:0}.hdr .in{padding:0 16px}}
 @media(max-width:375px){.fv .btn-rsv{gap:10px;padding:10px 12px}.fv .btn-rsv small{font-size:13.5px;letter-spacing:0;white-space:nowrap}.fv-sub{font-size:13px;gap:0 2px}}
+/* 透かし文字 MEN'S を戻す・「こんなメンズに」は手前の人の後ろ姿まで見せる（2027-01-01 大村さん） */
+.fv::after{content:"MEN'S";position:absolute;font-family:var(--en);font-weight:600;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(47,74,110,.2);letter-spacing:.02em;pointer-events:none;white-space:nowrap}
+.fv-wrap{z-index:1}
+@media(max-width:959px){.fv::after{font-size:118px;right:-6px;bottom:-14px;-webkit-text-stroke-color:rgba(47,74,110,.17)}.fv-body{padding-bottom:56px}}
+@media(min-width:960px){.fv-wrap{position:relative}.fv::after{font-size:240px;left:-10px;bottom:-30px}
+  .fw-grid{grid-template-columns:1.05fr 1fr}.fw-ph{aspect-ratio:1.14/1}.fw-ph img{object-position:60% 50%}}
 
 </style>
 <style>/* 確認用だけ：帯はページのいちばん下 */.taf-mihon-band{position:static!important}</style></head>
@@ -355,7 +361,7 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
   <div class="in">
     <div class="hd"><p class="hd-en">FOR MEN</p><h2>こんなメンズに</h2><p class="hd-sub">ひとつでも当てはまったら、まずは30分のお試しから。</p></div>
     <div class="fw-grid">
-      <figure class="ph fw-ph" data-img="forwho"><img alt="鏡の前でヒゲを気にする男性" hidden></figure>
+      <figure class="ph fw-ph" data-img="forwho"><img alt="鏡を見ながら、ほほに脱毛器を当てる男性" hidden></figure>
       <ul class="fw-list"><li class="rv"><b>誰かに見られるのは、恥ずかしい</b><span>個室で、ご自身で当てるセルフ脱毛です。</span></li><li class="rv"><b>朝のヒゲ剃りを、ラクにしたい</b><span>毎朝の手間を減らしたい方に。</span></li><li class="rv"><b>清潔感を手に入れたい</b><span>お仕事でも、プライベートでも。</span></li><li class="rv"><b>短い期間で、お手頃に続けたい</b><span>月額の通い放題なので、通うほどお得です。</span></li><li class="rv"><b>脱毛サロンには、入りにくい</b><span>接骨院なので、気軽に出入りしていただけます。</span></li><li class="rv"><b>強引な勧誘が苦手</b><span>月額プランのご案内は、ご希望の方にだけ。</span></li><li class="rv"><b>ハーフパンツを、堂々とはきたい</b><span>すね毛・うで毛にも。</span></li><li class="rv"><b>脱毛は、はじめて</b><span>初回にスタッフが使い方をご説明します。</span></li><li class="rv"><b>介護脱毛を考えている</b><span>将来の介護にそなえて、VIO（デリケートゾーン）の脱毛を。40〜50代の方にも。</span></li></ul>
     </div>
   </div>
