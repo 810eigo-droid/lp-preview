@@ -708,7 +708,7 @@ strong{font-weight:900;color:var(--denim-d)}.dark strong,.dark .mk{color:#fff}
 })();
 /* 最初の画面の写真：ページをめくるように自動で切りかえ（data-slides）。消すときは build-mens.py の data-slides を外すだけ */
 (function(){
-  var HOLD=4500,TURN=1300,SL=9,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var HOLD=3500,TURN=1300,SL=9,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
   document.querySelectorAll('.ph[data-slides]').forEach(function(f){
     var first=f.querySelector('img'),names=f.getAttribute('data-slides').split(','),pg=[first],now=0,busy=false,stop=still,timer,
         curl=document.createElement('i'),shade=document.createElement('i'),dots=document.createElement('div'),started=false;
