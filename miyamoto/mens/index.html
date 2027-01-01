@@ -375,15 +375,49 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 .ba-bg{position:absolute;right:0;top:42px;width:39vw;height:auto;opacity:.85;mix-blend-mode:multiply;pointer-events:none}
 @media(min-width:600px) and (max-width:959px){.ba-bg{width:260px;top:30px}}
 @media(min-width:960px){.ba-bg{top:auto;bottom:40px;width:min(calc(100vw - 680px),46vw,680px)}}
-/* よくある質問：考えている人の線画の壁紙（2027-01-01 大村さんの案 gpt-faq-kabegami）。PC は質問の横についてくる */
+/* よくある質問：考えている人の線画の壁紙（2027-01-01 大村さんの案 gpt-faq-kabegami） */
 #faq .in{position:relative;z-index:1}
 .faq-bg{position:absolute;right:0;top:22px;width:39vw;max-width:210px;mix-blend-mode:multiply;opacity:.85;pointer-events:none}
 .faq-bg img{display:block;width:100%;height:auto}
 @media(min-width:960px){
-  .faq-bg{top:90px;bottom:60px;width:min(calc(100vw - 690px),39vw,620px);max-width:none}.faq-bg img{position:sticky;top:60px}
+  .faq-bg{top:90px;bottom:60px;width:min(calc(100vw - 690px),39vw,620px);max-width:none}
   .faq{max-width:640px}
 }
 @media(min-width:1180px){.faq{max-width:690px}}
+/* 料金：カードと写真を横ならび・1行ずつの表（2027-01-01 大村さんの見本 gpt-price-pc／sp） */
+#price::before,#price::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;pointer-events:none;background:repeating-radial-gradient(circle,transparent 0 17px,rgba(194,94,54,.3) 17.5px 18px,transparent 18.5px 22px);-webkit-mask-image:radial-gradient(circle closest-side,transparent 54%,#000 55%);mask-image:radial-gradient(circle closest-side,transparent 54%,#000 55%)}
+#price::before{right:-150px;top:-60px}#price::after{left:-170px;bottom:-60px}
+#price .in{position:relative;z-index:1}
+.pr-top{position:relative}
+.pr-plan,.pr-plan:nth-child(2){background:var(--denim-d);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.pr-en{font-size:15px;color:#fff}.pr-en::after{content:"";display:block;width:44px;height:2px;background:var(--terra);margin:5px auto 7px}
+.pr-plan b{font-size:22px;line-height:1.5}.pr-d{font-size:14.5px;color:#E3E9F0;min-height:3.2em;display:flex;align-items:center}
+.pr-y{margin-top:auto}
+.pr-free{display:flex;align-items:center;gap:18px;margin:18px 0;font-size:21px}.pr-free::before,.pr-free::after{content:"";flex:1;height:1px;background:var(--terra);opacity:.7}
+.pr-box{border-radius:10px}
+.pr-row{display:grid;align-items:center}.pr-row dt{display:contents}.pr-row dt b{font-weight:900;color:var(--denim-d);white-space:nowrap}
+.pr-row dt small{border-left:1.5px solid rgba(194,94,54,.6);line-height:1.5}.pr-row dd{text-align:right}
+#price .kari{text-align:right;color:var(--ink2)}
+.pr-row dd,.pr-row dd em{line-height:1.25}.pr-row dt b{letter-spacing:0}
+@media(max-width:959px){
+  .pr-top .hd{margin-bottom:18px}.pr-top .hd h2{font-size:40px;line-height:1.3;margin-bottom:34px}
+  .ph.pr-ph{position:absolute;top:-34px;right:-22px;width:64%;max-width:250px;margin:0;aspect-ratio:1.42;border-radius:0;background:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%),linear-gradient(transparent,#000 8%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 24%),linear-gradient(transparent,#000 8%,#000 86%,transparent);mask-composite:intersect}
+  .pr-ph img{object-position:50% 22%}
+  .pr-box{padding:4px 12px}.pr-row{grid-template-columns:5.9em 1fr auto;gap:7px;padding:11px 0;font-size:15px}.pr-row dt small{padding:3px 0 3px 9px;letter-spacing:0}.pr-row dd em{font-size:27px}
+}
+@media(min-width:960px){
+  .pr-top{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:18px}.pr-top .hd{grid-column:1/-1;margin-bottom:14px}.pr-plans{display:contents}
+  .pr-plan{padding:26px 12px 24px}.pr-plan b{font-size:27px}.pr-d{font-size:16px}.pr-y{font-size:18px}.pr-y em{font-size:48px}
+  .pr-ph{max-width:none;margin:0;aspect-ratio:auto;min-height:280px;border-radius:10px}.pr-ph img{position:absolute;inset:0;object-position:50% 15%}
+  .pr-free{font-size:25px;margin:24px 0}
+  .pr-box,.ru,.ru-h{max-width:none}.pr-box{padding:10px 34px}
+  .pr-row{grid-template-columns:230px 1fr auto;gap:0;padding:13px 8px}.pr-row dt b{font-size:20px}.pr-row dt small{font-size:16px;padding:2px 0 2px 44px}.pr-row dd em{font-size:36px}
+  .ru-h{font-size:24px;margin-top:44px}.ru div{grid-template-columns:230px 1fr;padding:12px 34px 12px 42px}
+}
+@media(max-width:389px){.pr-top .hd-sub{font-size:14.5px;letter-spacing:0}}
+@media(min-width:600px) and (max-width:959px){.pr-row{grid-template-columns:150px 1fr auto}.pr-box{padding:4px 20px}}
+@media(max-width:599px){.pr-box{padding:4px 10px}.pr-row{grid-template-columns:93px 1fr auto;gap:6px}.pr-row dt b{font-size:14.5px}.pr-row dt small{padding-left:8px;word-break:auto-phrase}.pr-row dd em{font-size:26px}}
+@media(max-width:380px){.pr-row dt small{word-break:normal;padding-left:7px}.pr-row dd em{font-size:24px}}
 
 </style>
 <style>/* 確認用だけ：帯はページのいちばん下 */.taf-mihon-band{position:static!important}</style></head>
@@ -489,19 +523,21 @@ html.dr-open .fix,html.dr-open .totop{opacity:0;pointer-events:none}
 
 <section class="sec sand" id="price">
   <div class="in">
+    <div class="pr-top">
     <div class="hd"><p class="hd-en">PRICE</p><h2>料金</h2><p class="hd-sub">1回45分・セルフ脱毛もセルフエステも通い放題</p></div>
     <div class="pr-plans">
       <div class="pr-plan rv"><p class="pr-en">SINGLE</p><b>シングル</b><p class="pr-d">1人で通い放題</p><p class="pr-y">月額 <em>4,000</em>円</p></div>
       <div class="pr-plan rv"><p class="pr-en">PAIR</p><b>ペア</b><p class="pr-d">2人でシェア<br>ご友人・ご夫婦と</p><p class="pr-y">月額 <em>7,000</em>円</p></div>
     </div>
-    <p class="pr-free">入会金なし</p>
     <figure class="ph pr-ph" data-img="pair"><img alt="おたがいに脱毛器を当て合うペアの2人" hidden></figure>
+    </div>
+    <p class="pr-free"><span>入会金なし</span></p>
     <dl class="pr-box rv">
-      <div class="pr-row first"><dt>初回お試し<small>30分・はじめての方</small></dt><dd><em>2,000</em>円</dd></div>
-      <div class="pr-row"><dt>都度利用<small>45分</small></dt><dd><em>3,000</em>円</dd></div>
-      <div class="pr-row"><dt>スタッフ 15分<small>ご自身では当てにくいところをお手伝い</small></dt><dd><em>3,000</em>円</dd></div>
-      <div class="pr-row"><dt>スタッフ 30分<small>ご自身では当てにくいところをお手伝い</small></dt><dd><em>5,000</em>円</dd></div>
-      <div class="pr-row"><dt>当て方の説明<small>30分・セルフエステ</small></dt><dd><em>2,000</em>円</dd></div>
+      <div class="pr-row first"><dt><b>初回お試し</b><small>30分・はじめての方</small></dt><dd><em>2,000</em>円</dd></div>
+      <div class="pr-row"><dt><b>都度利用</b><small>45分</small></dt><dd><em>3,000</em>円</dd></div>
+      <div class="pr-row"><dt><b>スタッフ 15分</b><small>ご自身では当てにくいところをお手伝い</small></dt><dd><em>3,000</em>円</dd></div>
+      <div class="pr-row"><dt><b>スタッフ 30分</b><small>ご自身では当てにくいところをお手伝い</small></dt><dd><em>5,000</em>円</dd></div>
+      <div class="pr-row"><dt><b>当て方の説明</b><small>30分・セルフエステ</small></dt><dd><em>2,000</em>円</dd></div>
     </dl>
     <p class="kari">表示はすべて税込です。</p>
     <h3 class="ru-h">通い放題について</h3>

@@ -11,7 +11,7 @@
 | みやもと鍼灸整骨院様 産後骨盤矯正ページ（V2。V1 は zz-boto/sango-v1/） | https://810eigo-droid.github.io/lp-preview/miyamoto/ |
 | みやもと鍼灸整骨院様 マタニティページ（V1・2026-12-08。イラストは準備中・「要確認」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/matanity/ |
 | みやもと鍼灸整骨院様 セルフエステ・脱毛ページ（V2・2026-12-09。V1 は miyamoto/zz-boto/selfesthe-v1/。「要確認」「原稿待ち」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/selfesthe/ |
-| みやもと鍼灸整骨院様 メンズセルフ脱毛ページ（V9・2027-01-01・C デニム×サンド・写真入り。前の V8 は miyamoto/zz-boto/mens-v8/、V6 は miyamoto/zz-boto/mens-v6/、V5 は miyamoto/zz-boto/mens-v5/、V4 は miyamoto/zz-boto/mens-v4/、V3 は miyamoto/zz-boto/mens-v3/、V1 は mens-v1/） | https://810eigo-droid.github.io/lp-preview/miyamoto/mens/ |
+| みやもと鍼灸整骨院様 メンズセルフ脱毛ページ（V10・2027-01-01・C デニム×サンド・写真入り。前の V9 は miyamoto/zz-boto/mens-v9/、V8 は miyamoto/zz-boto/mens-v8/、V6 は miyamoto/zz-boto/mens-v6/、V5 は miyamoto/zz-boto/mens-v5/、V4 は miyamoto/zz-boto/mens-v4/、V3 は miyamoto/zz-boto/mens-v3/、V1 は mens-v1/） | https://810eigo-droid.github.io/lp-preview/miyamoto/mens/ |
 | みやもと鍼灸整骨院様 メンズセルフ脱毛ページ 色の見本（2026-12-19・A/B/C/D を選んでもらう用） | https://810eigo-droid.github.io/lp-preview/miyamoto/mens/colors/ |
 | みやもと鍼灸整骨院様 エステ／リラクゼーション V4（やさしい雰囲気・2026-12-11。V3 ネイビーは miyamoto/esthe/ に残す） | https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/v4/ |
 | みやもと鍼灸整骨院様 ハンドエステ・リラクゼーションページ（V3・2026-12-10・ネイビー×青いハイビスカス×金。V2 は miyamoto/zz-boto/esthe-v2/、V1 は esthe-v1/。「要確認」は宮本様の回答待ち） | https://810eigo-droid.github.io/lp-preview/miyamoto/esthe/ |
