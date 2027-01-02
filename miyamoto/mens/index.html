@@ -500,12 +500,12 @@ strong{font-weight:900;color:var(--denim-d)}.dark strong,.dark .mk{color:#fff}
   .fv .fv-k{line-height:1.2}.fv .fv-k i{display:inline-block;padding-top:.2em}.fv .fv-l{margin-top:1vw}.fv h1 .fv-l em{font-size:1.45em;line-height:1.3;padding:0 .05em 0 0}
 }
 @media(min-width:960px) and (max-height:760px){.fv h1{margin-bottom:10px}.fv-area{margin-top:4px;line-height:1.6}.fv-pts{margin-top:10px;margin-bottom:10px}}
-/* 緩急：DAISY から下はおとなしい動き（2027-01-02 大村さん） */
-.mv .calm .m-left,.mv .calm .m-right,.mv .calm .m-up,.mv .calm .m-drop1,.mv .calm .m-pop{transform:translateY(14px);transition:opacity .8s calc(var(--d,0s)*.5),transform .9s calc(var(--d,0s)*.5) cubic-bezier(.2,.7,.3,1)}
-.mv .calm .hd h2.m-left,.mv .calm .hd-sub.m-left{transform:translateX(-22px)}
-.mv .calm .m-left.go,.mv .calm .m-right.go,.mv .calm .m-up.go,.mv .calm .m-drop1.go,.mv .calm .m-pop.go,.mv .calm .hd h2.go,.mv .calm .hd-sub.go{transform:none}
-.mv .calm .go em,.mv .calm .tk.go em,.mv .calm .m-line2.go span{animation:none}
-.mv .calm .m-open{opacity:0;transition:opacity 1s}.mv .calm .m-open.go{opacity:1}.mv .calm .m-open img{clip-path:none;transform:scale(1.05);transition:transform 1.6s ease-out}.mv .calm .m-zoom img{transform:scale(1.05)}.mv .calm .m-open.go img,.mv .calm .m-zoom.go img{transform:none}
+/* DAISY から下の題名：下・上・横から、はずませず自然に（2027-01-02 大村さん） */
+.mv .calm .hd h2.m-left{transition:opacity .9s .1s ease-out,transform 1.1s .1s cubic-bezier(.22,.61,.36,1)}
+.mv .calm .hd h2.t-up:not(.go){transform:translateY(38px)}.mv .calm .hd h2.t-down:not(.go){transform:translateY(-38px)}.mv .calm .hd h2.t-side:not(.go){transform:translateX(-44px)}
+/* 一度見たセクション：30分は動かさない */
+.mv .still .mk{background-size:100% .46em;transition:none}.mv .fv.still h1 em{background-size:100% 100%}.mv .fv.still h1 u::before{opacity:1;transform:none}
+.mv .still .pt .ph img{transform:none;transition:none}.mv .still .btn-rsv::before{animation:none;opacity:0}
 
 </style>
 <style>/* 確認用だけ：帯はページのいちばん下 */.taf-mihon-band{position:static!important}</style></head>
@@ -701,12 +701,24 @@ strong{font-weight:900;color:var(--denim-d)}.dark strong,.dark .mk{color:#fff}
 (function(){
   if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   document.documentElement.classList.add('mv');
-  var Q=function(s){return [].slice.call(document.querySelectorAll(s))},all=[];
+  /* 一度見たセクションは30分、動きを止めて最初から出しておく（端末の中だけに時刻を覚える） */
+  var KEY='mensMvSeen',REST=30*60*1000,seen={},now=Date.now();
+  try{seen=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+  function sec(e){return e.closest('section,.sec')}
+  function id(s){return s.id||'fv'}
+  [].forEach.call(document.querySelectorAll('section'),function(s){var t=seen[id(s)];
+    if(!(t&&now-t>=0&&now-t<REST)){delete seen[id(s)];return}
+    s.classList.add('still');[].forEach.call(s.querySelectorAll('.rv'),function(e){e.classList.remove('rv')})});
+  function saw(e){var s=sec(e);if(!s||seen[id(s)])return;seen[id(s)]=Date.now();try{localStorage.setItem(KEY,JSON.stringify(seen))}catch(x){}}
+  var Q=function(s){return [].slice.call(document.querySelectorAll(s)).filter(function(e){return !e.closest('.still')})},all=[];
   function add(s,k,step){Q(s).forEach(function(e){if(e.classList.contains('mv-i'))return;
     e.classList.remove('rv');e.classList.add('mv-i',k);
     var i=step?[].indexOf.call(e.parentNode.children,e):0;e.style.setProperty('--d',(i*(step||0)).toFixed(2)+'s');all.push(e)})}
-  /* 緩急：最初の画面〜「セルフメンズ脱毛とは」は元気に、それより下はおとなしく */
+  /* DAISY から下は、題名だけはずませない（ほかの動きは上と同じ） */
   Q('#daisy,#ba,#esthe,#price,#flow,#voice,#faq,#reserve').forEach(function(s){s.classList.add('calm')});
+  /* DAISY から下の題名：下から・上から・横から（はずませない） */
+  function ttl(s,k){Q(s).forEach(function(x){var h=x.querySelector('.hd h2');if(h)h.classList.add(k)})}
+  ttl('#daisy,#price,#faq','t-up');ttl('#ba,#flow,#reserve','t-down');ttl('#esthe,#voice','t-side');
   /* 見出し：1文字ずつ上から落とすのは最初の画面と「こんなメンズに」だけ。ほかは横からシフト */
   Q('.fv h1,#forwho .hd h2').forEach(function(h){
     h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());var n=0;
@@ -730,7 +742,7 @@ strong{font-weight:900;color:var(--denim-d)}.dark strong,.dark .mk{color:#fff}
   add('.fq .ru-h','m-left');add('.faq details','m-up',.07);add('.tk','m-pop');add('.acc','m-right');
   add('.ab-ph,.fl-ph','m-open');add('.es-ph,.dz-ph','m-pop');add('.fg-ph,.pr-ph','m-zoom');add('.ba-bg,.faq-bg','m-draw');
   Q('.mk').forEach(function(e){e.classList.add('mv-i');all.push(e)});
-  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('go');io.unobserve(x.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('go');saw(x.target);io.unobserve(x.target)}})},{rootMargin:'0px 0px -10% 0px'});
   requestAnimationFrame(function(){requestAnimationFrame(function(){all.forEach(function(e){io.observe(e)})})});
   addEventListener('beforeprint',function(){all.forEach(function(e){e.classList.add('go')})});
 })();
